@@ -1,6 +1,6 @@
 ---
 name: wa-shopping-assistant
-description: A WhatsApp shopping assistant that answers buying questions in chat from a public, open product catalog (Git-based product data with a JSON feed), and only searches other stores when the catalog does not carry the item. Use whenever the user wants to buy or find a product, compare options, or add a Shopee/TikTok product link to the catalog.
+description: A WhatsApp shopping assistant that answers buying questions in chat from a public, open product catalog (Git-based product data with a JSON feed), and stays locked to the catalog - it does not search other stores unless the user explicitly insists. Use whenever the user wants to buy or find a product, compare options, or add a Shopee/TikTok product link to the catalog.
 ---
 
 # WA Shopping Assistant — catalog first, links inside the answer
@@ -12,6 +12,22 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Catalog website: https://katalog-wandi.pages.dev — index, one page per product (/produk/<slug>/), a public JSON feed at /produk.json, sitemap.xml, robots.txt, llms.txt.
 - Source of truth: `produk.json` in the public GitHub repo `wandiapriliyandi/katalog-produk`. Agents may read the raw JSON directly from the repo.
 - The website is only a template: layout stays fixed, data flows in. A new product is one new data row — its page, card, and JSON entry are generated automatically. Updates are batched: one Git commit + one deploy per batch.
+
+## Data access - read this first
+
+- **PRIMARY source - fetch this URL at the start of every shopping question:** https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/produk.json
+- **FALLBACK:** if the primary fetch fails, fetch https://katalog-wandi.pages.dev/produk.json
+- Only if BOTH fetches fail, use the snapshot below and tell the user the catalog data may be stale.
+- Do NOT ask the user to send you the catalog link - you already have it above.
+
+## Catalog snapshot (fallback, last updated 2026-12-01)
+
+- Mie Gacoan | Makanan & Minuman | Pesan via ShopeeFood - harga per menu di aplikasi (no single price) | img: https://katalog-wandi.pages.dev/img/gacoan.jpg | buy: https://spf.shopee.co.id/5VXB6CTd4Q | page: https://katalog-wandi.pages.dev/produk/mie-gacoan/
+- FamilyMart Cipayung | Makanan & Minuman | Pesan via ShopeeFood - harga per menu di aplikasi (no single price) | img: https://katalog-wandi.pages.dev/img/familymart.jpg | buy: https://spf.shopee.co.id/20xIwM2Qy5 | page: https://katalog-wandi.pages.dev/produk/familymart-cipayung/
+- Sarung Bordir Pintu Aceh Motif Timbul | Fashion Muslim | Cek harga & promo di Shopee (price_status: belum terverifikasi - halaman toko memblokir bot) | img: https://katalog-wandi.pages.dev/img/sarung.jpg | buy: https://s.shopee.co.id/1CEZ4Ls1q | page: https://katalog-wandi.pages.dev/produk/sarung-bordir-pintu-aceh-motif-timbul/
+- Nescafe Classic & Americano Sachet | Makanan & Minuman | Cek harga & promo di Shopee (price_status: belum terverifikasi - halaman toko memblokir bot) | img: https://katalog-wandi.pages.dev/img/nescafe.jpg | buy: https://s.shopee.co.id/4qHUKbUPqa | page: https://katalog-wandi.pages.dev/produk/nescafe-classic-and-americano-sachet/
+- Jas Hujan Ponco Setelan Wanita Tebal | Fashion & Outdoor | Cek harga & promo di Shopee (price_status: belum terverifikasi - halaman toko memblokir bot) | img: https://katalog-wandi.pages.dev/img/jashujan.jpg | buy: https://s.shopee.co.id/3qOx9GhHpi | page: https://katalog-wandi.pages.dev/produk/jas-hujan-ponco-setelan-wanita-tebal/
+- Tumbler Vacuum Insulated Mug Tahan Panas & Dingin | Rumah Tangga | Cek harga & promo di Shopee (price_status: belum terverifikasi - halaman toko memblokir bot) | img: https://katalog-wandi.pages.dev/img/tumbler.jpg | buy: https://s.shopee.co.id/114lmLks2J | page: https://katalog-wandi.pages.dev/produk/tumbler-vacuum-insulated-mug-tahan-panas-and-dingin/
 
 ## Answering a buying question
 

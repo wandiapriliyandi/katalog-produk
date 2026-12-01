@@ -43,3 +43,9 @@ Sekali repo ini di-push, skill bisa dibuka langsung dari satu link mentah (raw):
 https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/SKILL.md
 
 Tidak perlu unduh file terpisah - cukup buka link itu.
+
+## Memasang skill
+
+Skill `SKILL.md` membaca datanya dari raw GitHub `produk.json` di repo ini juga:
+https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/produk.json
+(fallback: https://katalog-wandi.pages.dev/produk.json; di dalam SKILL.md juga ada snapshot katalog sebagai cadangan terakhir).
