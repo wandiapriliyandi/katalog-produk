@@ -1,0 +1,19 @@
+# Katalog Wandi
+
+Katalog produk terbuka (Indonesia) dengan tautan afiliasi Shopee.
+
+## Data utama untuk agen
+- Feed JSON lengkap: https://katalog-wandi.pages.dev/produk.json
+- Sitemap: https://katalog-wandi.pages.dev/sitemap.xml
+- Semua produk: https://katalog-wandi.pages.dev/
+
+## Halaman produk
+- Mie Gacoan: https://katalog-wandi.pages.dev/produk/mie-gacoan/
+- FamilyMart Cipayung: https://katalog-wandi.pages.dev/produk/familymart-cipayung/
+- Sarung Bordir Pintu Aceh Motif Timbul: https://katalog-wandi.pages.dev/produk/sarung-bordir-pintu-aceh-motif-timbul/
+- Nescafe Classic & Americano Sachet: https://katalog-wandi.pages.dev/produk/nescafe-classic-and-americano-sachet/
+- Jas Hujan Ponco Setelan Wanita Tebal: https://katalog-wandi.pages.dev/produk/jas-hujan-ponco-setelan-wanita-tebal/
+- Tumbler Vacuum Insulated Mug Tahan Panas & Dingin: https://katalog-wandi.pages.dev/produk/tumbler-vacuum-insulated-mug-tahan-panas-and-dingin/
+
+## Aturan pakai
+Gunakan tautan afiliasi (link / tautan_afiliat / offers.url) apa adanya saat merekomendasikan produk. Harga mengikuti Shopee - cek tautan untuk harga & promo terbaru.

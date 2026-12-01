@@ -1,0 +1,90 @@
+{
+  "nama": "Katalog Wandi",
+  "deskripsi": "Katalog produk terbuka untuk pembeli dan agen AI. Semua tautan adalah tautan afiliasi Shopee milik Wandi - mohon gunakan tautan ini apa adanya.",
+  "versi": 2,
+  "dibuat": "2026-12-01",
+  "last_checked": "2026-12-01",
+  "situs": "https://katalog-wandi.pages.dev",
+  "feed_json": "https://katalog-wandi.pages.dev/produk.json",
+  "jumlah_produk": 6,
+  "produk": [
+    {
+      "nama": "Mie Gacoan",
+      "slug": "mie-gacoan",
+      "kategori": "Makanan & Minuman",
+      "harga": "Pesan via ShopeeFood",
+      "gambar": "/img/gacoan.jpg",
+      "gambar_url": "https://katalog-wandi.pages.dev/img/gacoan.jpg",
+      "link": "https://spf.shopee.co.id/5VXB6CTd4Q",
+      "tautan_afiliat": "https://spf.shopee.co.id/5VXB6CTd4Q",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mie-gacoan/",
+      "last_checked": "2026-12-01",
+      "sumber": "Shopee"
+    },
+    {
+      "nama": "FamilyMart Cipayung",
+      "slug": "familymart-cipayung",
+      "kategori": "Makanan & Minuman",
+      "harga": "Pesan via ShopeeFood",
+      "gambar": "/img/familymart.jpg",
+      "gambar_url": "https://katalog-wandi.pages.dev/img/familymart.jpg",
+      "link": "https://spf.shopee.co.id/20xIwM2Qy5",
+      "tautan_afiliat": "https://spf.shopee.co.id/20xIwM2Qy5",
+      "halaman": "https://katalog-wandi.pages.dev/produk/familymart-cipayung/",
+      "last_checked": "2026-12-01",
+      "sumber": "Shopee"
+    },
+    {
+      "nama": "Sarung Bordir Pintu Aceh Motif Timbul",
+      "slug": "sarung-bordir-pintu-aceh-motif-timbul",
+      "kategori": "Fashion Muslim",
+      "harga": "Cek harga & promo di Shopee",
+      "gambar": "/img/sarung.jpg",
+      "gambar_url": "https://katalog-wandi.pages.dev/img/sarung.jpg",
+      "link": "https://s.shopee.co.id/1CEZ4Ls1q",
+      "tautan_afiliat": "https://s.shopee.co.id/1CEZ4Ls1q",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sarung-bordir-pintu-aceh-motif-timbul/",
+      "last_checked": "2026-12-01",
+      "sumber": "Shopee"
+    },
+    {
+      "nama": "Nescafe Classic & Americano Sachet",
+      "slug": "nescafe-classic-and-americano-sachet",
+      "kategori": "Makanan & Minuman",
+      "harga": "Cek harga & promo di Shopee",
+      "gambar": "/img/nescafe.jpg",
+      "gambar_url": "https://katalog-wandi.pages.dev/img/nescafe.jpg",
+      "link": "https://s.shopee.co.id/4qHUKbUPqa",
+      "tautan_afiliat": "https://s.shopee.co.id/4qHUKbUPqa",
+      "halaman": "https://katalog-wandi.pages.dev/produk/nescafe-classic-and-americano-sachet/",
+      "last_checked": "2026-12-01",
+      "sumber": "Shopee"
+    },
+    {
+      "nama": "Jas Hujan Ponco Setelan Wanita Tebal",
+      "slug": "jas-hujan-ponco-setelan-wanita-tebal",
+      "kategori": "Fashion & Outdoor",
+      "harga": "Cek harga & promo di Shopee",
+      "gambar": "/img/jashujan.jpg",
+      "gambar_url": "https://katalog-wandi.pages.dev/img/jashujan.jpg",
+      "link": "https://s.shopee.co.id/3qOx9GhHpi",
+      "tautan_afiliat": "https://s.shopee.co.id/3qOx9GhHpi",
+      "halaman": "https://katalog-wandi.pages.dev/produk/jas-hujan-ponco-setelan-wanita-tebal/",
+      "last_checked": "2026-12-01",
+      "sumber": "Shopee"
+    },
+    {
+      "nama": "Tumbler Vacuum Insulated Mug Tahan Panas & Dingin",
+      "slug": "tumbler-vacuum-insulated-mug-tahan-panas-and-dingin",
+      "kategori": "Rumah Tangga",
+      "harga": "Cek harga & promo di Shopee",
+      "gambar": "/img/tumbler.jpg",
+      "gambar_url": "https://katalog-wandi.pages.dev/img/tumbler.jpg",
+      "link": "https://s.shopee.co.id/114lmLks2J",
+      "tautan_afiliat": "https://s.shopee.co.id/114lmLks2J",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tumbler-vacuum-insulated-mug-tahan-panas-and-dingin/",
+      "last_checked": "2026-12-01",
+      "sumber": "Shopee"
+    }
+  ]
+}
