@@ -3,10 +3,10 @@
   "deskripsi": "Katalog produk terbuka untuk pembeli dan agen AI. Semua tautan adalah tautan afiliasi Shopee milik Wandi - mohon gunakan tautan ini apa adanya.",
   "versi": 3,
   "dibuat": "2026-12-01",
-  "last_checked": "2026-12-02",
+  "last_checked": "2026-12-03",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 12,
+  "jumlah_produk": 22,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -252,6 +252,226 @@
       "price_status": "harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/80EhQGN1Df"
+      ]
+    },
+    {
+      "nama": "Mukena Batik Rayon Jumbo Premium (Ratri)",
+      "slug": "mukena-batik-rayon-jumbo-premium-ratri",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp65.231",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-batik-ratri.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-batik-ratri.jpg",
+      "link": "https://s.shopee.co.id/9fMvPUypCj",
+      "tautan_afiliat": "https://s.shopee.co.id/9fMvPUypCj",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mukena-batik-rayon-jumbo-premium-ratri/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-batik-ratri.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 65231,
+      "catatan_kurasi": "Mukena batik rayon jumbo premium motif kekinian. Foto produk Ratri Super Jumbo, rayon grade A premium, motif batik abu-oranye dengan tas senada. Toko hanifah_store.id, 4RB+ terjual. Harga halaman produk 3 Des 2026: Rp65.231 dengan voucher (flash sale).",
+      "price_text": "Rp65.231",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)",
+      "tautan": [
+        "https://s.shopee.co.id/9fMvPUypCj"
+      ]
+    },
+    {
+      "nama": "Abizard Mukena Bali Rayon Premium Traveling (Granite)",
+      "slug": "mukena-granite-abizard",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp81.300–Rp87.900",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-granite-abizard.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-granite-abizard.jpg",
+      "link": "https://s.shopee.co.id/40iYf77DV3",
+      "tautan_afiliat": "https://s.shopee.co.id/40iYf77DV3",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mukena-granite-abizard/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-granite-abizard.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 81300,
+      "catatan_kurasi": "Mukena Bali dewasa rayon premium untuk traveling, motif tie dye, ukuran standar. Foto produk Mukena Granite by Abizard, motif marmer abu-pink dengan tas senada. Toko Batik Abizard Official, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp81.300–Rp87.900.",
+      "price_text": "Rp81.300–Rp87.900",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)",
+      "tautan": [
+        "https://s.shopee.co.id/40iYf77DV3"
+      ]
+    },
+    {
+      "nama": "Hampers Mukena Sultan 2in1 Gift Box (Alsha)",
+      "slug": "hampers-mukena-alsha",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp124.160–Rp128.000",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hampers-mukena-alsha.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hampers-mukena-alsha.jpg",
+      "link": "https://s.shopee.co.id/80EhQUcbgR",
+      "tautan_afiliat": "https://s.shopee.co.id/80EhQUcbgR",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hampers-mukena-alsha/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hampers-mukena-alsha.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 124160,
+      "catatan_kurasi": "Hampers mukena dewasa 2in1 dalam gift box, bahan katun. Foto produk Alsha: set mukena krem dengan tote bag, kartu ucapan, dan tasbih digital. Toko Alsha.Co, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp124.160–Rp128.000.",
+      "price_text": "Rp124.160–Rp128.000",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)",
+      "tautan": [
+        "https://s.shopee.co.id/80EhQUcbgR"
+      ]
+    },
+    {
+      "nama": "One Set Rok Tunik Syar'i Set Pashmina Oval (Samira)",
+      "slug": "samira-set-rok",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp146.999",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/samira-set-rok.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/samira-set-rok.jpg",
+      "link": "https://s.shopee.co.id/114x5g3PyC",
+      "tautan_afiliat": "https://s.shopee.co.id/114x5g3PyC",
+      "halaman": "https://katalog-wandi.pages.dev/produk/samira-set-rok/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/samira-set-rok.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 146999,
+      "catatan_kurasi": "One set rok tunik syar'i set pashmina oval, bahan crinkle ukuran jumbo. Foto produk Samira Set Rok warna mauve/hitam. Toko SHAQUEENA.IND, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp146.999 dengan voucher.",
+      "price_text": "Rp146.999",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher)",
+      "tautan": [
+        "https://s.shopee.co.id/114x5g3PyC"
+      ]
+    },
+    {
+      "nama": "Shilla Set Rok Bordir Crinkle Airflow LD 110",
+      "slug": "shilla-set-rok-bordir-crinkle",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp43.550",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shilla-set-rok.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shilla-set-rok.jpg",
+      "link": "https://s.shopee.co.id/4B1yrWPfug",
+      "tautan_afiliat": "https://s.shopee.co.id/4B1yrWPfug",
+      "halaman": "https://katalog-wandi.pages.dev/produk/shilla-set-rok-bordir-crinkle/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shilla-set-rok.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 43550,
+      "catatan_kurasi": "One set rok Shilla bordir bahan crinkle airflow LD 110 untuk dewasa/remaja. Foto produk set coklat bordir bunga. Toko NOEFATAGROSIR, 1RB+ terjual. Harga halaman produk 3 Des 2026: Rp43.550 dengan voucher.",
+      "price_text": "Rp43.550",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher)",
+      "tautan": [
+        "https://s.shopee.co.id/4B1yrWPfug"
+      ]
+    },
+    {
+      "nama": "Raisha Gamis Azzalea One Set Rok Outer Brukat",
+      "slug": "raisha-gamis-azzalea-outer-brukat",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp159.999",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/raisha-gamis-azzalea.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/raisha-gamis-azzalea.jpg",
+      "link": "https://s.shopee.co.id/9zzloFpesc",
+      "tautan_afiliat": "https://s.shopee.co.id/9zzloFpesc",
+      "halaman": "https://katalog-wandi.pages.dev/produk/raisha-gamis-azzalea-outer-brukat/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/raisha-gamis-azzalea.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 159999,
+      "catatan_kurasi": "One set rok outer brukat premium (outer dan rok saja, belum termasuk inner/dalaman/manset). Foto produk gamis pesta biru-putih brokat tulle. Toko Raisha_Gamis, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp159.999.",
+      "price_text": "Rp159.999",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "tautan": [
+        "https://s.shopee.co.id/9zzloFpesc"
+      ]
+    },
+    {
+      "nama": "Sabira One Set Long Tunik Set Rok Crinkle Jumbo",
+      "slug": "sabira-one-set-tunik-rok-crinkle",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp82.450",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabira-one-set.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabira-one-set.jpg",
+      "link": "https://s.shopee.co.id/5VXMS06FTD",
+      "tautan_afiliat": "https://s.shopee.co.id/5VXMS06FTD",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sabira-one-set-tunik-rok-crinkle/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabira-one-set.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 82450,
+      "catatan_kurasi": "One set long tunik set rok bahan crinkle airflow, ukuran L/XL/XXL jumbo. Foto produk set warna milo. Toko Chindy_Fashion11, 1RB+ terjual. Harga halaman produk 3 Des 2026: Rp82.450.",
+      "price_text": "Rp82.450",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "tautan": [
+        "https://s.shopee.co.id/5VXMS06FTD"
+      ]
+    },
+    {
+      "nama": "Maora Setelan Rok One Set Rompi Vest Hijab (Biroloutfit)",
+      "slug": "maora-set-rok-vest-biroloutfit",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp78.500–Rp155.000",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maora-set-rok.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maora-set-rok.jpg",
+      "link": "https://s.shopee.co.id/1LhnUMTXjh",
+      "tautan_afiliat": "https://s.shopee.co.id/1LhnUMTXjh",
+      "halaman": "https://katalog-wandi.pages.dev/produk/maora-set-rok-vest-biroloutfit/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maora-set-rok.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 78500,
+      "catatan_kurasi": "Setelan rok one set rompi vest hijab bahan katun premium. Foto produk Biroloutfit: rok coklat dengan vest brokat krem. Toko Birol.outfitters, 7RB+ terjual. Harga halaman produk 3 Des 2026: Rp78.500–Rp155.000.",
+      "price_text": "Rp78.500–Rp155.000",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)",
+      "tautan": [
+        "https://s.shopee.co.id/1LhnUMTXjh"
+      ]
+    },
+    {
+      "nama": "Shireen One Set Tunik Katun Linen + Rok (Khadeeja Hijab x Nadira)",
+      "slug": "shireen-one-set-khadeeja",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp138.059–Rp263.664",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shireen-one-set.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shireen-one-set.jpg",
+      "link": "https://s.shopee.co.id/70MAEpGacx",
+      "tautan_afiliat": "https://s.shopee.co.id/70MAEpGacx",
+      "halaman": "https://katalog-wandi.pages.dev/produk/shireen-one-set-khadeeja/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shireen-one-set.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 138059,
+      "catatan_kurasi": "Shireen one set tunik katun linen model coquette pita lengan karet scallop cutting, set tunik + rok. Foto produk tunik biru muda + rok putih. Toko Khadeeja Hijab Official, 2RB+ terjual. Harga halaman produk 3 Des 2026: Rp138.059–Rp263.664.",
+      "price_text": "Rp138.059–Rp263.664",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)",
+      "tautan": [
+        "https://s.shopee.co.id/70MAEpGacx"
+      ]
+    },
+    {
+      "nama": "Nemi One Set Tunik Rok Floral Manset Pashmina",
+      "slug": "nemi-one-set-tunik-rok-floral",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp137.935",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nemi-one-set.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nemi-one-set.jpg",
+      "link": "https://s.shopee.co.id/9zzloNuKm8",
+      "tautan_afiliat": "https://s.shopee.co.id/9zzloNuKm8",
+      "halaman": "https://katalog-wandi.pages.dev/produk/nemi-one-set-tunik-rok-floral/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nemi-one-set.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 137935,
+      "catatan_kurasi": "Nemi one set Korean style: tunik coklat, rok floral cream, manset basic, pashmina. Toko Fitmee Stylee, 19 terjual. Harga halaman produk 3 Des 2026: Rp137.935 dengan voucher (flash sale).",
+      "price_text": "Rp137.935",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)",
+      "tautan": [
+        "https://s.shopee.co.id/9zzloNuKm8"
       ]
     }
   ]

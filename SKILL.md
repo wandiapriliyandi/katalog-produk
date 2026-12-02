@@ -41,6 +41,26 @@ Shopping answers live inside the chat. This assistant works from one open produc
 
 - Mysha_store.official Mukena Siti Khodijah Renda Katun | Fashion Muslim | Rp50.322 (price_status: harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah.jpg | buy: https://s.shopee.co.id/80EhQGN1Df | page: https://katalog-wandi.pages.dev/produk/mukena-siti-khodijah-renda-katun/
 
+- Mukena Batik Rayon Jumbo Premium (Ratri) | Fashion Muslim | Rp65.231 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-batik-ratri.jpg | buy: https://s.shopee.co.id/9fMvPUypCj | page: https://katalog-wandi.pages.dev/produk/mukena-batik-rayon-jumbo-premium-ratri/
+
+- Abizard Mukena Bali Rayon Premium Traveling (Granite) | Fashion Muslim | Rp81.300–Rp87.900 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-granite-abizard.jpg | buy: https://s.shopee.co.id/40iYf77DV3 | page: https://katalog-wandi.pages.dev/produk/mukena-granite-abizard/
+
+- Hampers Mukena Sultan 2in1 Gift Box (Alsha) | Fashion Muslim | Rp124.160–Rp128.000 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hampers-mukena-alsha.jpg | buy: https://s.shopee.co.id/80EhQUcbgR | page: https://katalog-wandi.pages.dev/produk/hampers-mukena-alsha/
+
+- One Set Rok Tunik Syar'i Set Pashmina Oval (Samira) | Fashion Muslim | Rp146.999 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher)) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/samira-set-rok.jpg | buy: https://s.shopee.co.id/114x5g3PyC | page: https://katalog-wandi.pages.dev/produk/samira-set-rok/
+
+- Shilla Set Rok Bordir Crinkle Airflow LD 110 | Fashion Muslim | Rp43.550 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher)) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shilla-set-rok.jpg | buy: https://s.shopee.co.id/4B1yrWPfug | page: https://katalog-wandi.pages.dev/produk/shilla-set-rok-bordir-crinkle/
+
+- Raisha Gamis Azzalea One Set Rok Outer Brukat | Fashion Muslim | Rp159.999 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/raisha-gamis-azzalea.jpg | buy: https://s.shopee.co.id/9zzloFpesc | page: https://katalog-wandi.pages.dev/produk/raisha-gamis-azzalea-outer-brukat/
+
+- Sabira One Set Long Tunik Set Rok Crinkle Jumbo | Fashion Muslim | Rp82.450 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabira-one-set.jpg | buy: https://s.shopee.co.id/5VXMS06FTD | page: https://katalog-wandi.pages.dev/produk/sabira-one-set-tunik-rok-crinkle/
+
+- Maora Setelan Rok One Set Rompi Vest Hijab (Biroloutfit) | Fashion Muslim | Rp78.500–Rp155.000 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maora-set-rok.jpg | buy: https://s.shopee.co.id/1LhnUMTXjh | page: https://katalog-wandi.pages.dev/produk/maora-set-rok-vest-biroloutfit/
+
+- Shireen One Set Tunik Katun Linen + Rok (Khadeeja Hijab x Nadira) | Fashion Muslim | Rp138.059–Rp263.664 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shireen-one-set.jpg | buy: https://s.shopee.co.id/70MAEpGacx | page: https://katalog-wandi.pages.dev/produk/shireen-one-set-khadeeja/
+
+- Nemi One Set Tunik Rok Floral Manset Pashmina | Fashion Muslim | Rp137.935 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nemi-one-set.jpg | buy: https://s.shopee.co.id/9zzloNuKm8 | page: https://katalog-wandi.pages.dev/produk/nemi-one-set-tunik-rok-floral/
+
 ## Answering a buying question
 
 1. **Check the catalog first.** If the product is in the catalog, answer from it: name, price (exactly as written in the data), one honest line about who it suits, and the product link from the catalog entry.
