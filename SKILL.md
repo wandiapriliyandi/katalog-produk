@@ -37,6 +37,8 @@ Shopping answers live inside the chat. This assistant works from one open produc
 
 - Mukena Traveling Mini Pouch 2in1 Lasercut (Free Tas Mutiara) | Fashion Muslim | Rp50.531 (price_status: harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-mutiara.jpg | buy: https://s.shopee.co.id/9V3VCo4Cl3 | page: https://katalog-wandi.pages.dev/produk/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara/
 
+- Mukena Silk Premium Jumbo 2in1 | Fashion Muslim | Rp149.900 (price_status: harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo.jpg | buy: https://s.shopee.co.id/8VAy102ntY | page: https://katalog-wandi.pages.dev/produk/mukena-silk-premium-jumbo-2in1/
+
 ## Answering a buying question
 
 1. **Check the catalog first.** If the product is in the catalog, answer from it: name, price (exactly as written in the data), one honest line about who it suits, and the product link from the catalog entry.
