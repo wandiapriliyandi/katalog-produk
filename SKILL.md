@@ -33,6 +33,8 @@ Shopping answers live inside the chat. This assistant works from one open produc
 
 - Latifa - Mukena Falisha Dewasa 2in1 Katun Foil Renda Mewah Bahan Adem (Free Tas) | Fashion Muslim | Rp95.400 (price_status: harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-falisha-latifa.jpg | buy: https://s.shopee.co.id/1gKdqxifbC | page: https://katalog-wandi.pages.dev/produk/mukena-falisha-latifa-2in1-katun-foil-renda/
 
+- Mukena Melati Dewasa Rayon Premium Bordir Mix Renda Jumbo (Free Tas) | Fashion Muslim | Rp59.500 (price_status: harga dari kartu daftar Shopee Affiliate 2 Des 2026 untuk mukena rayon motif melati — cek tautan untuk harga & promo terbaru) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati.jpg | buy: https://s.shopee.co.id/AUw2OKYfVh | page: https://katalog-wandi.pages.dev/produk/mukena-melati-rayon-bordir-renda-jumbo/
+
 ## Answering a buying question
 
 1. **Check the catalog first.** If the product is in the catalog, answer from it: name, price (exactly as written in the data), one honest line about who it suits, and the product link from the catalog entry.
