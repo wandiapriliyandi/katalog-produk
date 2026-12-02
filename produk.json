@@ -6,7 +6,7 @@
   "last_checked": "2026-12-03",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 80,
+  "jumlah_produk": 81,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -1911,6 +1911,31 @@
       "catatan_kurasi": "Sambal cumi cabe ijo homemade siap makan 120g, varian lain: teri kecombrang, ayam daun jeruk. Harga dengan voucher. Toko Sambal Makbe, 483 terjual. Harga halaman produk 3 Des 2026: Rp27.948.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
       "url": "produk/sambal-cumi-cabe-ijo-makbe/"
+    },
+    {
+      "slug": "eniqno-kemeja-pria-lengan-pendek-katun-linen-sage",
+      "nama": "Eniqno Kemeja Pria Lengan Pendek Katun Linen Sage",
+      "gambar": "img/eniqno-kemeja-pria-lengan-pendek-katun-linen-sage.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/AAJC9s1IbB"
+      ],
+      "harga_dari": "Rp115.305",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Eniqno Official Store",
+      "nama_halaman_produk": "Eniqno - Kemeja Pria Lengan Pendek Katun Linen - Sage",
+      "deskripsi": "Kemeja basic pria lengan pendek berbahan katun linen, tekstur lembut, adem, tidak menerawang; ukuran M, L, XL; banyak pilihan warna (sage, hitam, dusty, biru denim, dll). Harga dengan voucher.",
+      "tags": [
+        "kemeja pria",
+        "katun linen",
+        "lengan pendek",
+        "eniqno",
+        "sage"
+      ],
+      "catatan_kurasi": "Kemeja basic pria lengan pendek berbahan katun linen, tekstur lembut, adem, tidak menerawang; ukuran M, L, XL; banyak pilihan warna (sage, hitam, dusty, biru denim, dll). Harga dengan voucher. Toko Eniqno Official Store, 5RB+ terjual. Harga halaman produk 3 Des 2026: Rp115.305.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/eniqno-kemeja-pria-lengan-pendek-katun-linen-sage/"
     }
   ]
 }

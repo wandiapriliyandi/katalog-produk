@@ -145,3 +145,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Sambal Dapoer Sumedang Baby Cumi & Varian Lain (`sambal-dapoer-sumedang-baby-cumi`) — mulai Rp26.090–Rp27.600
 - Mancuy Ceker Mercon Tanpa Tulang Lauk Siap Saji (`mancuy-ceker-mercon-tanpa-tulang`) — mulai Rp24.172–Rp39.438
 - Sambal Cumi Cabe Ijo 120g Makbe (`sambal-cumi-cabe-ijo-makbe`) — mulai Rp27.948
+- Eniqno Kemeja Pria Lengan Pendek Katun Linen Sage (`eniqno-kemeja-pria-lengan-pendek-katun-linen-sage`) — mulai Rp115.305
