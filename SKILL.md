@@ -85,3 +85,10 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Every price carries its check date; an old price is labelled old, never presented as current.
 - Out-of-stock or removed products are flagged, not silently hidden.
 - Keep chat answers short and clear, with the product link inside the answer.
+
+## Snapshot produk
+
+- Hijab Bergo Syar'i Instan Ukuran XL / Khimar Jersey Jumbo (`hijab-bergo-syari-instan-xl-khimar-jersey-jumbo`) — mulai Rp33.233
+- Khaileena Hijab Segiempat Motif Voal Premium Edisi Ramadhan Lebaran (`khaileena-hijab-segiempat-motif-voal-premium`) — mulai Rp56.000–Rp75.000
+- Hijab Segiempat Bella Square Polos (`hijab-segiempat-bella-square-polos`) — mulai Rp8.527–Rp13.500
+- Hi'shoScarves Hijab Segi Empat Voal Motif Series Brianna (`hisho-scarves-segiempat-voal-motif-brianna`) — mulai Rp36.364–Rp36.900
