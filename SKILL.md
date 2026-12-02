@@ -92,3 +92,35 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Khaileena Hijab Segiempat Motif Voal Premium Edisi Ramadhan Lebaran (`khaileena-hijab-segiempat-motif-voal-premium`) — mulai Rp56.000–Rp75.000
 - Hijab Segiempat Bella Square Polos (`hijab-segiempat-bella-square-polos`) — mulai Rp8.527–Rp13.500
 - Hi'shoScarves Hijab Segi Empat Voal Motif Series Brianna (`hisho-scarves-segiempat-voal-motif-brianna`) — mulai Rp36.364–Rp36.900
+- Kulsoem Khimar Arafa Hijab Instan Syari Non Pet Jersey (`kulsoem-khimar-arafa-jersey`) — mulai Rp16.000–Rp59.700
+- Elmitha Pashmina Instan Inner Oval Tutup Leher Royal Jersey (`elmitha-pashmina-instan-inner-oval-royal-jersey`) — mulai Rp50.016–Rp57.230
+- Elhasna Hijab Pashmina Rayon Kaos Premium Turkish Shawl (`elhasna-pashmina-rayon-kaos-premium`) — mulai Rp57.133 (voucher)
+- ZanoO Pasmina Melisae Oval Instan Daily (`zanoo-pasmina-melisae-oval-instan`) — mulai Rp28.900
+- Diens Hijab Pashmina 200x75 Ceruty Babydoll (`diens-pashmina-ceruty-babydoll-200x75`) — mulai Rp30.000
+- Hijab Segi Empat Nur Sinar Azara Glamour (`azara-segiempat-nur-sinar-glamour`) — mulai Rp17.200–Rp22.750
+- ZanoO Marisa XL Hijab Instan Jumbo Khimar Bergo (`zanoo-marisa-xl-hijab-instan-jumbo`) — mulai Rp40.300
+- Pasmina Inner Jersey Nutup Leher Oval Instan (`pasmina-inner-jersey-nutup-leher`) — mulai Rp23.521–Rp35.000
+- Zain Collection Hijab Bergo Ovalia Instan Pet Antem Jersey Korea (`zain-bergo-ovalia-jersey-korea`) — mulai Rp34.999–Rp70.000
+- Rinmu.id Ciput Tali Kaos Rayon Inner Basic Premium (`rinmu-ciput-tali-kaos-rayon`) — mulai Rp5.490 (voucher)
+- Pashmina Ceruty Babydoll Sabyan Premium 150x75 (`pashmina-ceruty-babydoll-sabyan-150x75`) — mulai Rp9.900–Rp24.250
+- Al Hasri Pashmina Rayon Viscose Rania (`al-hasri-pashmina-rayon-viscose-rania`) — mulai Rp40.000 (voucher)
+- RhenoHijab Pashmina Viscose Bamboo Premium (`rheno-pashmina-viscose-bamboo`) — mulai Rp33.519–Rp42.500
+- Hijab Instan Segitiga Jersey Korea (`hijab-instan-segitiga-jersey-korea`) — mulai Rp6.000–Rp15.000
+- Jarum Pentul Mini Silver 150 Pcs (`jarum-pentul-mini-silver-150pcs`) — mulai Rp5.362–Rp8.500
+- Hijab Segi Empat Paris Jadul Varisha Original (`segiempat-paris-jadul-varisha`) — mulai Rp16.399
+- Elzahra Kerudung Segi Empat Jumbo Syar'i Polycatton Lasercut (`elzahra-segiempat-jumbo-syari-polycatton`) — mulai Rp40.000–Rp45.991
+- Hijab Bergo Hasna Tali Jersey Instan (`bergo-hasna-tali-jersey`) — mulai Rp20.374
+- Pashmina Kaos Jersey Premium 50 Warna (`pashmina-kaos-jersey-premium-50-warna`) — mulai Rp13.900 (voucher)
+- JACE Hijab Segiempat Tiedye Bella Square Pollycotton Lasercut (`jace-segiempat-tiedye-bella-square`) — mulai Rp22.000
+- Pin Magnet Hijab Anti Slip Bros Jilbab Magnetik (`pin-magnet-hijab-anti-slip`) — mulai Rp5.599–Rp12.893
+- Zain Collection Oval Jumbo Bergo Khimar Syari Jersey Korea Pet Antem (`zain-oval-jumbo-jersey-korea`) — mulai Rp54.400–Rp70.000
+- Sauqihijab Segiempat Polycotton Syari Jumbo 140 (`sauqihijab-segiempat-polycotton-syari-140`) — mulai Rp55.260–Rp56.970
+- Ulya Hijab Segiempat Tiedye Pollycotton Motif Abstrak (`ulya-segiempat-tiedye-pollycotton`) — mulai Rp7.990–Rp26.990
+- SANSEN.id Pashban XL Pashmina Bandana Tali Syar'i (`sansen-pashban-xl-pashmina-bandana`) — mulai Rp48.900–Rp138.200
+- Hijab Segitiga Inner 2 Layer Pollycotton (`hijab-segitiga-inner-2layer-pollycotton`) — mulai Rp14.092
+- Pashmina Rayon Tencel Pouch (`pashmina-rayon-tencel-pouch`) — mulai Rp33.547–Rp39.006
+- Hijab Rose Turkis Series Jumbo 145 Voal Premium (`hijab-rose-turkis-jumbo-145-voal`) — mulai Rp35.900–Rp52.900
+- Bergo Maryam Cringkle Airflow Tali Premium (`bergo-maryam-cringkle-airflow`) — mulai Rp13.450–Rp13.990
+- Milyarda Hijab Bergo Maudy Instan Syari Stella Premium (`milyarda-bergo-maudy-stella-premium`) — mulai Rp39.800
+- Jilbab Instan Bergo Marisa L Hyget Premium (`bergo-marisa-l-hyget`) — mulai Rp14.800–Rp15.199
+- Jilbab Saudia Segiempat Katun Voal Rawis (`saudia-segiempat-katun-voal-rawis`) — mulai Rp13.500

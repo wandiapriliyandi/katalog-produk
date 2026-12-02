@@ -6,7 +6,7 @@
   "last_checked": "2026-12-03",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 27,
+  "jumlah_produk": 59,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -602,6 +602,802 @@
       "catatan_kurasi": "Hijab segi empat voal motif series Brianna ukuran 110x110 cm, finishing laser cut. Toko HISHO SCARVES Official Store, 6RB+ terjual. Harga halaman produk 3 Des 2026: Rp36.364–Rp36.900.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
       "url": "produk/hisho-scarves-segiempat-voal-motif-brianna/"
+    },
+    {
+      "slug": "kulsoem-khimar-arafa-jersey",
+      "nama": "Kulsoem Khimar Arafa Hijab Instan Syari Non Pet Jersey",
+      "gambar": "img/kulsoem-khimar-arafa-jersey.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/2qWbI7UtO9"
+      ],
+      "harga_dari": "Rp16.000–Rp59.700",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "KULSOEM_HIJAB",
+      "nama_halaman_produk": "Kulsoem - Khimar Arafa | Jilbab Instan Terbaru | Hijab Instan Premium Syari Non Pet | Jersey",
+      "deskripsi": "Khimar instan syari non pet bahan jersey, panjang depan ±100 cm, belakang ±125 cm, lingkar muka 54 cm.",
+      "tags": [
+        "hijab",
+        "khimar",
+        "instan",
+        "syari",
+        "jersey",
+        "kulsoem"
+      ],
+      "catatan_kurasi": "Khimar instan syari non pet bahan jersey, panjang depan ±100 cm, belakang ±125 cm, lingkar muka 54 cm. Toko KULSOEM_HIJAB, 6RB+ terjual. Harga halaman produk 3 Des 2026: Rp16.000–Rp59.700.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/kulsoem-khimar-arafa-jersey/"
+    },
+    {
+      "slug": "elmitha-pashmina-instan-inner-oval-royal-jersey",
+      "nama": "Elmitha Pashmina Instan Inner Oval Tutup Leher Royal Jersey",
+      "gambar": "img/elmitha-pashmina-instan-inner-oval-royal-jersey.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/2BGuUufl0v"
+      ],
+      "harga_dari": "Rp50.016–Rp57.230",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "elmitha_official_shop",
+      "nama_halaman_produk": "PASHMINA INSTAN INNER OVAL TUTUP LEHER ROYAL JERSEY HQ By elmitha hijab",
+      "deskripsi": "Pashmina instan inner oval tutup leher bahan royal jersey premium, ukuran 70x170 cm.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "instan",
+        "inner",
+        "jersey",
+        "elmitha"
+      ],
+      "catatan_kurasi": "Pashmina instan inner oval tutup leher bahan royal jersey premium, ukuran 70x170 cm. Toko elmitha_official_shop, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp50.016–Rp57.230.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/elmitha-pashmina-instan-inner-oval-royal-jersey/"
+    },
+    {
+      "slug": "elhasna-pashmina-rayon-kaos-premium",
+      "nama": "Elhasna Hijab Pashmina Rayon Kaos Premium Turkish Shawl",
+      "gambar": "img/elhasna-pashmina-rayon-kaos-premium.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/2BGuUvVJhQ"
+      ],
+      "harga_dari": "Rp57.133 (voucher)",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Elhasna Official Shop",
+      "nama_halaman_produk": "ELHASNA - Hijab Pashmina Rayon Kaos Premium | Turkish Shawl Elhasna Hijab Polos Adem | Hijab Indonesia Polos Kekinian Daily Wear Wanita | Hijab Pashmina Premium",
+      "deskripsi": "Pashmina polos bahan rayon premium, ukuran 175x60 cm.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "rayon",
+        "polos",
+        "elhasna"
+      ],
+      "catatan_kurasi": "Pashmina polos bahan rayon premium, ukuran 175x60 cm. Toko Elhasna Official Shop, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp57.133 (voucher).",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/elhasna-pashmina-rayon-kaos-premium/"
+    },
+    {
+      "slug": "zanoo-pasmina-melisae-oval-instan",
+      "nama": "ZanoO Pasmina Melisae Oval Instan Daily",
+      "gambar": "img/zanoo-pasmina-melisae-oval-instan.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/5LDwGljfSQ"
+      ],
+      "harga_dari": "Rp28.900",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Z a n o O hijab",
+      "nama_halaman_produk": "ZANOO PASMINA MELISAE - PASMINA OVAL PASMINA INSTAN DAILY BY ZANOO",
+      "deskripsi": "Pasmina oval instan bahan jersey joya, panjang depan 120 cm, belakang 75 cm.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "oval",
+        "instan",
+        "jersey",
+        "zanoo"
+      ],
+      "catatan_kurasi": "Pasmina oval instan bahan jersey joya, panjang depan 120 cm, belakang 75 cm. Toko Z a n o O hijab, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp28.900.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/zanoo-pasmina-melisae-oval-instan/"
+    },
+    {
+      "slug": "diens-pashmina-ceruty-babydoll-200x75",
+      "nama": "Diens Hijab Pashmina 200x75 Ceruty Babydoll",
+      "gambar": "img/diens-pashmina-ceruty-babydoll-200x75.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/9Kk528KpFA"
+      ],
+      "harga_dari": "Rp30.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Diens Hijab",
+      "nama_halaman_produk": "Diens - Hijab Pashmina 200x75 Ceruty Babydoll - Pashmina Turkish Shawl Heavy Chiffon",
+      "deskripsi": "Pashmina ceruty babydoll ukuran 200x75 cm, jahit tepi.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "ceruty",
+        "babydoll",
+        "diens"
+      ],
+      "catatan_kurasi": "Pashmina ceruty babydoll ukuran 200x75 cm, jahit tepi. Toko Diens Hijab, 8RB+ terjual. Harga halaman produk 3 Des 2026: Rp30.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/diens-pashmina-ceruty-babydoll-200x75/"
+    },
+    {
+      "slug": "azara-segiempat-nur-sinar-glamour",
+      "nama": "Hijab Segi Empat Nur Sinar Azara Glamour",
+      "gambar": "img/azara-segiempat-nur-sinar-glamour.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/6L6TSeBE4V"
+      ],
+      "harga_dari": "Rp17.200–Rp22.750",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "SAZAScarf",
+      "nama_halaman_produk": "Hijab Segi Empat Nur Sinar Azara// Hijab Segi Empat Nur Sinaran Azara// Hijab Segi Empat Gliter// Hijab Segi Empat Glamour",
+      "deskripsi": "Hijab segi empat bahan sinar glamour, ukuran 110x110 cm.",
+      "tags": [
+        "hijab",
+        "segiempat",
+        "azara",
+        "glamour"
+      ],
+      "catatan_kurasi": "Hijab segi empat bahan sinar glamour, ukuran 110x110 cm. Toko SAZAScarf, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp17.200–Rp22.750.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/azara-segiempat-nur-sinar-glamour/"
+    },
+    {
+      "slug": "zanoo-marisa-xl-hijab-instan-jumbo",
+      "nama": "ZanoO Marisa XL Hijab Instan Jumbo Khimar Bergo",
+      "gambar": "img/zanoo-marisa-xl-hijab-instan-jumbo.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/3VmI5TTNwt"
+      ],
+      "harga_dari": "Rp40.300",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Z a n o O hijab",
+      "nama_halaman_produk": "ZANOO - XL MARISA HIJAB INSTAN JUMBO KHIMAR HIJAB BERGO JUMBO",
+      "deskripsi": "Hijab instan jumbo bahan jersey, ukuran XL panjang 90 cm lebar 110 cm.",
+      "tags": [
+        "hijab",
+        "instan",
+        "jumbo",
+        "khimar",
+        "bergo",
+        "zanoo"
+      ],
+      "catatan_kurasi": "Hijab instan jumbo bahan jersey, ukuran XL panjang 90 cm lebar 110 cm. Toko Z a n o O hijab, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp40.300.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/zanoo-marisa-xl-hijab-instan-jumbo/"
+    },
+    {
+      "slug": "pasmina-inner-jersey-nutup-leher",
+      "nama": "Pasmina Inner Jersey Nutup Leher Oval Instan",
+      "gambar": "img/pasmina-inner-jersey-nutup-leher.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/9zzlpQlsgk"
+      ],
+      "harga_dari": "Rp23.521–Rp35.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "hijab official store",
+      "nama_halaman_produk": "PASMINA INNER JERSEY NUTUP LEHER | PASHMINA INNER OVAL | PASMINA INSTAN INER",
+      "deskripsi": "Pasmina inner oval nutup leher bahan jersey spandex, ukuran 180x80 cm, inner ninja PD 40 cm.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "inner",
+        "jersey",
+        "instan"
+      ],
+      "catatan_kurasi": "Pasmina inner oval nutup leher bahan jersey spandex, ukuran 180x80 cm, inner ninja PD 40 cm. Toko hijab official store, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp23.521–Rp35.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/pasmina-inner-jersey-nutup-leher/"
+    },
+    {
+      "slug": "zain-bergo-ovalia-jersey-korea",
+      "nama": "Zain Collection Hijab Bergo Ovalia Instan Pet Antem Jersey Korea",
+      "gambar": "img/zain-bergo-ovalia-jersey-korea.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/6An3GPmGGx"
+      ],
+      "harga_dari": "Rp34.999–Rp70.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Zain Collection Official",
+      "nama_halaman_produk": "Zain Collection - Hijab Bergo Ovalia Kerudung Instan Size M L XL Jumbo Pet Antem Jersey Korea Premium Adem Nyaman",
+      "deskripsi": "Bergo instan pet antem bahan jersey Korea premium, tersedia size M, L, XL jumbo.",
+      "tags": [
+        "hijab",
+        "bergo",
+        "instan",
+        "jersey korea",
+        "zain"
+      ],
+      "catatan_kurasi": "Bergo instan pet antem bahan jersey Korea premium, tersedia size M, L, XL jumbo. Toko Zain Collection Official, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp34.999–Rp70.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/zain-bergo-ovalia-jersey-korea/"
+    },
+    {
+      "slug": "rinmu-ciput-tali-kaos-rayon",
+      "nama": "Rinmu.id Ciput Tali Kaos Rayon Inner Basic Premium",
+      "gambar": "img/rinmu-ciput-tali-kaos-rayon.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/6VPtf2ctCz"
+      ],
+      "harga_dari": "Rp5.490 (voucher)",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "aksesori",
+      "toko": "Rinmu.id",
+      "nama_halaman_produk": "Rinmu.id - CIPUT TALI KAOS RAYON / INNER BASIC KAOS PREMIUM",
+      "deskripsi": "Ciput tali inner basic bahan kaos rayon premium.",
+      "tags": [
+        "ciput",
+        "inner",
+        "rayon",
+        "rinmu"
+      ],
+      "catatan_kurasi": "Ciput tali inner basic bahan kaos rayon premium. Toko Rinmu.id, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp5.490 (voucher).",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/rinmu-ciput-tali-kaos-rayon/"
+    },
+    {
+      "slug": "pashmina-ceruty-babydoll-sabyan-150x75",
+      "nama": "Pashmina Ceruty Babydoll Sabyan Premium 150x75",
+      "gambar": "img/pashmina-ceruty-babydoll-sabyan-150x75.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/LpGJjCsuC"
+      ],
+      "harga_dari": "Rp9.900–Rp24.250",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "R2 Hijab",
+      "nama_halaman_produk": "[COD] PASHMINA CERUTY BABYDOLL/HIJAB PASHMINA SABYAN PREMIUM 150X75",
+      "deskripsi": "Pashmina bahan ceruty babydoll ukuran 150x75 cm.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "ceruty",
+        "babydoll",
+        "sabyan"
+      ],
+      "catatan_kurasi": "Pashmina bahan ceruty babydoll ukuran 150x75 cm. Toko R2 Hijab, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp9.900–Rp24.250.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/pashmina-ceruty-babydoll-sabyan-150x75/"
+    },
+    {
+      "slug": "al-hasri-pashmina-rayon-viscose-rania",
+      "nama": "Al Hasri Pashmina Rayon Viscose Rania",
+      "gambar": "img/al-hasri-pashmina-rayon-viscose-rania.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/9zzlpVb3sz"
+      ],
+      "harga_dari": "Rp40.000 (voucher)",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Al Hasri store",
+      "nama_halaman_produk": "Pashmina Rayon Viscose Rania Kerudung Pashmina Kaos Rayon Strech Elastis Mleyot Bahan Jatuh",
+      "deskripsi": "Pashmina bahan rayon viscose premium yang jatuh dan elastis, ukuran 170x64 cm.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "rayon",
+        "viscose",
+        "al hasri"
+      ],
+      "catatan_kurasi": "Pashmina bahan rayon viscose premium yang jatuh dan elastis, ukuran 170x64 cm. Toko Al Hasri store, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp40.000 (voucher).",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/al-hasri-pashmina-rayon-viscose-rania/"
+    },
+    {
+      "slug": "rheno-pashmina-viscose-bamboo",
+      "nama": "RhenoHijab Pashmina Viscose Bamboo Premium",
+      "gambar": "img/rheno-pashmina-viscose-bamboo.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/6An3GTcbN2"
+      ],
+      "harga_dari": "Rp33.519–Rp42.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Rheno hijab",
+      "nama_halaman_produk": "RhenoHijab Pashmina Viscose Bamboo Premium | Hijab Kekinian Adem Lembut Nyaman",
+      "deskripsi": "Pashmina bahan modal viscose bamboo premium, ukuran ±170x70 cm.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "viscose",
+        "bamboo",
+        "rheno"
+      ],
+      "catatan_kurasi": "Pashmina bahan modal viscose bamboo premium, ukuran ±170x70 cm. Toko Rheno hijab, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp33.519–Rp42.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/rheno-pashmina-viscose-bamboo/"
+    },
+    {
+      "slug": "hijab-instan-segitiga-jersey-korea",
+      "nama": "Hijab Instan Segitiga Jersey Korea",
+      "gambar": "img/hijab-instan-segitiga-jersey-korea.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/2gDB647Ssg"
+      ],
+      "harga_dari": "Rp6.000–Rp15.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "SakinahFz_Azzahra",
+      "nama_halaman_produk": "HIJAB INSTAN SEGITIGA JERSEY/JILBAB SEGITIGA INSTAN JERSEY KOREA",
+      "deskripsi": "Hijab instan segitiga bahan jersey Korea, panjang depan 80 cm, belakang 75 cm, lingkar wajah 54 cm.",
+      "tags": [
+        "hijab",
+        "instan",
+        "segitiga",
+        "jersey"
+      ],
+      "catatan_kurasi": "Hijab instan segitiga bahan jersey Korea, panjang depan 80 cm, belakang 75 cm, lingkar wajah 54 cm. Toko SakinahFz_Azzahra, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp6.000–Rp15.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/hijab-instan-segitiga-jersey-korea/"
+    },
+    {
+      "slug": "jarum-pentul-mini-silver-150pcs",
+      "nama": "Jarum Pentul Mini Silver 150 Pcs",
+      "gambar": "img/jarum-pentul-mini-silver-150pcs.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/2LaKhSqSLg"
+      ],
+      "harga_dari": "Rp5.362–Rp8.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "aksesori",
+      "toko": "HomeSweetLuin",
+      "nama_halaman_produk": "Jarum Pentul Mini Silver 150 pcs Kemasan Plastik Klip – Ukuran 2,5 cm Tajam untuk Hijab Jahit dan Kerajinan",
+      "deskripsi": "Jarum pentul mini silver stainless steel ukuran ±2,5 cm, isi ±150 pcs kemasan plastik klip.",
+      "tags": [
+        "jarum pentul",
+        "aksesori hijab",
+        "jahit"
+      ],
+      "catatan_kurasi": "Jarum pentul mini silver stainless steel ukuran ±2,5 cm, isi ±150 pcs kemasan plastik klip. Toko HomeSweetLuin, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp5.362–Rp8.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/jarum-pentul-mini-silver-150pcs/"
+    },
+    {
+      "slug": "segiempat-paris-jadul-varisha",
+      "nama": "Hijab Segi Empat Paris Jadul Varisha Original",
+      "gambar": "img/segiempat-paris-jadul-varisha.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/9Kk52LkN5o"
+      ],
+      "harga_dari": "Rp16.399",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "ATHAR _HIJAB",
+      "nama_halaman_produk": "Hijab Segi Empat Paris Jadul Varisha Original || Paris Jadul",
+      "deskripsi": "Hijab segi empat bahan katun Paris, ukuran 110x110 cm.",
+      "tags": [
+        "hijab",
+        "segiempat",
+        "paris",
+        "varisha"
+      ],
+      "catatan_kurasi": "Hijab segi empat bahan katun Paris, ukuran 110x110 cm. Toko ATHAR _HIJAB, 8RB+ terjual. Harga halaman produk 3 Des 2026: Rp16.399.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/segiempat-paris-jadul-varisha/"
+    },
+    {
+      "slug": "elzahra-segiempat-jumbo-syari-polycatton",
+      "nama": "Elzahra Kerudung Segi Empat Jumbo Syar'i Polycatton Lasercut",
+      "gambar": "img/elzahra-segiempat-jumbo-syari-polycatton.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/5qACrwNpKR"
+      ],
+      "harga_dari": "Rp40.000–Rp45.991",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "elzahra official",
+      "nama_halaman_produk": "KERUDUNG HIJAB SEGI EMPAT BESAR JUMBO SYAR'I POLYCATTON PREMIUM ELZAHRA LASERCUT TERLARIS MURAH",
+      "deskripsi": "Kerudung segi empat jumbo syar'i bahan polycatton premium grade A, ukuran ±150x150 cm, finishing lasercut.",
+      "tags": [
+        "hijab",
+        "segiempat",
+        "jumbo",
+        "syari",
+        "polycatton",
+        "elzahra"
+      ],
+      "catatan_kurasi": "Kerudung segi empat jumbo syar'i bahan polycatton premium grade A, ukuran ±150x150 cm, finishing lasercut. Toko elzahra official, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp40.000–Rp45.991.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/elzahra-segiempat-jumbo-syari-polycatton/"
+    },
+    {
+      "slug": "bergo-hasna-tali-jersey",
+      "nama": "Hijab Bergo Hasna Tali Jersey Instan",
+      "gambar": "img/bergo-hasna-tali-jersey.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/4qHfg8MUlC"
+      ],
+      "harga_dari": "Rp20.374",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Alif suplier hijab",
+      "nama_halaman_produk": "Hijab Bergo Jersey Jilbab Tali / Bergo Hasna Tali Terbaru / Jilbab Instan / Bergo Tali Jersey",
+      "deskripsi": "Bergo tali instan bahan jersey premium model oval, ukuran ±70x80 cm.",
+      "tags": [
+        "hijab",
+        "bergo",
+        "tali",
+        "jersey",
+        "instan"
+      ],
+      "catatan_kurasi": "Bergo tali instan bahan jersey premium model oval, ukuran ±70x80 cm. Toko Alif suplier hijab, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp20.374.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/bergo-hasna-tali-jersey/"
+    },
+    {
+      "slug": "pashmina-kaos-jersey-premium-50-warna",
+      "nama": "Pashmina Kaos Jersey Premium 50 Warna",
+      "gambar": "img/pashmina-kaos-jersey-premium-50-warna.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/20xUIw7Ius"
+      ],
+      "harga_dari": "Rp13.900 (voucher)",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "dyr_id",
+      "nama_halaman_produk": "Pashmina Kaos Jersey Premium 50 Warna | Kerudung Pasmina Kaos Flowy | Hijab Jilbab",
+      "deskripsi": "Pashmina bahan kaos jersey premium flowy, ukuran 75x175 cm, banyak pilihan warna.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "kaos",
+        "jersey"
+      ],
+      "catatan_kurasi": "Pashmina bahan kaos jersey premium flowy, ukuran 75x175 cm, banyak pilihan warna. Toko dyr_id, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp13.900 (voucher).",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/pashmina-kaos-jersey-premium-50-warna/"
+    },
+    {
+      "slug": "jace-segiempat-tiedye-bella-square",
+      "nama": "JACE Hijab Segiempat Tiedye Bella Square Pollycotton Lasercut",
+      "gambar": "img/jace-segiempat-tiedye-bella-square.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/3VmI5jeet7"
+      ],
+      "harga_dari": "Rp22.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "JACE OFFICIAL",
+      "nama_halaman_produk": "JACE HIJAB SEGIEMPAT TIEDYE Kerudung Bella Square Pollycotton Motif Abstrak Sembur Lasercut",
+      "deskripsi": "Hijab segiempat tiedye motif abstrak bahan polycotton, ukuran 115x115 cm, finishing lasercut.",
+      "tags": [
+        "hijab",
+        "segiempat",
+        "tiedye",
+        "polycotton",
+        "jace"
+      ],
+      "catatan_kurasi": "Hijab segiempat tiedye motif abstrak bahan polycotton, ukuran 115x115 cm, finishing lasercut. Toko JACE OFFICIAL, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp22.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/jace-segiempat-tiedye-bella-square/"
+    },
+    {
+      "slug": "pin-magnet-hijab-anti-slip",
+      "nama": "Pin Magnet Hijab Anti Slip Bros Jilbab Magnetik",
+      "gambar": "img/pin-magnet-hijab-anti-slip.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/1qe46gS6f6"
+      ],
+      "harga_dari": "Rp5.599–Rp12.893",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "aksesori",
+      "toko": "YARRA STORE",
+      "nama_halaman_produk": "Pin Magnet Hijab Anti Slip Bros Jilbab Magnetik Aksesoris Fashion Muslim Elegan Kekinian",
+      "deskripsi": "Bros pin magnet hijab anti slip bahan logam, ukuran ±1,3x1,3 cm.",
+      "tags": [
+        "bros",
+        "magnet",
+        "aksesori hijab",
+        "pin"
+      ],
+      "catatan_kurasi": "Bros pin magnet hijab anti slip bahan logam, ukuran ±1,3x1,3 cm. Toko YARRA STORE, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp5.599–Rp12.893.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/pin-magnet-hijab-anti-slip/"
+    },
+    {
+      "slug": "zain-oval-jumbo-jersey-korea",
+      "nama": "Zain Collection Oval Jumbo Bergo Khimar Syari Jersey Korea Pet Antem",
+      "gambar": "img/zain-oval-jumbo-jersey-korea.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/4qHfgD8ErP"
+      ],
+      "harga_dari": "Rp54.400–Rp70.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Zain Collection Official",
+      "nama_halaman_produk": "Zain Collection - Oval Jumbo Jilbab Bergo Khimar Syari Jersey Korea Pet Antem Adem Nyaman",
+      "deskripsi": "Bergo khimar syari oval jumbo pet antem bahan jersey Korea super premium, lingkar muka 54 cm, depan 90 cm, belakang 110 cm.",
+      "tags": [
+        "hijab",
+        "bergo",
+        "khimar",
+        "jumbo",
+        "jersey korea",
+        "zain"
+      ],
+      "catatan_kurasi": "Bergo khimar syari oval jumbo pet antem bahan jersey Korea super premium, lingkar muka 54 cm, depan 90 cm, belakang 110 cm. Toko Zain Collection Official, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp54.400–Rp70.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/zain-oval-jumbo-jersey-korea/"
+    },
+    {
+      "slug": "sauqihijab-segiempat-polycotton-syari-140",
+      "nama": "Sauqihijab Segiempat Polycotton Syari Jumbo 140",
+      "gambar": "img/sauqihijab-segiempat-polycotton-syari-140.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/8fUOFHVo97"
+      ],
+      "harga_dari": "Rp55.260–Rp56.970",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Sauqistore Hijab",
+      "nama_halaman_produk": "Sauqihijab POLYCOTTON Syari 140cm hijab Segiempat Polos Jumbo Syari Square Muslim Kerudung",
+      "deskripsi": "Hijab segiempat polos jumbo syari bahan polycotton premium grade A, ukuran 140x140 cm.",
+      "tags": [
+        "hijab",
+        "segiempat",
+        "polycotton",
+        "syari",
+        "jumbo"
+      ],
+      "catatan_kurasi": "Hijab segiempat polos jumbo syari bahan polycotton premium grade A, ukuran 140x140 cm. Toko Sauqistore Hijab, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp55.260–Rp56.970.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/sauqihijab-segiempat-polycotton-syari-140/"
+    },
+    {
+      "slug": "ulya-segiempat-tiedye-pollycotton",
+      "nama": "Ulya Hijab Segiempat Tiedye Pollycotton Motif Abstrak",
+      "gambar": "img/ulya-segiempat-tiedye-pollycotton.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/4qHfgFc9yO"
+      ],
+      "harga_dari": "Rp7.990–Rp26.990",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "ULYA HIJAB OFFICIAL",
+      "nama_halaman_produk": "Jilbab Ulya Segiempat Tiedye Tiedie Pollycotton Motif Abstrak Anti Pasaran Ulya Hijab Viral",
+      "deskripsi": "Jilbab segiempat tiedye motif abstrak bahan polycotton, ukuran 115x115 cm.",
+      "tags": [
+        "hijab",
+        "segiempat",
+        "tiedye",
+        "polycotton",
+        "ulya"
+      ],
+      "catatan_kurasi": "Jilbab segiempat tiedye motif abstrak bahan polycotton, ukuran 115x115 cm. Toko ULYA HIJAB OFFICIAL, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp7.990–Rp26.990.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/ulya-segiempat-tiedye-pollycotton/"
+    },
+    {
+      "slug": "sansen-pashban-xl-pashmina-bandana",
+      "nama": "SANSEN.id Pashban XL Pashmina Bandana Tali Syar'i",
+      "gambar": "img/sansen-pashban-xl-pashmina-bandana.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/50b5saVDc7"
+      ],
+      "harga_dari": "Rp48.900–Rp138.200",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "SANSEN.id",
+      "nama_halaman_produk": "SANSEN.id - PASHBAN XL Pashmina Bandana Tali hijab Syar’i Umroh Terbaru",
+      "deskripsi": "Pashmina bandana tali size XL bahan jersey joya, ukuran 175x75 cm.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "bandana",
+        "xl",
+        "sansen"
+      ],
+      "catatan_kurasi": "Pashmina bandana tali size XL bahan jersey joya, ukuran 175x75 cm. Toko SANSEN.id, 6RB+ terjual. Harga halaman produk 3 Des 2026: Rp48.900–Rp138.200.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/sansen-pashban-xl-pashmina-bandana/"
+    },
+    {
+      "slug": "hijab-segitiga-inner-2layer-pollycotton",
+      "nama": "Hijab Segitiga Inner 2 Layer Pollycotton",
+      "gambar": "img/hijab-segitiga-inner-2layer-pollycotton.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/AUw2QiA59F"
+      ],
+      "harga_dari": "Rp14.092",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "FASHION_HIJAB.COM",
+      "nama_halaman_produk": "Hijab segitiga inner 2layer pollycotton",
+      "deskripsi": "Hijab segitiga inner 2 layer bahan polycotton (voal), ukuran 110x110 cm.",
+      "tags": [
+        "hijab",
+        "segitiga",
+        "inner",
+        "polycotton"
+      ],
+      "catatan_kurasi": "Hijab segitiga inner 2 layer bahan polycotton (voal), ukuran 110x110 cm. Toko FASHION_HIJAB.COM, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp14.092.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/hijab-segitiga-inner-2layer-pollycotton/"
+    },
+    {
+      "slug": "pashmina-rayon-tencel-pouch",
+      "nama": "Pashmina Rayon Tencel Pouch",
+      "gambar": "img/pashmina-rayon-tencel-pouch.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/1BONJZSZaN"
+      ],
+      "harga_dari": "Rp33.547–Rp39.006",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Elshanum hijab fashion",
+      "nama_halaman_produk": "pashmina rayon tencel | hijab pashmina tancel (pouch)",
+      "deskripsi": "Pashmina bahan rayon tencel, dilengkapi pouch.",
+      "tags": [
+        "hijab",
+        "pashmina",
+        "rayon",
+        "tencel"
+      ],
+      "catatan_kurasi": "Pashmina bahan rayon tencel, dilengkapi pouch. Toko Elshanum hijab fashion, 5RB+ terjual. Harga halaman produk 3 Des 2026: Rp33.547–Rp39.006.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/pashmina-rayon-tencel-pouch/"
+    },
+    {
+      "slug": "hijab-rose-turkis-jumbo-145-voal",
+      "nama": "Hijab Rose Turkis Series Jumbo 145 Voal Premium",
+      "gambar": "img/hijab-rose-turkis-jumbo-145-voal.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/AAJC27y6H3"
+      ],
+      "harga_dari": "Rp35.900–Rp52.900",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "DK Store PWJ",
+      "nama_halaman_produk": "Hijab jilbab rose turkis series jumbo 145 x 145cm | Hijab syar'i persegi motif Nur series voal premium",
+      "deskripsi": "Hijab persegi motif Nur series bahan voal premium, ukuran jumbo 145x145 cm (juga tersedia 110x110).",
+      "tags": [
+        "hijab",
+        "segiempat",
+        "voal",
+        "motif",
+        "jumbo"
+      ],
+      "catatan_kurasi": "Hijab persegi motif Nur series bahan voal premium, ukuran jumbo 145x145 cm (juga tersedia 110x110). Toko DK Store PWJ, 9RB+ terjual. Harga halaman produk 3 Des 2026: Rp35.900–Rp52.900.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/hijab-rose-turkis-jumbo-145-voal/"
+    },
+    {
+      "slug": "bergo-maryam-cringkle-airflow",
+      "nama": "Bergo Maryam Cringkle Airflow Tali Premium",
+      "gambar": "img/bergo-maryam-cringkle-airflow.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/7AfaSdDW68"
+      ],
+      "harga_dari": "Rp13.450–Rp13.990",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "HTC MUSLIM Official",
+      "nama_halaman_produk": "Bergo Maryam Cringkle Airflow Cotton | Hijab Instan Crincle Kringkle Tali Premium",
+      "deskripsi": "Bergo instan tali bahan cringkle airflow, panjang depan 65 cm, belakang 66 cm, lingkar wajah 54 cm.",
+      "tags": [
+        "hijab",
+        "bergo",
+        "crinkle",
+        "tali",
+        "instan"
+      ],
+      "catatan_kurasi": "Bergo instan tali bahan cringkle airflow, panjang depan 65 cm, belakang 66 cm, lingkar wajah 54 cm. Toko HTC MUSLIM Official, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp13.450–Rp13.990.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/bergo-maryam-cringkle-airflow/"
+    },
+    {
+      "slug": "milyarda-bergo-maudy-stella-premium",
+      "nama": "Milyarda Hijab Bergo Maudy Instan Syari Stella Premium",
+      "gambar": "img/milyarda-bergo-maudy-stella-premium.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/70MAGLYzSg"
+      ],
+      "harga_dari": "Rp39.800",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Milyarda Hijab Official Store",
+      "nama_halaman_produk": "Milyarda Hijab Bergo Maudy Jilbab Instan Syari Olahraga Sport",
+      "deskripsi": "Bergo instan syari bahan stella premium, tersedia size M, L, XL, XXL.",
+      "tags": [
+        "hijab",
+        "bergo",
+        "instan",
+        "stella",
+        "milyarda"
+      ],
+      "catatan_kurasi": "Bergo instan syari bahan stella premium, tersedia size M, L, XL, XXL. Toko Milyarda Hijab Official Store, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp39.800.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/milyarda-bergo-maudy-stella-premium/"
+    },
+    {
+      "slug": "bergo-marisa-l-hyget",
+      "nama": "Jilbab Instan Bergo Marisa L Hyget Premium",
+      "gambar": "img/bergo-marisa-l-hyget.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/2qWbIkJGNS"
+      ],
+      "harga_dari": "Rp14.800–Rp15.199",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Annihijab",
+      "nama_halaman_produk": "JILBAB INSTAN BERGO MARISA L HIJAB FASHION MUSLIM KHIMAR TERMURAH",
+      "deskripsi": "Bergo instan size L bahan hyget premium, panjang depan 70 cm, belakang 80 cm.",
+      "tags": [
+        "hijab",
+        "bergo",
+        "instan",
+        "hyget",
+        "marisa"
+      ],
+      "catatan_kurasi": "Bergo instan size L bahan hyget premium, panjang depan 70 cm, belakang 80 cm. Toko Annihijab, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp14.800–Rp15.199.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/bergo-marisa-l-hyget/"
+    },
+    {
+      "slug": "saudia-segiempat-katun-voal-rawis",
+      "nama": "Jilbab Saudia Segiempat Katun Voal Rawis",
+      "gambar": "img/saudia-segiempat-katun-voal-rawis.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/7Kz0f45Fcm"
+      ],
+      "harga_dari": "Rp13.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "tierack",
+      "nama_halaman_produk": "Jilbab Saudia Segiempat Katun Voal Rawis - Kerudung Hijab Square",
+      "deskripsi": "Kerudung hijab square bahan katun voile, ukuran 110x110 cm.",
+      "tags": [
+        "hijab",
+        "segiempat",
+        "katun",
+        "voal",
+        "saudia"
+      ],
+      "catatan_kurasi": "Kerudung hijab square bahan katun voile, ukuran 110x110 cm. Toko tierack, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp13.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/saudia-segiempat-katun-voal-rawis/"
     }
   ]
 }
