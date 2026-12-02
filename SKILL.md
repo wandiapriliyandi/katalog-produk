@@ -134,3 +134,11 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Gamis Clarissa Bahan Silk Premium Luxury Busui Friendly (`gamis-clarissa-silk-premium`) — mulai Rp134.999–Rp144.999
 - Mustika Gamis Florencia Dress Ceruty Premium Digital Printing (`mustika-gamis-florencia-ceruty-printing`) — mulai Rp160.999–Rp177.999
 - Parayou Alina Gamis Set Hijab Free Cadar (`parayou-alina-gamis-set-hijab`) — mulai Rp141.048–Rp154.849
+- Gamis Abaya Safwa Bordir Ceruty Babydoll (`gamis-abaya-safwa-bordir-ceruty`) — mulai Rp91.900–Rp255.000
+- Gamis Amanda Rayon Twill Lengan Balon Kancing Busui (`gamis-amanda-rayon-twill-lengan-balon`) — mulai Rp101.430–Rp108.780
+- Ainun Dress Kurung Syari Melayu Ceruty Babydoll (`ainun-dress-kurung-melayu-ceruty`) — mulai Rp99.999–Rp125.101
+- Midi Dress Rayon Adem Bumil Busui Friendly (`midi-dress-rayon-adem-bumil-busui`) — mulai Rp119.500
+- Gamis Mermaid Luvita Dress Velvet Brokat Payet Mutiara (`gamis-mermaid-luvita-velvet-brokat`) — mulai Rp124.900–Rp169.900
+- Aurelia Abaya Mahogany Ceruty Babydoll Mix Swarovski (`aurelia-abaya-mahogany-ceruty-swarovski`) — mulai Rp120.000–Rp300.000
+- Qudamah Thobe Ahsan Jubah Saudi Pria Kancing Snap (`qudamah-thobe-ahsan-jubah-saudi-pria`) — mulai Rp162.690–Rp265.500
+- Jubah Pria Afshan Albarizi Bahan Bestway (`albarizi-jubah-pria-afshan-bestway`) — mulai Rp127.828

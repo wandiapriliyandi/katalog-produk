@@ -6,7 +6,7 @@
   "last_checked": "2026-12-03",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 69,
+  "jumlah_produk": 77,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -1647,6 +1647,199 @@
       "catatan_kurasi": "Gamis set hijab free cadar, pilihan ukuran Standar dan Jumbo. Nama toko tidak tampil di tampilan awal. Toko Parayou, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp141.048–Rp154.849.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
       "url": "produk/parayou-alina-gamis-set-hijab/"
+    },
+    {
+      "slug": "gamis-abaya-safwa-bordir-ceruty",
+      "nama": "Gamis Abaya Safwa Bordir Ceruty Babydoll",
+      "gambar": "img/gamis-abaya-safwa-bordir-ceruty.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/3VmI6urvhV"
+      ],
+      "harga_dari": "Rp91.900–Rp255.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Gamis Abaya Safwa Wanita Remaja Kekinian Aplikasi Bordir Ceruty Babydoll full puring Dress Mewah Kondangan",
+      "deskripsi": "Gamis abaya bahan ceruty babydoll full puring aplikasi bordir, ukuran XS (9-12 tahun) sampai XL.",
+      "tags": [
+        "gamis",
+        "abaya",
+        "ceruty",
+        "bordir",
+        "safwa"
+      ],
+      "catatan_kurasi": "Gamis abaya bahan ceruty babydoll full puring aplikasi bordir, ukuran XS (9-12 tahun) sampai XL. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp91.900–Rp255.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/gamis-abaya-safwa-bordir-ceruty/"
+    },
+    {
+      "slug": "gamis-amanda-rayon-twill-lengan-balon",
+      "nama": "Gamis Amanda Rayon Twill Lengan Balon Kancing Busui",
+      "gambar": "img/gamis-amanda-rayon-twill-lengan-balon.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/4qHfhNa90n"
+      ],
+      "harga_dari": "Rp101.430–Rp108.780",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Gamis Amanda Rayon Twill / Gamis Lengan Balon / Gamis Kancing Busui / Premium Quality",
+      "deskripsi": "Gamis bahan rayon twill lengan balon kancing busui, ukuran LD 110 dan LD 120 cm.",
+      "tags": [
+        "gamis",
+        "rayon",
+        "busui",
+        "amanda"
+      ],
+      "catatan_kurasi": "Gamis bahan rayon twill lengan balon kancing busui, ukuran LD 110 dan LD 120 cm. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp101.430–Rp108.780.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/gamis-amanda-rayon-twill-lengan-balon/"
+    },
+    {
+      "slug": "ainun-dress-kurung-melayu-ceruty",
+      "nama": "Ainun Dress Kurung Syari Melayu Ceruty Babydoll",
+      "gambar": "img/ainun-dress-kurung-melayu-ceruty.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/W8gXQudXi"
+      ],
+      "harga_dari": "Rp99.999–Rp125.101",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Ainun Dress Kurung Syari Dewasa Melayu / Gamis Ainun Melayu Terbaru Ceruty Babydoll Full Puring",
+      "deskripsi": "Dress kurung Melayu bahan ceruty babydoll full puring, ukuran S (LD95) sampai XXL (LD130).",
+      "tags": [
+        "gamis",
+        "kurung melayu",
+        "ceruty",
+        "ainun"
+      ],
+      "catatan_kurasi": "Dress kurung Melayu bahan ceruty babydoll full puring, ukuran S (LD95) sampai XXL (LD130). Toko Shopee (nama toko tidak tampil saat dicek), 4RB+ terjual. Harga halaman produk 3 Des 2026: Rp99.999–Rp125.101.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/ainun-dress-kurung-melayu-ceruty/"
+    },
+    {
+      "slug": "midi-dress-rayon-adem-bumil-busui",
+      "nama": "Midi Dress Rayon Adem Bumil Busui Friendly",
+      "gambar": "img/midi-dress-rayon-adem-bumil-busui.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/1gKdvaYOmv"
+      ],
+      "harga_dari": "Rp119.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "BR.shop20",
+      "nama_halaman_produk": "MIDI DRESS WANITA RAYON ADEM / GAMIS RAYON ADEM BUMIL BUSUI FRIENDLY TERKINI",
+      "deskripsi": "Midi dress bahan rayon adem bumil busui friendly, all size fit to XL.",
+      "tags": [
+        "gamis",
+        "midi dress",
+        "rayon",
+        "busui"
+      ],
+      "catatan_kurasi": "Midi dress bahan rayon adem bumil busui friendly, all size fit to XL. Toko BR.shop20, 1RB+ terjual. Harga halaman produk 3 Des 2026: Rp119.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/midi-dress-rayon-adem-bumil-busui/"
+    },
+    {
+      "slug": "gamis-mermaid-luvita-velvet-brokat",
+      "nama": "Gamis Mermaid Luvita Dress Velvet Brokat Payet Mutiara",
+      "gambar": "img/gamis-mermaid-luvita-velvet-brokat.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/9zzlqvNAYF"
+      ],
+      "harga_dari": "Rp124.900–Rp169.900",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Gamis Mermaid Kondangan Pesta Luvita Dress Velvet Brokat Mewah Payet Mutiara Elegan",
+      "deskripsi": "Gamis mermaid bahan velvet mix brokat payet mutiara, ukuran S (LD95 PB136) sampai XXXL (LD120 PB140), jumbo.",
+      "tags": [
+        "gamis",
+        "mermaid",
+        "velvet",
+        "brokat",
+        "luvita"
+      ],
+      "catatan_kurasi": "Gamis mermaid bahan velvet mix brokat payet mutiara, ukuran S (LD95 PB136) sampai XXXL (LD120 PB140), jumbo. Toko Shopee (nama toko tidak tampil saat dicek), 432 terjual. Harga halaman produk 3 Des 2026: Rp124.900–Rp169.900.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/gamis-mermaid-luvita-velvet-brokat/"
+    },
+    {
+      "slug": "aurelia-abaya-mahogany-ceruty-swarovski",
+      "nama": "Aurelia Abaya Mahogany Ceruty Babydoll Mix Swarovski",
+      "gambar": "img/aurelia-abaya-mahogany-ceruty-swarovski.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/4qHfhSKvRN"
+      ],
+      "harga_dari": "Rp120.000–Rp300.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "AURELIA ABAYA Wanita Mahogany Ceruty Babydoll Busui Mix Swarovski Gamis Elegan Kondangan & Daily",
+      "deskripsi": "Abaya bahan ceruty babydoll busui mix swarovski puring hyget, ukuran M (LD100 P138) sampai XXL (LD120 P140).",
+      "tags": [
+        "abaya",
+        "ceruty",
+        "swarovski",
+        "aurelia"
+      ],
+      "catatan_kurasi": "Abaya bahan ceruty babydoll busui mix swarovski puring hyget, ukuran M (LD100 P138) sampai XXL (LD120 P140). Toko Shopee (nama toko tidak tampil saat dicek), 2RB+ terjual. Harga halaman produk 3 Des 2026: Rp120.000–Rp300.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/aurelia-abaya-mahogany-ceruty-swarovski/"
+    },
+    {
+      "slug": "qudamah-thobe-ahsan-jubah-saudi-pria",
+      "nama": "Qudamah Thobe Ahsan Jubah Saudi Pria Kancing Snap",
+      "gambar": "img/qudamah-thobe-ahsan-jubah-saudi-pria.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/1qe47y5LWu"
+      ],
+      "harga_dari": "Rp162.690–Rp265.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "QUDAMAH",
+      "nama_halaman_produk": "QUDAMAH | Thobe Ahsan Model Jubah Saudi Pria Lengan Panjang Polos Non-manset Type Kancing Snap Premium Dengan Kerah Tegak Haramain Bahan Niagara / Picasso Warna Putih, Hitam, Navy, Creamy Grey, Coksu, BW Putih Tulang Reguler - BIG SIZE Jumbo",
+      "deskripsi": "Jubah Saudi pria bahan niagara/picasso kerah tegak Haramain kancing snap non-manset, ukuran S sampai 7XL jumbo. Merek QUDAMAH; nama toko tidak tampil di tampilan awal.",
+      "tags": [
+        "jubah pria",
+        "thobe",
+        "qudamah",
+        "saudi"
+      ],
+      "catatan_kurasi": "Jubah Saudi pria bahan niagara/picasso kerah tegak Haramain kancing snap non-manset, ukuran S sampai 7XL jumbo. Merek QUDAMAH; nama toko tidak tampil di tampilan awal. Toko QUDAMAH, 4RB+ terjual. Harga halaman produk 3 Des 2026: Rp162.690–Rp265.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/qudamah-thobe-ahsan-jubah-saudi-pria/"
+    },
+    {
+      "slug": "albarizi-jubah-pria-afshan-bestway",
+      "nama": "Jubah Pria Afshan Albarizi Bahan Bestway",
+      "gambar": "img/albarizi-jubah-pria-afshan-bestway.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/5VXMUjZ7OZ"
+      ],
+      "harga_dari": "Rp127.828",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Jubah Pria Model Afshan Baju Muslim Gamis Pria Premium Bahan Bestway Elegan Modern Original ALBARIZI",
+      "deskripsi": "Jubah pria bahan bestway premium original Albarizi, ukuran M, L, XL.",
+      "tags": [
+        "jubah pria",
+        "albarizi",
+        "afshan"
+      ],
+      "catatan_kurasi": "Jubah pria bahan bestway premium original Albarizi, ukuran M, L, XL. Toko Shopee (nama toko tidak tampil saat dicek), 3RB+ terjual. Harga halaman produk 3 Des 2026: Rp127.828.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/albarizi-jubah-pria-afshan-bestway/"
     }
   ]
 }
