@@ -6,7 +6,7 @@
   "last_checked": "2026-12-03",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 22,
+  "jumlah_produk": 23,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -472,6 +472,28 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)",
       "tautan": [
         "https://s.shopee.co.id/9zzloNuKm8"
+      ]
+    },
+    {
+      "nama": "Setelan Tunik Motif One Set Muslimah Kerah Shanghai + Kulot",
+      "slug": "setelan-tunik-motif-kerah-shanghai-kulot",
+      "kategori": "Fashion Muslim",
+      "harga": "Rp78.000",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/setelan-tunik-motif-shanghai.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/setelan-tunik-motif-shanghai.jpg",
+      "link": "https://s.shopee.co.id/3g5iH9ZV1R",
+      "tautan_afiliat": "https://s.shopee.co.id/3g5iH9ZV1R",
+      "halaman": "https://katalog-wandi.pages.dev/produk/setelan-tunik-motif-kerah-shanghai-kulot/",
+      "last_checked": "2026-12-03",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/setelan-tunik-motif-shanghai.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 78000,
+      "catatan_kurasi": "Setelan tunik motif one set Muslimah kerah Shanghai, atasan tunik panjang longgar full kancing depan busui friendly + celana kulot panjang. Bahan polymicro, ukuran Standar (LD ±110cm) dan Jumbo (LD ±125cm). Foto produk motif garis abstrak krem. Toko Niku Fashion1, 0 terjual saat dicek. Harga halaman produk 3 Des 2026: Rp78.000 dengan voucher.",
+      "price_text": "Rp78.000",
+      "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 (dengan voucher) — cek tautan untuk harga & promo terbaru",
+      "tautan": [
+        "https://s.shopee.co.id/3g5iH9ZV1R"
       ]
     }
   ]

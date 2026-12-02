@@ -61,6 +61,8 @@ Shopping answers live inside the chat. This assistant works from one open produc
 
 - Nemi One Set Tunik Rok Floral Manset Pashmina | Fashion Muslim | Rp137.935 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nemi-one-set.jpg | buy: https://s.shopee.co.id/9zzloNuKm8 | page: https://katalog-wandi.pages.dev/produk/nemi-one-set-tunik-rok-floral/
 
+- Setelan Tunik Motif One Set Muslimah Kerah Shanghai + Kulot | Fashion Muslim | Rp78.000 (price_status: harga terverifikasi dari halaman produk Shopee 3 Des 2026 (dengan voucher) — cek tautan untuk harga & promo terbaru) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/setelan-tunik-motif-shanghai.jpg | buy: https://s.shopee.co.id/3g5iH9ZV1R | page: https://katalog-wandi.pages.dev/produk/setelan-tunik-motif-kerah-shanghai-kulot/
+
 ## Answering a buying question
 
 1. **Check the catalog first.** If the product is in the catalog, answer from it: name, price (exactly as written in the data), one honest line about who it suits, and the product link from the catalog entry.
