@@ -20,7 +20,7 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Only if BOTH fetches fail, use the snapshot below and tell the user the catalog data may be stale.
 - Do NOT ask the user to send you the catalog link - you already have it above.
 
-## Catalog snapshot (fallback, last updated 2026-12-01)
+## Catalog snapshot (fallback, last updated 2026-12-02)
 
 - Mie Gacoan | Makanan & Minuman | Pesan via ShopeeFood - harga per menu di aplikasi (no single price) | img: https://katalog-wandi.pages.dev/img/gacoan.jpg | buy: https://spf.shopee.co.id/5VXB6CTd4Q | page: https://katalog-wandi.pages.dev/produk/mie-gacoan/
 - FamilyMart Cipayung | Makanan & Minuman | Pesan via ShopeeFood - harga per menu di aplikasi (no single price) | img: https://katalog-wandi.pages.dev/img/familymart.jpg | buy: https://spf.shopee.co.id/20xIwM2Qy5 | page: https://katalog-wandi.pages.dev/produk/familymart-cipayung/
@@ -28,6 +28,10 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Nescafe Classic & Americano Sachet | Makanan & Minuman | Cek harga & promo di Shopee (price_status: belum terverifikasi - halaman toko memblokir bot) | img: https://katalog-wandi.pages.dev/img/nescafe.jpg | buy: https://s.shopee.co.id/4qHUKbUPqa | page: https://katalog-wandi.pages.dev/produk/nescafe-classic-and-americano-sachet/
 - Jas Hujan Ponco Setelan Wanita Tebal | Fashion & Outdoor | Cek harga & promo di Shopee (price_status: belum terverifikasi - halaman toko memblokir bot) | img: https://katalog-wandi.pages.dev/img/jashujan.jpg | buy: https://s.shopee.co.id/3qOx9GhHpi | page: https://katalog-wandi.pages.dev/produk/jas-hujan-ponco-setelan-wanita-tebal/
 - Tumbler Vacuum Insulated Mug Tahan Panas & Dingin | Rumah Tangga | Cek harga & promo di Shopee (price_status: belum terverifikasi - halaman toko memblokir bot) | img: https://katalog-wandi.pages.dev/img/tumbler.jpg | buy: https://s.shopee.co.id/114lmLks2J | page: https://katalog-wandi.pages.dev/produk/tumbler-vacuum-insulated-mug-tahan-panas-and-dingin/
+
+- Mukena Lotus Series | Mukena Dewasa Medium Pouch Motif | Mukena 2in1 Motif Resleting Dagu | Mukena biasa dan lasercut | Fashion Muslim | Rp49.112 (price_status: harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru) | img: https://katalog-wandi.pages.dev/img/mukena-lotus.jpg | buy: https://s.shopee.co.id/7VIQnbokBa | page: https://katalog-wandi.pages.dev/produk/mukena-lotus-series-2in1-resleting-dagu/
+
+- Latifa - Mukena Falisha Dewasa 2in1 Katun Foil Renda Mewah Bahan Adem (Free Tas) | Fashion Muslim | Rp95.400 (price_status: harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru) | img: https://katalog-wandi.pages.dev/img/mukena-falisha-latifa.jpg | buy: https://s.shopee.co.id/1gKdqxifbC | page: https://katalog-wandi.pages.dev/produk/mukena-falisha-latifa-2in1-katun-foil-renda/
 
 ## Answering a buying question
 
