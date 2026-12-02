@@ -142,3 +142,6 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Aurelia Abaya Mahogany Ceruty Babydoll Mix Swarovski (`aurelia-abaya-mahogany-ceruty-swarovski`) — mulai Rp120.000–Rp300.000
 - Qudamah Thobe Ahsan Jubah Saudi Pria Kancing Snap (`qudamah-thobe-ahsan-jubah-saudi-pria`) — mulai Rp162.690–Rp265.500
 - Jubah Pria Afshan Albarizi Bahan Bestway (`albarizi-jubah-pria-afshan-bestway`) — mulai Rp127.828
+- Sambal Dapoer Sumedang Baby Cumi & Varian Lain (`sambal-dapoer-sumedang-baby-cumi`) — mulai Rp26.090–Rp27.600
+- Mancuy Ceker Mercon Tanpa Tulang Lauk Siap Saji (`mancuy-ceker-mercon-tanpa-tulang`) — mulai Rp24.172–Rp39.438
+- Sambal Cumi Cabe Ijo 120g Makbe (`sambal-cumi-cabe-ijo-makbe`) — mulai Rp27.948
