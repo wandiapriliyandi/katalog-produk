@@ -124,3 +124,13 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Milyarda Hijab Bergo Maudy Instan Syari Stella Premium (`milyarda-bergo-maudy-stella-premium`) — mulai Rp39.800
 - Jilbab Instan Bergo Marisa L Hyget Premium (`bergo-marisa-l-hyget`) — mulai Rp14.800–Rp15.199
 - Jilbab Saudia Segiempat Katun Voal Rawis (`saudia-segiempat-katun-voal-rawis`) — mulai Rp13.500
+- NJW Dress Premium Alia Gamis Wanita Mewah Elegant Lebaran 2026 (`njw-dress-premium-alia-gamis`) — mulai Rp115.999–Rp119.999
+- Gamis Dhelisa Abaya Lebaran 2026 Payet (`gamis-dhelisa-abaya-payet`) — mulai Rp127.800
+- Kayla Dress Gamis Kondangan Tille Mix Brukat (`kayla-dress-gamis-kondangan-tille-brukat`) — mulai Rp80.000–Rp153.000
+- Denara Dress Gamis Muslim Brukat Ceruty Babydoll (`denara-dress-gamis-brukat-ceruty`) — mulai Rp147.850–Rp179.850
+- NJW Dress Premium Dina Gamis Wanita Mewah Elegant Lebaran 2027 (`njw-dress-premium-dina-gamis`) — mulai Rp129.999–Rp134.999
+- Devarina Kinar Dress Syakila Premium Mix Brukat (`devarina-kinar-dress-syakila-brukat`) — mulai Rp122.784–Rp156.020
+- Gamis Abaya Marbella Anti UV 2026 Payet Mutiara (`gamis-abaya-marbella-anti-uv-payet`) — mulai Rp123.675–Rp136.080
+- Gamis Clarissa Bahan Silk Premium Luxury Busui Friendly (`gamis-clarissa-silk-premium`) — mulai Rp134.999–Rp144.999
+- Mustika Gamis Florencia Dress Ceruty Premium Digital Printing (`mustika-gamis-florencia-ceruty-printing`) — mulai Rp160.999–Rp177.999
+- Parayou Alina Gamis Set Hijab Free Cadar (`parayou-alina-gamis-set-hijab`) — mulai Rp141.048–Rp154.849

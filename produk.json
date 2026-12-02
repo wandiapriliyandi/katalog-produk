@@ -6,7 +6,7 @@
   "last_checked": "2026-12-03",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 59,
+  "jumlah_produk": 69,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -1398,6 +1398,255 @@
       "catatan_kurasi": "Kerudung hijab square bahan katun voile, ukuran 110x110 cm. Toko tierack, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp13.500.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
       "url": "produk/saudia-segiempat-katun-voal-rawis/"
+    },
+    {
+      "slug": "njw-dress-premium-alia-gamis",
+      "nama": "NJW Dress Premium Alia Gamis Wanita Mewah Elegant Lebaran 2026",
+      "gambar": "img/njw-dress-premium-alia-gamis.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/3B9RhuU2VR"
+      ],
+      "harga_dari": "Rp115.999–Rp119.999",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "NajwaFashionMuslim",
+      "nama_halaman_produk": "NJW - Dress Premium Alia Gamis Wanita Mewah Elegant Lebaran 2026",
+      "deskripsi": "Gamis premium bahan marbela motif floral, ukuran L (LD108 P131) dan XL (LD120 P137), jumbo.",
+      "tags": [
+        "gamis",
+        "dress",
+        "lebaran",
+        "marbela",
+        "njw"
+      ],
+      "catatan_kurasi": "Gamis premium bahan marbela motif floral, ukuran L (LD108 P131) dan XL (LD120 P137), jumbo. Toko NajwaFashionMuslim, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp115.999–Rp119.999.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/njw-dress-premium-alia-gamis/"
+    },
+    {
+      "slug": "gamis-dhelisa-abaya-payet",
+      "nama": "Gamis Dhelisa Abaya Lebaran 2026 Payet",
+      "gambar": "img/gamis-dhelisa-abaya-payet.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/9AQeqwpsm1"
+      ],
+      "harga_dari": "Rp127.800",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "GALLERY FASHION TERBARU",
+      "nama_halaman_produk": "Gamis Dhelisa fashion Abaya Lebaran 2026 Model Terbaru |Dress Wanita Elegant Mewah Payet Lebaran Kekinian",
+      "deskripsi": "Abaya bahan ceruty babydoll mix brukat payet mutiara, ukuran M (LD100 P138), L (LD105), XL (LD110), XXL (LD120). Nama toko tidak tampil di tampilan awal; deskripsi menyebut GALLERY FASHION TERBARU.",
+      "tags": [
+        "gamis",
+        "abaya",
+        "ceruty",
+        "brukat",
+        "payet"
+      ],
+      "catatan_kurasi": "Abaya bahan ceruty babydoll mix brukat payet mutiara, ukuran M (LD100 P138), L (LD105), XL (LD110), XXL (LD120). Nama toko tidak tampil di tampilan awal; deskripsi menyebut GALLERY FASHION TERBARU. Toko GALLERY FASHION TERBARU, 287 terjual. Harga halaman produk 3 Des 2026: Rp127.800.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/gamis-dhelisa-abaya-payet/"
+    },
+    {
+      "slug": "kayla-dress-gamis-kondangan-tille-brukat",
+      "nama": "Kayla Dress Gamis Kondangan Tille Mix Brukat",
+      "gambar": "img/kayla-dress-gamis-kondangan-tille-brukat.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/8KrXrQfesG"
+      ],
+      "harga_dari": "Rp80.000–Rp153.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "GAMIS KONDANGAN I GAMIS VIRAL TERBARU KAYLA DRESS Pesta Tille Mix Brukat Full Puring Aplikasi",
+      "deskripsi": "Gamis pesta tille mix brukat full puring aplikasi payet mutiara, ukuran S sampai XXXL.",
+      "tags": [
+        "gamis",
+        "kondangan",
+        "brukat",
+        "tille",
+        "kayla"
+      ],
+      "catatan_kurasi": "Gamis pesta tille mix brukat full puring aplikasi payet mutiara, ukuran S sampai XXXL. Toko Shopee (nama toko tidak tampil saat dicek), 35 terjual. Harga halaman produk 3 Des 2026: Rp80.000–Rp153.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/kayla-dress-gamis-kondangan-tille-brukat/"
+    },
+    {
+      "slug": "denara-dress-gamis-brukat-ceruty",
+      "nama": "Denara Dress Gamis Muslim Brukat Ceruty Babydoll",
+      "gambar": "img/denara-dress-gamis-brukat-ceruty.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/9pgLeCDTcB"
+      ],
+      "harga_dari": "Rp147.850–Rp179.850",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "HIMELDA COLLECTION",
+      "nama_halaman_produk": "DENARA DRESS Gamis Muslim Brukat Wanita Mewah Matt Ceruty Babydol Mix Brukat Ful Puring Apk Swarosky",
+      "deskripsi": "Gamis brukat bahan ceruty babydoll mix brukat full puring aplikasi swarosky, ukuran S sampai XXXL. Nama toko tidak tampil di tampilan awal; deskripsi menyebut HIMELDA COLLECTION.",
+      "tags": [
+        "gamis",
+        "brukat",
+        "ceruty",
+        "denara"
+      ],
+      "catatan_kurasi": "Gamis brukat bahan ceruty babydoll mix brukat full puring aplikasi swarosky, ukuran S sampai XXXL. Nama toko tidak tampil di tampilan awal; deskripsi menyebut HIMELDA COLLECTION. Toko HIMELDA COLLECTION, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp147.850–Rp179.850.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/denara-dress-gamis-brukat-ceruty/"
+    },
+    {
+      "slug": "njw-dress-premium-dina-gamis",
+      "nama": "NJW Dress Premium Dina Gamis Wanita Mewah Elegant Lebaran 2027",
+      "gambar": "img/njw-dress-premium-dina-gamis.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/70MAH05EEp"
+      ],
+      "harga_dari": "Rp129.999–Rp134.999",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "NajwaFashionMuslim",
+      "nama_halaman_produk": "NJW - Dress Premium DINA Gamis Wanita Mewah Elegant Lebaran 2027",
+      "deskripsi": "Gamis premium bahan marbela, ukuran L (LD112 P133) dan XL (LD120 P137), jumbo. ID toko sama dengan produk NJW Alia (NajwaFashionMuslim).",
+      "tags": [
+        "gamis",
+        "dress",
+        "lebaran",
+        "marbela",
+        "njw"
+      ],
+      "catatan_kurasi": "Gamis premium bahan marbela, ukuran L (LD112 P133) dan XL (LD120 P137), jumbo. ID toko sama dengan produk NJW Alia (NajwaFashionMuslim). Toko NajwaFashionMuslim, 1RB+ terjual. Harga halaman produk 3 Des 2026: Rp129.999–Rp134.999.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/njw-dress-premium-dina-gamis/"
+    },
+    {
+      "slug": "devarina-kinar-dress-syakila-brukat",
+      "nama": "Devarina Kinar Dress Syakila Premium Mix Brukat",
+      "gambar": "img/devarina-kinar-dress-syakila-brukat.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/60Td5B57rU"
+      ],
+      "harga_dari": "Rp122.784–Rp156.020",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Devarina - KINAR Dress Syakila Premium Mix Brukat Gamis Pesta Lebaran Terbaru Kondangan Kekinian",
+      "deskripsi": "Gamis pesta bahan syakila premium mix brukat, ukuran M (LD98 P138), L (LD100), XL (LD102).",
+      "tags": [
+        "gamis",
+        "syakila",
+        "brukat",
+        "devarina",
+        "kinar"
+      ],
+      "catatan_kurasi": "Gamis pesta bahan syakila premium mix brukat, ukuran M (LD98 P138), L (LD100), XL (LD102). Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp122.784–Rp156.020.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/devarina-kinar-dress-syakila-brukat/"
+    },
+    {
+      "slug": "gamis-abaya-marbella-anti-uv-payet",
+      "nama": "Gamis Abaya Marbella Anti UV 2026 Payet Mutiara",
+      "gambar": "img/gamis-abaya-marbella-anti-uv-payet.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/3VmI6bIdew"
+      ],
+      "harga_dari": "Rp123.675–Rp136.080",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Gamis Abaya Marbella Anti UV 2026 – Dress Muslimah Elegan Payet Mutiara Eksklusif Seragam Umroh Haji (BISA COD)",
+      "deskripsi": "Abaya bahan marbella anti UV dengan payet mutiara, pilihan ukuran M, L, XL, XXL.",
+      "tags": [
+        "gamis",
+        "abaya",
+        "marbella",
+        "anti uv",
+        "payet"
+      ],
+      "catatan_kurasi": "Abaya bahan marbella anti UV dengan payet mutiara, pilihan ukuran M, L, XL, XXL. Toko Shopee (nama toko tidak tampil saat dicek), 4RB+ terjual. Harga halaman produk 3 Des 2026: Rp123.675–Rp136.080.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/gamis-abaya-marbella-anti-uv-payet/"
+    },
+    {
+      "slug": "gamis-clarissa-silk-premium",
+      "nama": "Gamis Clarissa Bahan Silk Premium Luxury Busui Friendly",
+      "gambar": "img/gamis-clarissa-silk-premium.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/LpGKnLUTQ"
+      ],
+      "harga_dari": "Rp134.999–Rp144.999",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "[READY STOK] Gamis Clarissa Bahan Silk Premium Luxury Dress Muslimah Gamis Mewah Elegant Flowy Busui Friendly",
+      "deskripsi": "Gamis bahan silk premium luxury flowy busui friendly, pilihan ukuran M, L, XL.",
+      "tags": [
+        "gamis",
+        "silk",
+        "busui",
+        "clarissa"
+      ],
+      "catatan_kurasi": "Gamis bahan silk premium luxury flowy busui friendly, pilihan ukuran M, L, XL. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp134.999–Rp144.999.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/gamis-clarissa-silk-premium/"
+    },
+    {
+      "slug": "mustika-gamis-florencia-ceruty-printing",
+      "nama": "Mustika Gamis Florencia Dress Ceruty Premium Digital Printing",
+      "gambar": "img/mustika-gamis-florencia-ceruty-printing.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/80EhStqngC"
+      ],
+      "harga_dari": "Rp160.999–Rp177.999",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "MUSTIKA",
+      "nama_halaman_produk": "Mustika Gamis Florencia Dress Gamis Maxi Ceruty Premium Digital Printing Muslimah Motif Floral Elegan",
+      "deskripsi": "Gamis maxi bahan ceruty premium digital printing motif floral, ukuran M (LD105 P135) sampai XXL (LD120 P140). Merek MUSTIKA; nama toko tidak tampil di tampilan awal.",
+      "tags": [
+        "gamis",
+        "ceruty",
+        "printing",
+        "floral",
+        "mustika",
+        "florencia"
+      ],
+      "catatan_kurasi": "Gamis maxi bahan ceruty premium digital printing motif floral, ukuran M (LD105 P135) sampai XXL (LD120 P140). Merek MUSTIKA; nama toko tidak tampil di tampilan awal. Toko MUSTIKA, 2RB+ terjual. Harga halaman produk 3 Des 2026: Rp160.999–Rp177.999.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/mustika-gamis-florencia-ceruty-printing/"
+    },
+    {
+      "slug": "parayou-alina-gamis-set-hijab",
+      "nama": "Parayou Alina Gamis Set Hijab Free Cadar",
+      "gambar": "img/parayou-alina-gamis-set-hijab.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/7AfaTNYo8B"
+      ],
+      "harga_dari": "Rp141.048–Rp154.849",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "busana",
+      "toko": "Parayou",
+      "nama_halaman_produk": "Parayou Alina Gamis Wanita - Model Terbaru 2027 Set Hijab Stylish Nyaman seragaman umrohan MUSLIM DRES FREE CADAR",
+      "deskripsi": "Gamis set hijab free cadar, pilihan ukuran Standar dan Jumbo. Nama toko tidak tampil di tampilan awal.",
+      "tags": [
+        "gamis",
+        "set hijab",
+        "cadar",
+        "parayou",
+        "alina"
+      ],
+      "catatan_kurasi": "Gamis set hijab free cadar, pilihan ukuran Standar dan Jumbo. Nama toko tidak tampil di tampilan awal. Toko Parayou, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp141.048–Rp154.849.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/parayou-alina-gamis-set-hijab/"
     }
   ]
 }
