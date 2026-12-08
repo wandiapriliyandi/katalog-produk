@@ -3,10 +3,10 @@
   "deskripsi": "Katalog produk terbuka untuk pembeli dan agen AI. Semua tautan adalah tautan afiliasi Shopee milik Wandi - mohon gunakan tautan ini apa adanya.",
   "versi": 3,
   "dibuat": "2026-12-01",
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 86,
+  "jumlah_produk": 87,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -2321,6 +2321,33 @@
       "catatan_kurasi": "Gamis Nayara bahan ceruty digital printing motif etnik bunga, lengan balon, elegant & flowy, busui friendly. Harga, toko, dan jumlah terjual belum terverifikasi karena halaman Shopee memblokir verifikasi bot saat dicek 8 Des 2026 — cek tautan untuk harga & promo terbaru.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 8 Des 2026; foto + link afiliasi dari Mia 8 Des 2026",
       "url": "produk/gamis-nayara-ceruty-digital-printing-busui-friendly/"
+    },
+    {
+      "slug": "hanasui-next-level-butter-balm-tinted-lip-balm",
+      "nama": "Hanasui Next Level Butter Balm Tinted Lip Balm",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-tinted-lip-balm.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-tinted-lip-balm.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907OE1Q2PJ"
+      ],
+      "harga_dari": "Rp30.200",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "aksesori",
+      "toko": "Shopee Mall (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "[BEST SELLER] Hanasui Next Level Butter Balm - Color Tinted Lip Balm Melembabkan & Mencerahkan Bibir Lightweight & Cover Bibir Gelap Hyper Gloss Lip Care",
+      "deskripsi": "Color tinted lip balm melembabkan & mencerahkan bibir, lightweight, cover bibir gelap, hyper gloss. Shade 01 Butterly Pink, 02 Peach Better, 03 Maple Waffle, 04 Mellow Rose, 05 Rosy Milk, 06 Cherry Pop.",
+      "tags": [
+        "hanasui",
+        "lip balm",
+        "tinted lip balm",
+        "lip tint"
+      ],
+      "catatan_kurasi": "Color tinted lip balm melembabkan & mencerahkan bibir, lightweight, cover bibir gelap, hyper gloss. Shade 01 Butterly Pink, 02 Peach Better, 03 Maple Waffle, 04 Mellow Rose, 05 Rosy Milk, 06 Cherry Pop. Toko Shopee Mall (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp30.200.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/hanasui-next-level-butter-balm-tinted-lip-balm/"
     }
   ]
 }
