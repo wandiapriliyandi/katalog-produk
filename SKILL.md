@@ -170,3 +170,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Wardah UV Shield Tinted Tone Up Sunscreen SPF 50 30 ml (`wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml`) — mulai Rp64.000
 - Wardah UV Shield Sunscreen Series SPF 50 PA++++ (`wardah-uv-shield-sunscreen-series-spf50`) — mulai Rp38.950
 - Wardah Crystal Secret All Series Lengkap (`wardah-crystal-secret-all-series`) — mulai Rp23.000
+- Hanasui Power Bright Expert Serum 20 ml (`hanasui-power-bright-expert-serum-20ml`) — mulai Rp27.700
