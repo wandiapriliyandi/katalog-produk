@@ -178,3 +178,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Sonik Scents SkinNice AHA Face Toner 200 ml (`sonik-scents-skinnice-aha-face-toner-200ml`) — mulai Rp12.700
 - Wardah UV Shield Acne Calming Sunscreen Moisturizer SPF 35 PA+++ (`wardah-uv-shield-acne-calming-sunscreen-spf35`) — mulai Rp33.250
 - Sonik Scents SkinNice 7x Ceramide Moisturizer Gel 50 g (`sonik-scents-skinnice-7x-ceramide-moisturizer-gel`) — mulai Rp13.500
+- Hangtag Aksesoris 100 Pcs Motif Lucu 5x6 cm (`hangtag-aksesoris-100pcs-motif-lucu`) — mulai mulai Rp12.000
