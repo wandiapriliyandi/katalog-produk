@@ -165,3 +165,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Sonik Scents SkinNice Body Toner Merah 200 ml (`sonik-scents-skinnice-body-toner-merah-200ml`) — mulai Rp11.000
 - Azzura Diamond Bright Sunscreen SPF 50 PA++++ 30 gr (`azzura-diamond-bright-sunscreen-spf50-30gr`) — mulai Rp36.300
 - Wardah Facial Wash All Series (`wardah-facial-wash-all-series`) — mulai Rp20.500
+- Glad2Glow Ultra Light Sunscreen Gel SPF 50 PA+++ (`glad2glow-ultra-light-sunscreen-gel-spf50`) — mulai Rp43.100
