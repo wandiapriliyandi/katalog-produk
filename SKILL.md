@@ -162,3 +162,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Hanasui Next Level Butter Balm Tinted Lip Balm (`hanasui-next-level-butter-balm-tinted-lip-balm`) — mulai Rp30.200
 - Cetaphil Daily Facial Cleanser (`cetaphil-daily-facial-cleanser-guardian`) — mulai Rp98.000
 - Hanasui Power Retinol Expert Serum 20 ml (`hanasui-power-retinol-expert-serum-20ml`) — mulai Rp47.362
+- Sonik Scents SkinNice Body Toner Merah 200 ml (`sonik-scents-skinnice-body-toner-merah-200ml`) — mulai Rp11.000
