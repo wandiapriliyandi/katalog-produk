@@ -20,6 +20,14 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Only if BOTH fetches fail, use the snapshot below and tell the user the catalog data may be stale.
 - Do NOT ask the user to send you the catalog link - you already have it above.
 
+## Multi-foto per produk (galeri)
+
+- Setiap produk bisa punya banyak foto. Di `produk.json` dan `produk/<slug>.json`, field `galeri` adalah array URL gambar raw GitHub; foto pertama (`galeri[0]`) adalah foto utama dan selalu sama dengan field `gambar` (field `gambar` dipertahankan untuk kompatibilitas pembaca lama).
+- Konvensi nama file: foto utama `img/<slug>.jpg`, foto tambahan `img/<slug>-2.jpg`, `img/<slug>-3.jpg`, dan seterusnya. URL-nya `https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/<file>`.
+- Halaman produk (`/produk/<slug>/`) menampilkan semua foto di `galeri`; kartu di halaman utama dan foto sampul memakai foto utama.
+- Menambah foto ke produk yang sudah ada: simpan file gambar baru dengan konvensi nama di atas, tambahkan URL-nya ke `galeri` di `produk.json` DAN `produk/<slug>.json`, lalu commit + push. Urutan array = urutan tampil; foto pertama tetap sampul kecuali sengaja diganti (kalau diganti, samakan juga field `gambar`).
+- Space Shopee Link menampung sampai 10 foto per produk dengan urutan yang sama (foto pertama = sampul).
+
 ## Catalog snapshot (fallback, last updated 2026-12-02)
 
 - Mie Gacoan | Makanan & Minuman | Pesan via ShopeeFood - harga per menu di aplikasi (no single price) | img: https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gacoan.jpg | buy: https://spf.shopee.co.id/5VXB6CTd4Q | page: https://katalog-wandi.pages.dev/produk/mie-gacoan/

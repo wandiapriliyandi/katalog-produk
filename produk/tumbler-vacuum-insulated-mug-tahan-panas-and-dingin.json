@@ -4,6 +4,9 @@
   "kategori": "Rumah Tangga",
   "harga": "Cek harga & promo di Shopee",
   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tumbler.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tumbler.jpg"
+  ],
   "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tumbler.jpg",
   "link": "https://s.shopee.co.id/114lmLks2J",
   "tautan_afiliat": "https://s.shopee.co.id/114lmLks2J",

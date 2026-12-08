@@ -11,4 +11,8 @@
 <p>Abaya bahan ceruty babydoll mix brukat payet mutiara, ukuran M (LD100 P138), L (LD105), XL (LD110), XXL (LD120). Nama toko tidak tampil di tampilan awal; deskripsi menyebut GALLERY FASHION TERBARU. Toko GALLERY FASHION TERBARU, 287 terjual. Harga halaman produk 3 Des 2026: Rp127.800.</p>
 <p>Harga: Rp127.800 — harga saat dicek, bisa berubah.</p>
 <a class="btn" href="https://s.shopee.co.id/9AQeqwpsm1" rel="sponsored nofollow noopener" target="_blank">Beli di Shopee</a>
+<!-- galeri: tampilkan semua foto produk kalau lebih dari 1 -->
+<script>
+(function(){fetch("https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/produk/gamis-dhelisa-abaya-payet.json").then(function(r){return r.json()}).then(function(d){var g=d.galeri||[];if(g.length<2)return;var main=document.querySelector("main img, body > img");if(!main)return;var ref=main;g.slice(1).forEach(function(src){var im=document.createElement("img");im.src=src;im.alt=main.alt||"";im.className=main.className;var st=main.getAttribute("style");if(st)im.setAttribute("style",st);ref.parentNode.insertBefore(im,ref.nextSibling);ref=im;});}).catch(function(){});})();
+</script>
 </body></html>

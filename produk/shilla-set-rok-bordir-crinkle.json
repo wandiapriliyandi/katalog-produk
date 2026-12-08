@@ -4,6 +4,9 @@
   "kategori": "Fashion Muslim",
   "harga": "Rp43.550",
   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shilla-set-rok.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shilla-set-rok.jpg"
+  ],
   "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shilla-set-rok.jpg",
   "link": "https://s.shopee.co.id/4B1yrWPfug",
   "tautan_afiliat": "https://s.shopee.co.id/4B1yrWPfug",
