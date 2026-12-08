@@ -183,3 +183,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Hangtag Idul Fitri 3 in 1 Premium 10 Pcs Rantai Bola (`hangtag-idul-fitri-3in1-premium-10pcs`) — mulai Rp12.000
 - Hangtag Ultah Foto Anak Custom Bonus Rantai Premium (`hangtag-ultah-foto-anak-bonus-rantai-premium`) — mulai Rp20.200
 - Hangtag Custom Logo Brand 1 Sisi Free Design (Citra Mandaka) (`hangtag-custom-logo-brand-1sisi-citra-mandaka`) — mulai mulai Rp180
+- Hangtag Custom Logo 1 Sisi Label Baju Free Design (Citra Mandaka) (`hangtag-custom-logo-1sisi-label-baju-citra-mandaka`) — mulai mulai Rp111
