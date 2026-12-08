@@ -171,3 +171,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Wardah UV Shield Sunscreen Series SPF 50 PA++++ (`wardah-uv-shield-sunscreen-series-spf50`) — mulai Rp38.950
 - Wardah Crystal Secret All Series Lengkap (`wardah-crystal-secret-all-series`) — mulai Rp23.000
 - Hanasui Power Bright Expert Serum 20 ml (`hanasui-power-bright-expert-serum-20ml`) — mulai Rp27.700
+- ICVC Lip Balm Rosy Lips Lip Therapy 7 g (`icvc-lip-balm-rosy-lips-therapy-7g`) — mulai Rp12.000
