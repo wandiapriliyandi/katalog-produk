@@ -184,3 +184,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Hangtag Ultah Foto Anak Custom Bonus Rantai Premium (`hangtag-ultah-foto-anak-bonus-rantai-premium`) — mulai Rp20.200
 - Hangtag Custom Logo Brand 1 Sisi Free Design (Citra Mandaka) (`hangtag-custom-logo-brand-1sisi-citra-mandaka`) — mulai mulai Rp180
 - Hangtag Custom Logo 1 Sisi Label Baju Free Design (Citra Mandaka) (`hangtag-custom-logo-1sisi-label-baju-citra-mandaka`) — mulai mulai Rp111
+- Hangtag 6x4 100 Pcs Custom Nama & Brand Olshop Motif Daisy (`hangtag-6x4-100pcs-custom-nama-brand-olshop`) — mulai Rp9.044
