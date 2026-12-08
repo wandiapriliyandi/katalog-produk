@@ -157,3 +157,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Anesca Aluna Dress Sabrina Anti UV Brukat Swaroski (`anesca-aluna-dress-sabrina-anti-uv-brukat-swaroski`) — mulai Rp145.555–Rp165.555
 - Gamis Abaya Set Outer Ceruty Babydoll Inner Sabrina Aksen Pita (`gamis-abaya-set-outer-ceruty-babydoll-inner-sabrina-pita`) — mulai Rp178.500
 - Anjani Bag Tas Tenteng dan Selempang Wanita Sinsera (`anjani-bag-tas-tenteng-selempang-wanita-sinsera`) — mulai Rp69.000
+- Mukena Dewasa Jumbo Premium Silk Renda Mewah Series Arunika (`mukena-dewasa-jumbo-premium-silk-renda-mewah-arunika`) — mulai Rp164.500

@@ -6,7 +6,7 @@
   "last_checked": "2026-12-08",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 84,
+  "jumlah_produk": 85,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -2267,6 +2267,33 @@
       "catatan_kurasi": "Tas tenteng dan selempang wanita Anjani Bag, warna Abu Muda, Hitam, Putih, Mocca. Harga dengan voucher. Toko SINSERA STORE, 10RB+ terjual. Harga halaman produk 8 Des 2026: Rp69.000.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 8 Des 2026; foto + link afiliasi dari Mia 8 Des 2026",
       "url": "produk/anjani-bag-tas-tenteng-selempang-wanita-sinsera/"
+    },
+    {
+      "slug": "mukena-dewasa-jumbo-premium-silk-renda-mewah-arunika",
+      "nama": "Mukena Dewasa Jumbo Premium Silk Renda Mewah Series Arunika",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-dewasa-jumbo-premium-silk-renda-mewah-arunika.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-dewasa-jumbo-premium-silk-renda-mewah-arunika.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5VXW0PemAv"
+      ],
+      "harga_dari": "Rp164.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-08",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Mukena Dewasa Jumbo Terbaru Premium Silk Terbaru Renda Mewah |Series Arunika",
+      "deskripsi": "Mukena dewasa jumbo premium silk renda mewah Series Arunika, motif bunga dengan tas jinjing senada; warna terlihat Peach Pink. Harga dengan voucher.",
+      "tags": [
+        "mukena jumbo",
+        "premium silk",
+        "renda mewah",
+        "arunika"
+      ],
+      "catatan_kurasi": "Mukena dewasa jumbo premium silk renda mewah Series Arunika, motif bunga dengan tas jinjing senada; warna terlihat Peach Pink. Harga dengan voucher. Toko Shopee (nama toko tidak tampil saat dicek), 4RB+ terjual. Harga halaman produk 8 Des 2026: Rp164.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 8 Des 2026; foto + link afiliasi dari Mia 8 Des 2026",
+      "url": "produk/mukena-dewasa-jumbo-premium-silk-renda-mewah-arunika/"
     }
   ]
 }
