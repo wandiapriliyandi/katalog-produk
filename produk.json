@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 88,
+  "jumlah_produk": 89,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -2375,6 +2375,33 @@
       "catatan_kurasi": "Pembersih wajah harian Cetaphil, varian 118 ml, 236 ml, dan 473 ml; rentang harga Rp98.000–Rp273.000 tergantung ukuran. Toko Guardian Official Shop, 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp98.000.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/cetaphil-daily-facial-cleanser-guardian/"
+    },
+    {
+      "slug": "hanasui-power-retinol-expert-serum-20ml",
+      "nama": "Hanasui Power Retinol Expert Serum 20 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-retinol-expert-serum-20ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-retinol-expert-serum-20ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907OE7S0uY"
+      ],
+      "harga_dari": "Rp47.362",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "aksesori",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "[TERLARIS] HANASUI Power Retinol Expert Serum 20ml - Cegah Kerutan Garis Halus Anti Aging",
+      "deskripsi": "Serum retinol 20 ml untuk kerutan & garis halus, anti aging, mengencangkan dan menghaluskan tekstur kulit; skincare malam, BPOM. Varian: serum satuan, 2 pcs, 3 pcs, paket moist/bright; rentang harga Rp47.362–Rp133.204.",
+      "tags": [
+        "hanasui",
+        "retinol serum",
+        "anti aging",
+        "skincare malam"
+      ],
+      "catatan_kurasi": "Serum retinol 20 ml untuk kerutan & garis halus, anti aging, mengencangkan dan menghaluskan tekstur kulit; skincare malam, BPOM. Varian: serum satuan, 2 pcs, 3 pcs, paket moist/bright; rentang harga Rp47.362–Rp133.204. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp47.362.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/hanasui-power-retinol-expert-serum-20ml/"
     }
   ]
 }
