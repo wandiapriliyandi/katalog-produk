@@ -174,3 +174,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - ICVC Lip Balm Rosy Lips Lip Therapy 7 g (`icvc-lip-balm-rosy-lips-therapy-7g`) — mulai Rp12.000
 - Wardah UV Shield Sunscreen All Series (`wardah-uv-shield-all-series-sunscreen`) — mulai Cek harga & promo di Shopee
 - Hanasui Tone Up Serum Sunscreen SPF 40 PA+++ (`hanasui-tone-up-serum-sunscreen-spf40`) — mulai Rp39.000
+- Wardah UV Shield Bright-C Hydrating Sunscreen Serum SPF 35 PA+++ 40 ml (`wardah-uv-shield-bright-c-hydrating-serum-spf35`) — mulai Rp41.000

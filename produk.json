@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 101,
+  "jumlah_produk": 102,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -2727,6 +2727,34 @@
       "catatan_kurasi": "Serum sunscreen tone up SPF 40 PA+++ 30 ml, ringan, instant mencerahkan tanpa dempul, non comedogenic; varian 30/50 ml dan paket 2 pcs, rentang harga Rp39.000–Rp72.000. Toko Shopee Mall (nama toko tidak tampil saat dicek), 5RB+ terjual. Harga halaman produk 9 Des 2026: Rp39.000.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/hanasui-tone-up-serum-sunscreen-spf40/"
+    },
+    {
+      "slug": "wardah-uv-shield-bright-c-hydrating-serum-spf35",
+      "nama": "Wardah UV Shield Bright-C Hydrating Sunscreen Serum SPF 35 PA+++ 40 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-bright-c-hydrating-serum-spf35.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-bright-c-hydrating-serum-spf35.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/20xdteWbN1"
+      ],
+      "harga_dari": "Rp41.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "aksesori",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Wardah Sunscreen UV Shield Bright C-Hydrating Serum SPF 35 PA++++ Luminescence + Vitamin C + Niacinamide",
+      "deskripsi": "Serum sunscreen SPF 35 PA+++ 40 ml dengan vitamin C + niacinamide, melembabkan dan mencerahkan kulit kusam, bintik hitam, kemerahan, kulit kering.",
+      "tags": [
+        "wardah",
+        "bright-c",
+        "sunscreen serum",
+        "spf 35",
+        "vitamin c"
+      ],
+      "catatan_kurasi": "Serum sunscreen SPF 35 PA+++ 40 ml dengan vitamin C + niacinamide, melembabkan dan mencerahkan kulit kusam, bintik hitam, kemerahan, kulit kering. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp41.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/wardah-uv-shield-bright-c-hydrating-serum-spf35/"
     }
   ]
 }
