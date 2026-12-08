@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 87,
+  "jumlah_produk": 88,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -2348,6 +2348,33 @@
       "catatan_kurasi": "Color tinted lip balm melembabkan & mencerahkan bibir, lightweight, cover bibir gelap, hyper gloss. Shade 01 Butterly Pink, 02 Peach Better, 03 Maple Waffle, 04 Mellow Rose, 05 Rosy Milk, 06 Cherry Pop. Toko Shopee Mall (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp30.200.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/hanasui-next-level-butter-balm-tinted-lip-balm/"
+    },
+    {
+      "slug": "cetaphil-daily-facial-cleanser-guardian",
+      "nama": "Cetaphil Daily Facial Cleanser",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetaphil-daily-facial-cleanser-guardian.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetaphil-daily-facial-cleanser-guardian.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7pvQpvlpQr"
+      ],
+      "harga_dari": "Rp98.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "aksesori",
+      "toko": "Guardian Official Shop",
+      "nama_halaman_produk": "Cetaphil Daily Facial Cleanser",
+      "deskripsi": "Pembersih wajah harian Cetaphil, varian 118 ml, 236 ml, dan 473 ml; rentang harga Rp98.000–Rp273.000 tergantung ukuran.",
+      "tags": [
+        "cetaphil",
+        "facial cleanser",
+        "pembersih wajah",
+        "guardian"
+      ],
+      "catatan_kurasi": "Pembersih wajah harian Cetaphil, varian 118 ml, 236 ml, dan 473 ml; rentang harga Rp98.000–Rp273.000 tergantung ukuran. Toko Guardian Official Shop, 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp98.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/cetaphil-daily-facial-cleanser-guardian/"
     }
   ]
 }

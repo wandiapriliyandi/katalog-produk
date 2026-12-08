@@ -160,3 +160,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Mukena Dewasa Jumbo Premium Silk Renda Mewah Series Arunika (`mukena-dewasa-jumbo-premium-silk-renda-mewah-arunika`) — mulai Rp164.500
 - Gamis Nayara Ceruty Digital Printing Busui Friendly (`gamis-nayara-ceruty-digital-printing-busui-friendly`) — mulai Cek harga & promo di Shopee
 - Hanasui Next Level Butter Balm Tinted Lip Balm (`hanasui-next-level-butter-balm-tinted-lip-balm`) — mulai Rp30.200
+- Cetaphil Daily Facial Cleanser (`cetaphil-daily-facial-cleanser-guardian`) — mulai Rp98.000
