@@ -192,3 +192,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Floretta Dress Kondangan Gamis Pesta Mahogany Burgundy (`floretta-dress-kondangan-gamis-pesta-mahogany`) — mulai Rp195.000
 - Tisu Jolly 200 Sheets Paket 5 Pcs (`tisu-jolly-200-sheets-paket`) — mulai mulai Rp37.000
 - Jas Hujan Senwil Jaket Rok Wanita PVC Tebal (`jas-hujan-senwil-jaket-rok-wanita-pvc`) — mulai mulai Rp63.472
+- Hijab Instan Khiban Bandana Two Tone Jersey (`hijab-instan-khiban-bandana-two-tone-jersey`) — mulai Rp21.780
