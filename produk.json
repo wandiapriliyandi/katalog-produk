@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 121,
+  "jumlah_produk": 122,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -3253,6 +3253,32 @@
       "catatan_kurasi": "Khimar/hijab instan panjang ujung lancip bahan rayon viscose dengan tali bandana; ukuran L & XL; warna hitam, navy, pink blush, silver, burgundy, mahogany, mocca, oat, ivory, frappuccino, soft blue. Toko enuariofficial, 4RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp50.150.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/hijab-khiban-khimar-bandana-rayon-viscose-enuari/"
+    },
+    {
+      "slug": "shopello-kotak-bekal-lunch-box-stainless",
+      "nama": "Shopello Kotak Bekal Lunch Box Stainless Motif Beruang",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shopello-kotak-bekal-lunch-box-stainless.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shopello-kotak-bekal-lunch-box-stainless.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9zzvS6BJh4"
+      ],
+      "harga_dari": "mulai Rp38.435",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "rumah_tangga",
+      "toko": "Shopello Store",
+      "nama_halaman_produk": "Shopello Kotak Bekal Makanan Lunch Box Tempat Penyimpanan Makanan",
+      "deskripsi": "Set lunch box/kotak bekal stainless motif beruang + tas bekal; ukuran coklat 400–1600 ml.",
+      "tags": [
+        "kotak bekal",
+        "lunch box",
+        "shopello"
+      ],
+      "catatan_kurasi": "Set lunch box/kotak bekal stainless motif beruang + tas bekal; ukuran coklat 400–1600 ml. Toko Shopello Store, 10RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp38.435.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/shopello-kotak-bekal-lunch-box-stainless/"
     }
   ]
 }

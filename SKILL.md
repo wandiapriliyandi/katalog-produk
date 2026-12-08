@@ -194,3 +194,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Jas Hujan Senwil Jaket Rok Wanita PVC Tebal (`jas-hujan-senwil-jaket-rok-wanita-pvc`) — mulai mulai Rp63.472
 - Hijab Instan Khiban Bandana Two Tone Jersey (`hijab-instan-khiban-bandana-two-tone-jersey`) — mulai Rp21.780
 - Hijab Khiban Khimar Bandana Rayon Viscose (Enuari) (`hijab-khiban-khimar-bandana-rayon-viscose-enuari`) — mulai mulai Rp50.150
+- Shopello Kotak Bekal Lunch Box Stainless Motif Beruang (`shopello-kotak-bekal-lunch-box-stainless`) — mulai mulai Rp38.435
