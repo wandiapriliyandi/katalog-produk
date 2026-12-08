@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 125,
+  "jumlah_produk": 126,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -3355,6 +3355,32 @@
       "catatan_kurasi": "Popok celana MamyPoko Pants X-tra Kering; varian promo L38 dan XL26 (foto: XL 12-17 kg). Toko Shopee (nama toko tidak tampil saat dicek), 20 terjual. Harga halaman produk 9 Des 2026: mulai Rp41.000.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/popok-mamypoko-pants-xl-l-promo/"
+    },
+    {
+      "slug": "jas-hujan-setelan-anak-ransel-backpack-bright-light",
+      "nama": "Jas Hujan Setelan Anak Ransel Backpack Anti Sobek Anti Rembes",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-anak-ransel-backpack-bright-light.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-anak-ransel-backpack-bright-light.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6VQ3HixB1I"
+      ],
+      "harga_dari": "Rp106.750",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "JAS HUJAN SETELAN ANAK RANSEL BACKPACK ANTI SOBEK ANTI REMBES BAHAN TEBAL LENTUR KUAT BY BRIGHT LIGHT CO",
+      "deskripsi": "Jas hujan setelan anak dengan ruang ransel/backpack, bahan tebal lentur kuat anti sobek anti rembes; warna hitam, navy, pink, sage; ukuran M (7-8 th), L (9-10), XL (11-12), XXL (13-15). Harga dengan voucher.",
+      "tags": [
+        "jas hujan anak",
+        "ransel backpack",
+        "anti rembes"
+      ],
+      "catatan_kurasi": "Foto dari Mia tampak set piring pink, tapi link membuka jas hujan anak — foto mungkin tertukar, perlu dicek Mia.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/jas-hujan-setelan-anak-ransel-backpack-bright-light/"
     }
   ]
 }
