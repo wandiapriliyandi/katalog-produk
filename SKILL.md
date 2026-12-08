@@ -199,3 +199,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Jas Hujan Gamis Wanita Premium Hoodie Waterproof Anti Rembes (`jas-hujan-gamis-wanita-premium-hoodie-waterproof`) — mulai Rp81.250
 - Popok MamyPoko Pants X-tra Kering XL & L Promo (`popok-mamypoko-pants-xl-l-promo`) — mulai mulai Rp41.000
 - Jas Hujan Setelan Anak Ransel Backpack Anti Sobek Anti Rembes (`jas-hujan-setelan-anak-ransel-backpack-bright-light`) — mulai Rp106.750
+- Payung Lipat Mini Cantik Anti UV UPF 50+ Sarung + Tali (`payung-lipat-mini-cantik-anti-uv-upf50`) — mulai Rp55.500
