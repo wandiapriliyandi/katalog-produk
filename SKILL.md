@@ -155,3 +155,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Sambal Cumi Cabe Ijo 120g Makbe (`sambal-cumi-cabe-ijo-makbe`) — mulai Rp27.948
 - Eniqno Kemeja Pria Lengan Pendek Katun Linen Sage (`eniqno-kemeja-pria-lengan-pendek-katun-linen-sage`) — mulai Rp115.305
 - Anesca Aluna Dress Sabrina Anti UV Brukat Swaroski (`anesca-aluna-dress-sabrina-anti-uv-brukat-swaroski`) — mulai Rp145.555–Rp165.555
+- Gamis Abaya Set Outer Ceruty Babydoll Inner Sabrina Aksen Pita (`gamis-abaya-set-outer-ceruty-babydoll-inner-sabrina-pita`) — mulai Rp178.500

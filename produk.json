@@ -6,7 +6,7 @@
   "last_checked": "2026-12-08",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 82,
+  "jumlah_produk": 83,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -2212,6 +2212,33 @@
       "catatan_kurasi": "Gamis kondangan bahan sabrina anti UV kombinasi brukat premium aksen swaroski, adem, tidak menerawang, flowy; warna Hitam, Taupe, Gray, Burgundy, Mauve, Plum; ukuran M (LD 100), XL (LD 110), XXL (LD 120), PB 138. Toko anesca store, 1RB+ terjual. Harga halaman produk 8 Des 2026: Rp145.555–Rp165.555.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 8 Des 2026; foto + link afiliasi dari Mia 8 Des 2026",
       "url": "produk/anesca-aluna-dress-sabrina-anti-uv-brukat-swaroski/"
+    },
+    {
+      "slug": "gamis-abaya-set-outer-ceruty-babydoll-inner-sabrina-pita",
+      "nama": "Gamis Abaya Set Outer Ceruty Babydoll Inner Sabrina Aksen Pita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-abaya-set-outer-ceruty-babydoll-inner-sabrina-pita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-abaya-set-outer-ceruty-babydoll-inner-sabrina-pita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/30qB1jXtBK"
+      ],
+      "harga_dari": "Rp178.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-08",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Gamis Abaya Set Outer Ceruty BabyDoll Model Terbaru 2026 Inner Sabrina Premium Mix Aksen Pita Cantik",
+      "deskripsi": "Set gamis abaya outer ceruty babydoll + inner sabrina premium aksen pita; warna Cream Ivory, Mahogany, Taupe, Dusty Pink, Sage, Burgundy, Hitam, Butter Yellow; ukuran S, M, L, XL, XXL.",
+      "tags": [
+        "gamis abaya",
+        "outer ceruty",
+        "inner sabrina",
+        "aksen pita"
+      ],
+      "catatan_kurasi": "Set gamis abaya outer ceruty babydoll + inner sabrina premium aksen pita; warna Cream Ivory, Mahogany, Taupe, Dusty Pink, Sage, Burgundy, Hitam, Butter Yellow; ukuran S, M, L, XL, XXL. Toko Shopee (nama toko tidak tampil saat dicek), 214 terjual. Harga halaman produk 8 Des 2026: Rp178.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 8 Des 2026; foto + link afiliasi dari Mia 8 Des 2026",
+      "url": "produk/gamis-abaya-set-outer-ceruty-babydoll-inner-sabrina-pita/"
     }
   ]
 }
