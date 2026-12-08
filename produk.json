@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 104,
+  "jumlah_produk": 105,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -2809,6 +2809,32 @@
       "catatan_kurasi": "Sunscreen moisturizer SPF 35 PA+++ untuk kulit berjerawat, meredakan jerawat ringan, mudah meresap, calming & repair boosting; kemasan 35 ml dan 60 ml. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp33.250.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/wardah-uv-shield-acne-calming-sunscreen-spf35/"
+    },
+    {
+      "slug": "sonik-scents-skinnice-7x-ceramide-moisturizer-gel",
+      "nama": "Sonik Scents SkinNice 7x Ceramide Moisturizer Gel 50 g",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-7x-ceramide-moisturizer-gel.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-7x-ceramide-moisturizer-gel.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6fjTSID9Se"
+      ],
+      "harga_dari": "Rp13.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "aksesori",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Sonik Scents SKIN NICE 7x Ceramide Moisturizer Gel 50g/30g Krim Pencerah Kulit Kering Sensitif",
+      "deskripsi": "Moisturizer gel 7x ceramide untuk kulit kering & sensitif, melembabkan dan memperkuat skin barrier; varian 50 g dan 30 g. Harga dengan voucher.",
+      "tags": [
+        "sonik scents",
+        "ceramide moisturizer",
+        "skin barrier"
+      ],
+      "catatan_kurasi": "Moisturizer gel 7x ceramide untuk kulit kering & sensitif, melembabkan dan memperkuat skin barrier; varian 50 g dan 30 g. Harga dengan voucher. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp13.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/sonik-scents-skinnice-7x-ceramide-moisturizer-gel/"
     }
   ]
 }

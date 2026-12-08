@@ -177,3 +177,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Wardah UV Shield Bright-C Hydrating Sunscreen Serum SPF 35 PA+++ 40 ml (`wardah-uv-shield-bright-c-hydrating-serum-spf35`) — mulai Rp41.000
 - Sonik Scents SkinNice AHA Face Toner 200 ml (`sonik-scents-skinnice-aha-face-toner-200ml`) — mulai Rp12.700
 - Wardah UV Shield Acne Calming Sunscreen Moisturizer SPF 35 PA+++ (`wardah-uv-shield-acne-calming-sunscreen-spf35`) — mulai Rp33.250
+- Sonik Scents SkinNice 7x Ceramide Moisturizer Gel 50 g (`sonik-scents-skinnice-7x-ceramide-moisturizer-gel`) — mulai Rp13.500
