@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 123,
+  "jumlah_produk": 124,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -3304,6 +3304,32 @@
       "catatan_kurasi": "Rinso Rose Fresh Liquid sachet kemasan Rp500, 1 karton isi 96 sachet; varian isi 48–96 sachet. Toko Shopee (nama toko tidak tampil saat dicek), 1RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp35.999.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/rinso-cair-sachet-1dus-96-sachet/"
+    },
+    {
+      "slug": "jas-hujan-gamis-wanita-premium-hoodie-waterproof",
+      "nama": "Jas Hujan Gamis Wanita Premium Hoodie Waterproof Anti Rembes",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-gamis-wanita-premium-hoodie-waterproof.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-gamis-wanita-premium-hoodie-waterproof.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3VmRiBLqey"
+      ],
+      "harga_dari": "Rp81.250",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Jas Hujan Gamis Wanita Dewasa Premium Hoodie Waterproof Anti Rembes",
+      "deskripsi": "Jas hujan gamis wanita premium hoodie waterproof anti rembes + tas pouch; ukuran L, XL, XXL; banyak warna (hitam, mocca, navy, army, cream, maroon, dusty pink, sage, dll); COD cek dulu.",
+      "tags": [
+        "jas hujan gamis",
+        "waterproof",
+        "anti rembes"
+      ],
+      "catatan_kurasi": "Jas hujan gamis wanita premium hoodie waterproof anti rembes + tas pouch; ukuran L, XL, XXL; banyak warna (hitam, mocca, navy, army, cream, maroon, dusty pink, sage, dll); COD cek dulu. Toko Shopee (nama toko tidak tampil saat dicek), 1RB+ terjual. Harga halaman produk 9 Des 2026: Rp81.250.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/jas-hujan-gamis-wanita-premium-hoodie-waterproof/"
     }
   ]
 }

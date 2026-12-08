@@ -196,3 +196,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Hijab Khiban Khimar Bandana Rayon Viscose (Enuari) (`hijab-khiban-khimar-bandana-rayon-viscose-enuari`) — mulai mulai Rp50.150
 - Shopello Kotak Bekal Lunch Box Stainless Motif Beruang (`shopello-kotak-bekal-lunch-box-stainless`) — mulai mulai Rp38.435
 - Rinso Cair Sachet 1 Dus Isi 96 Sachet Kemasan Rp500 (`rinso-cair-sachet-1dus-96-sachet`) — mulai mulai Rp35.999
+- Jas Hujan Gamis Wanita Premium Hoodie Waterproof Anti Rembes (`jas-hujan-gamis-wanita-premium-hoodie-waterproof`) — mulai Rp81.250
