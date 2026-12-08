@@ -187,3 +187,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Hangtag 6x4 100 Pcs Custom Nama & Brand Olshop Motif Daisy (`hangtag-6x4-100pcs-custom-nama-brand-olshop`) — mulai Rp9.044
 - Hangtag Kertas Penjepit Aksesoris ±100 Lembar Motif Korea (`hangtag-kertas-penjepit-aksesoris-100lembar`) — mulai mulai Rp7.999
 - Payung Lipat Anti UV Korea (`payung-lipat-anti-uv-korea`) — mulai mulai Rp34.000
+- Reiva Set Rok Jeans + Kemeja Katun Premium (`reiva-set-rok-jeans-kemeja-katun-premium`) — mulai Rp155.000

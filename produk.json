@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 114,
+  "jumlah_produk": 115,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -3070,6 +3070,32 @@
       "catatan_kurasi": "Payung lipat anti sinar UV untuk panas & hujan; warna hitam, hijau, merah, kuning, navy, ungu, coklat, biru muda. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp34.000.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/payung-lipat-anti-uv-korea/"
+    },
+    {
+      "slug": "reiva-set-rok-jeans-kemeja-katun-premium",
+      "nama": "Reiva Set Rok Jeans + Kemeja Katun Premium",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reiva-set-rok-jeans-kemeja-katun-premium.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reiva-set-rok-jeans-kemeja-katun-premium.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3VmRi2L9YT"
+      ],
+      "harga_dari": "Rp155.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Setelan Rok Jeans Plus Kemeja Viral Set Rok Kekinian Set Kemeja Salur",
+      "deskripsi": "Set kemeja katun premium LD 106 cm PB 60-65 cm kancing aktif + rok jeans LP 66-108 cm; warna coksu, maroon, biru, hitam; bisa COD.",
+      "tags": [
+        "set rok jeans",
+        "kemeja wanita",
+        "reiva set"
+      ],
+      "catatan_kurasi": "Set kemeja katun premium LD 106 cm PB 60-65 cm kancing aktif + rok jeans LP 66-108 cm; warna coksu, maroon, biru, hitam; bisa COD. Toko Shopee (nama toko tidak tampil saat dicek), 33 terjual. Harga halaman produk 9 Des 2026: Rp155.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/reiva-set-rok-jeans-kemeja-katun-premium/"
     }
   ]
 }
