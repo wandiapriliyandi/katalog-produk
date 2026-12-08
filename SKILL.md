@@ -181,3 +181,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Hangtag Aksesoris 100 Pcs Motif Lucu 5x6 cm (`hangtag-aksesoris-100pcs-motif-lucu`) — mulai mulai Rp12.000
 - Hangtag Idul Fitri 25 Pcs Free Tali 8,5x4,5 cm (`hangtag-idul-fitri-25pcs-free-tali`) — mulai mulai Rp6.849
 - Hangtag Idul Fitri 3 in 1 Premium 10 Pcs Rantai Bola (`hangtag-idul-fitri-3in1-premium-10pcs`) — mulai Rp12.000
+- Hangtag Ultah Foto Anak Custom Bonus Rantai Premium (`hangtag-ultah-foto-anak-bonus-rantai-premium`) — mulai Rp20.200

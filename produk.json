@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 108,
+  "jumlah_produk": 109,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -2914,6 +2914,32 @@
       "catatan_kurasi": "Hangtag Idul Fitri 3 in 1 premium model tumpuk dengan rantai bola, 1 pack 10 pcs, 6 motif warna (hitam, hijau, pink, cream, tosca, ungu), label kado/parcel THR siap pakai. Harga dengan voucher. Toko Shopee (nama toko tidak tampil saat dicek), 2RB+ terjual. Harga halaman produk 9 Des 2026: Rp12.000.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/hangtag-idul-fitri-3in1-premium-10pcs/"
+    },
+    {
+      "slug": "hangtag-ultah-foto-anak-bonus-rantai-premium",
+      "nama": "Hangtag Ultah Foto Anak Custom Bonus Rantai Premium",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hangtag-ultah-foto-anak-bonus-rantai-premium.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hangtag-ultah-foto-anak-bonus-rantai-premium.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/W8q8Crv8P"
+      ],
+      "harga_dari": "Rp20.200",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "atk",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Hangtag Ultah dengan Foto Anak Bonus Rantai Premium",
+      "deskripsi": "Hangtag ulang tahun anak custom angka + nama + foto, bonus rantai premium; isi 20/25/30 pcs, ukuran 5x5 cm, art paper 310 gsm cetak 1 sisi, 10 pilihan desain.",
+      "tags": [
+        "hangtag ultah",
+        "goodie bag",
+        "custom foto anak"
+      ],
+      "catatan_kurasi": "Hangtag ulang tahun anak custom angka + nama + foto, bonus rantai premium; isi 20/25/30 pcs, ukuran 5x5 cm, art paper 310 gsm cetak 1 sisi, 10 pilihan desain. Toko Shopee (nama toko tidak tampil saat dicek), 3RB+ terjual. Harga halaman produk 9 Des 2026: Rp20.200.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/hangtag-ultah-foto-anak-bonus-rantai-premium/"
     }
   ]
 }
