@@ -156,3 +156,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Eniqno Kemeja Pria Lengan Pendek Katun Linen Sage (`eniqno-kemeja-pria-lengan-pendek-katun-linen-sage`) — mulai Rp115.305
 - Anesca Aluna Dress Sabrina Anti UV Brukat Swaroski (`anesca-aluna-dress-sabrina-anti-uv-brukat-swaroski`) — mulai Rp145.555–Rp165.555
 - Gamis Abaya Set Outer Ceruty Babydoll Inner Sabrina Aksen Pita (`gamis-abaya-set-outer-ceruty-babydoll-inner-sabrina-pita`) — mulai Rp178.500
+- Anjani Bag Tas Tenteng dan Selempang Wanita Sinsera (`anjani-bag-tas-tenteng-selempang-wanita-sinsera`) — mulai Rp69.000
