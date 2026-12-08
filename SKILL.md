@@ -179,3 +179,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Wardah UV Shield Acne Calming Sunscreen Moisturizer SPF 35 PA+++ (`wardah-uv-shield-acne-calming-sunscreen-spf35`) — mulai Rp33.250
 - Sonik Scents SkinNice 7x Ceramide Moisturizer Gel 50 g (`sonik-scents-skinnice-7x-ceramide-moisturizer-gel`) — mulai Rp13.500
 - Hangtag Aksesoris 100 Pcs Motif Lucu 5x6 cm (`hangtag-aksesoris-100pcs-motif-lucu`) — mulai mulai Rp12.000
+- Hangtag Idul Fitri 25 Pcs Free Tali 8,5x4,5 cm (`hangtag-idul-fitri-25pcs-free-tali`) — mulai mulai Rp6.849
