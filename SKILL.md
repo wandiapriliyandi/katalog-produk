@@ -158,3 +158,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Gamis Abaya Set Outer Ceruty Babydoll Inner Sabrina Aksen Pita (`gamis-abaya-set-outer-ceruty-babydoll-inner-sabrina-pita`) — mulai Rp178.500
 - Anjani Bag Tas Tenteng dan Selempang Wanita Sinsera (`anjani-bag-tas-tenteng-selempang-wanita-sinsera`) — mulai Rp69.000
 - Mukena Dewasa Jumbo Premium Silk Renda Mewah Series Arunika (`mukena-dewasa-jumbo-premium-silk-renda-mewah-arunika`) — mulai Rp164.500
+- Gamis Nayara Ceruty Digital Printing Busui Friendly (`gamis-nayara-ceruty-digital-printing-busui-friendly`) — mulai Cek harga & promo di Shopee
