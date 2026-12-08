@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 118,
+  "jumlah_produk": 119,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -3174,6 +3174,32 @@
       "catatan_kurasi": "Tisu Jolly kemasan merah; varian pop up 10 pcs, 250 sheets 5 pcs, 200 sheets 5 pcs. Toko Shopee (nama toko tidak tampil saat dicek), 1RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp37.000.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/tisu-jolly-200-sheets-paket/"
+    },
+    {
+      "slug": "jas-hujan-senwil-jaket-rok-wanita-pvc",
+      "nama": "Jas Hujan Senwil Jaket Rok Wanita PVC Tebal",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-senwil-jaket-rok-wanita-pvc.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-senwil-jaket-rok-wanita-pvc.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2LaUJxNyjL"
+      ],
+      "harga_dari": "mulai Rp63.472",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "JAS HUJAN SENWIL JAKET ROK WANITA BAHAN PVC TEBAL LENTUR KUAT MURAH",
+      "deskripsi": "Jas hujan wanita model jaket + rok bahan PVC tebal lentur kuat; warna hijau army, hijau, hitam, biru, pink, merah, krem.",
+      "tags": [
+        "jas hujan wanita",
+        "jas hujan rok",
+        "senwil"
+      ],
+      "catatan_kurasi": "Jas hujan wanita model jaket + rok bahan PVC tebal lentur kuat; warna hijau army, hijau, hitam, biru, pink, merah, krem. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp63.472.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/jas-hujan-senwil-jaket-rok-wanita-pvc/"
     }
   ]
 }

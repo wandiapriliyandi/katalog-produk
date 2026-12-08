@@ -191,3 +191,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Texania Panci Susu Saucepan 20 cm Anti Lengket Cream (`texania-panci-susu-saucepan-20cm-anti-lengket`) — mulai Rp66.833
 - Floretta Dress Kondangan Gamis Pesta Mahogany Burgundy (`floretta-dress-kondangan-gamis-pesta-mahogany`) — mulai Rp195.000
 - Tisu Jolly 200 Sheets Paket 5 Pcs (`tisu-jolly-200-sheets-paket`) — mulai mulai Rp37.000
+- Jas Hujan Senwil Jaket Rok Wanita PVC Tebal (`jas-hujan-senwil-jaket-rok-wanita-pvc`) — mulai mulai Rp63.472
