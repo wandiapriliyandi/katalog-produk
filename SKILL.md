@@ -188,3 +188,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Hangtag Kertas Penjepit Aksesoris ±100 Lembar Motif Korea (`hangtag-kertas-penjepit-aksesoris-100lembar`) — mulai mulai Rp7.999
 - Payung Lipat Anti UV Korea (`payung-lipat-anti-uv-korea`) — mulai mulai Rp34.000
 - Reiva Set Rok Jeans + Kemeja Katun Premium (`reiva-set-rok-jeans-kemeja-katun-premium`) — mulai Rp155.000
+- Texania Panci Susu Saucepan 20 cm Anti Lengket Cream (`texania-panci-susu-saucepan-20cm-anti-lengket`) — mulai Rp66.833

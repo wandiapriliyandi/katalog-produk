@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 115,
+  "jumlah_produk": 116,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -3096,6 +3096,33 @@
       "catatan_kurasi": "Set kemeja katun premium LD 106 cm PB 60-65 cm kancing aktif + rok jeans LP 66-108 cm; warna coksu, maroon, biru, hitam; bisa COD. Toko Shopee (nama toko tidak tampil saat dicek), 33 terjual. Harga halaman produk 9 Des 2026: Rp155.000.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/reiva-set-rok-jeans-kemeja-katun-premium/"
+    },
+    {
+      "slug": "texania-panci-susu-saucepan-20cm-anti-lengket",
+      "nama": "Texania Panci Susu Saucepan 20 cm Anti Lengket Cream",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/texania-panci-susu-saucepan-20cm-anti-lengket.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/texania-panci-susu-saucepan-20cm-anti-lengket.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5Aufh7N8Px"
+      ],
+      "harga_dari": "Rp66.833",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "rumah_tangga",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "TEXANIA Panci Susu Saucepan 20cm Stainless Steel Anti Lengket Warna Cream Tahan Panas Semua Jenis Kompor",
+      "deskripsi": "Panci susu/saucepan stainless steel anti lengket warna cream gagang motif kayu, tahan panas untuk semua jenis kompor; varian 16/18/20 cm, mug, dan panci set. Harga flash sale dengan voucher, COD cek dulu.",
+      "tags": [
+        "panci susu",
+        "saucepan",
+        "texania",
+        "anti lengket"
+      ],
+      "catatan_kurasi": "Panci susu/saucepan stainless steel anti lengket warna cream gagang motif kayu, tahan panas untuk semua jenis kompor; varian 16/18/20 cm, mug, dan panci set. Harga flash sale dengan voucher, COD cek dulu. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp66.833.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/texania-panci-susu-saucepan-20cm-anti-lengket/"
     }
   ]
 }
