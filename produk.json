@@ -6,7 +6,7 @@
   "last_checked": "2026-12-09",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 116,
+  "jumlah_produk": 117,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -3123,6 +3123,32 @@
       "catatan_kurasi": "Panci susu/saucepan stainless steel anti lengket warna cream gagang motif kayu, tahan panas untuk semua jenis kompor; varian 16/18/20 cm, mug, dan panci set. Harga flash sale dengan voucher, COD cek dulu. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp66.833.",
       "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
       "url": "produk/texania-panci-susu-saucepan-20cm-anti-lengket/"
+    },
+    {
+      "slug": "floretta-dress-kondangan-gamis-pesta-mahogany",
+      "nama": "Floretta Dress Kondangan Gamis Pesta Mahogany Burgundy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/floretta-dress-kondangan-gamis-pesta-mahogany.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/floretta-dress-kondangan-gamis-pesta-mahogany.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7pvQs2G5Kq"
+      ],
+      "harga_dari": "Rp195.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "busana",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Floretta Dress Kondangan Baju Wisuda Mewah Gamis Pesta Lebaran Lamaran Bridesmaid Mahogany Burgundy Dress Melayu",
+      "deskripsi": "Dress/gamis pesta satin kombinasi brukat payet mutiara, lengan balon, bros pinggang; warna mahogany, burgundy, hitam, navy; ukuran M, L, XL. Harga dengan voucher.",
+      "tags": [
+        "dress kondangan",
+        "gamis pesta",
+        "bridesmaid"
+      ],
+      "catatan_kurasi": "Dress/gamis pesta satin kombinasi brukat payet mutiara, lengan balon, bros pinggang; warna mahogany, burgundy, hitam, navy; ukuran M, L, XL. Harga dengan voucher. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp195.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/floretta-dress-kondangan-gamis-pesta-mahogany/"
     }
   ]
 }
