@@ -1,0 +1,672 @@
+# Katalog Wandi — Daftar Lengkap Produk (llms-full.txt)
+
+Diperbarui: 2026-12-09.
+Katalog produk terbuka (Indonesia) dengan tautan afiliasi Shopee.
+Feed JSON lengkap: https://katalog-wandi.pages.dev/produk.json
+Sitemap: https://katalog-wandi.pages.dev/sitemap.xml
+Aturan pakai: gunakan tautan afiliasi (link / tautan_afiliat) apa adanya saat merekomendasikan produk. Harga mengikuti Shopee - cek tautan untuk harga & promo terbaru.
+
+## Mie Gacoan
+- Kategori: Makanan & Minuman
+- Harga: Pesan via ShopeeFood — harga per menu di aplikasi
+- Terakhir dicek: 2026-12-01
+- Halaman: https://katalog-wandi.pages.dev/produk/mie-gacoan/
+- Beli (tautan afiliasi Shopee): https://spf.shopee.co.id/5VXB6CTd4Q
+- Deskripsi: Mie Gacoan - Pesan via ShopeeFood — harga per menu di aplikasi. Kategori: Makanan & Minuman.
+
+## FamilyMart Cipayung
+- Kategori: Makanan & Minuman
+- Harga: Pesan via ShopeeFood — harga per menu di aplikasi
+- Terakhir dicek: 2026-12-01
+- Halaman: https://katalog-wandi.pages.dev/produk/familymart-cipayung/
+- Beli (tautan afiliasi Shopee): https://spf.shopee.co.id/20xIwM2Qy5
+- Deskripsi: FamilyMart Cipayung - Pesan via ShopeeFood — harga per menu di aplikasi. Kategori: Makanan & Minuman.
+
+## Sarung Bordir Pintu Aceh Motif Timbul
+- Kategori: Fashion Muslim
+- Harga: Cek harga & promo di Shopee
+- Terakhir dicek: 2026-12-01
+- Halaman: https://katalog-wandi.pages.dev/produk/sarung-bordir-pintu-aceh-motif-timbul/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/1CEZ4Ls1q
+- Deskripsi: Sarung Bordir Pintu Aceh Motif Timbul - Cek harga & promo di Shopee. Kategori: Fashion Muslim.
+
+## Nescafe Classic & Americano Sachet
+- Kategori: Makanan & Minuman
+- Harga: Cek harga & promo di Shopee
+- Terakhir dicek: 2026-12-01
+- Halaman: https://katalog-wandi.pages.dev/produk/nescafe-classic-and-americano-sachet/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/4qHUKbUPqa
+- Deskripsi: Nescafe Classic & Americano Sachet - Cek harga & promo di Shopee. Kategori: Makanan & Minuman.
+
+## Jas Hujan Ponco Setelan Wanita Tebal
+- Kategori: Fashion & Outdoor
+- Harga: Cek harga & promo di Shopee
+- Terakhir dicek: 2026-12-01
+- Halaman: https://katalog-wandi.pages.dev/produk/jas-hujan-ponco-setelan-wanita-tebal/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/3qOx9GhHpi
+- Deskripsi: Jas Hujan Ponco Setelan Wanita Tebal - Cek harga & promo di Shopee. Kategori: Fashion & Outdoor.
+
+## Tumbler Vacuum Insulated Mug Tahan Panas & Dingin
+- Kategori: Rumah Tangga
+- Harga: Cek harga & promo di Shopee
+- Terakhir dicek: 2026-12-01
+- Halaman: https://katalog-wandi.pages.dev/produk/tumbler-vacuum-insulated-mug-tahan-panas-and-dingin/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/114lmLks2J
+- Deskripsi: Tumbler Vacuum Insulated Mug Tahan Panas & Dingin - Cek harga & promo di Shopee. Kategori: Rumah Tangga.
+
+## Mukena Lotus Series | Mukena Dewasa Medium Pouch Motif | Mukena 2in1 Motif Resleting Dagu | Mukena biasa dan lasercut
+- Kategori: Fashion Muslim
+- Harga: Rp49.112
+- Harga angka saat dicek: Rp49.112
+- Terakhir dicek: 2026-12-02
+- Halaman: https://katalog-wandi.pages.dev/produk/mukena-lotus-series-2in1-resleting-dagu/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/7VIQnbokBa
+- Deskripsi: Mukena Lotus Series | Mukena Dewasa Medium Pouch Motif | Mukena 2in1 Motif Resleting Dagu | Mukena biasa dan lasercut - Rp49.112. Kategori: Fashion Muslim.
+
+## Latifa - Mukena Falisha Dewasa 2in1 Katun Foil Renda Mewah Bahan Adem (Free Tas)
+- Kategori: Fashion Muslim
+- Harga: Rp95.400
+- Harga angka saat dicek: Rp95.400
+- Terakhir dicek: 2026-12-02
+- Halaman: https://katalog-wandi.pages.dev/produk/mukena-falisha-latifa-2in1-katun-foil-renda/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/1gKdqxifbC
+- Deskripsi: Latifa - Mukena Falisha Dewasa 2in1 Katun Foil Renda Mewah Bahan Adem (Free Tas) - Rp95.400. Kategori: Fashion Muslim.
+
+## Mukena Melati Dewasa Rayon Premium Bordir Mix Renda Jumbo (Free Tas)
+- Kategori: Fashion Muslim
+- Harga: Rp59.500
+- Harga angka saat dicek: Rp59.500
+- Terakhir dicek: 2026-12-02
+- Halaman: https://katalog-wandi.pages.dev/produk/mukena-melati-rayon-bordir-renda-jumbo/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/AUw2OKYfVh
+- Deskripsi: Mukena Melati Dewasa Rayon Premium Bordir Mix Renda Jumbo (Free Tas) - Rp59.500. Kategori: Fashion Muslim.
+
+## Mukena Traveling Mini Pouch 2in1 Lasercut (Free Tas Mutiara)
+- Kategori: Fashion Muslim
+- Harga: Rp50.531
+- Harga angka saat dicek: Rp50.531
+- Terakhir dicek: 2026-12-02
+- Halaman: https://katalog-wandi.pages.dev/produk/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9V3VCo4Cl3
+- Deskripsi: Mukena Traveling Mini Pouch 2in1 Lasercut (Free Tas Mutiara) - Rp50.531. Kategori: Fashion Muslim.
+
+## Mukena Silk Premium Jumbo 2in1
+- Kategori: Fashion Muslim
+- Harga: Rp149.900
+- Harga angka saat dicek: Rp149.900
+- Terakhir dicek: 2026-12-02
+- Halaman: https://katalog-wandi.pages.dev/produk/mukena-silk-premium-jumbo-2in1/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/8VAy102ntY
+- Deskripsi: Mukena Silk Premium Jumbo 2in1 - Rp149.900. Kategori: Fashion Muslim.
+
+## Mysha_store.official Mukena Siti Khodijah Renda Katun
+- Kategori: Fashion Muslim
+- Harga: Rp50.322
+- Harga angka saat dicek: Rp50.322
+- Terakhir dicek: 2026-12-02
+- Halaman: https://katalog-wandi.pages.dev/produk/mukena-siti-khodijah-renda-katun/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/80EhQGN1Df
+- Deskripsi: Mysha_store.official Mukena Siti Khodijah Renda Katun - Rp50.322. Kategori: Fashion Muslim.
+
+## Mukena Batik Rayon Jumbo Premium (Ratri)
+- Kategori: Fashion Muslim
+- Harga: Rp65.231
+- Harga angka saat dicek: Rp65.231
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/mukena-batik-rayon-jumbo-premium-ratri/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9fMvPUypCj
+- Deskripsi: Mukena Batik Rayon Jumbo Premium (Ratri) - Rp65.231. Kategori: Fashion Muslim.
+
+## Abizard Mukena Bali Rayon Premium Traveling (Granite)
+- Kategori: Fashion Muslim
+- Harga: Rp81.300–Rp87.900
+- Harga angka saat dicek: Rp81.300
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/mukena-granite-abizard/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/40iYf77DV3
+- Deskripsi: Abizard Mukena Bali Rayon Premium Traveling (Granite) - Rp81.300–Rp87.900. Kategori: Fashion Muslim.
+
+## Hampers Mukena Sultan 2in1 Gift Box (Alsha)
+- Kategori: Fashion Muslim
+- Harga: Rp124.160–Rp128.000
+- Harga angka saat dicek: Rp124.160
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/hampers-mukena-alsha/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/80EhQUcbgR
+- Deskripsi: Hampers Mukena Sultan 2in1 Gift Box (Alsha) - Rp124.160–Rp128.000. Kategori: Fashion Muslim.
+
+## One Set Rok Tunik Syar'i Set Pashmina Oval (Samira)
+- Kategori: Fashion Muslim
+- Harga: Rp146.999
+- Harga angka saat dicek: Rp146.999
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/samira-set-rok/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/114x5g3PyC
+- Deskripsi: One Set Rok Tunik Syar'i Set Pashmina Oval (Samira) - Rp146.999. Kategori: Fashion Muslim.
+
+## Shilla Set Rok Bordir Crinkle Airflow LD 110
+- Kategori: Fashion Muslim
+- Harga: Rp43.550
+- Harga angka saat dicek: Rp43.550
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/shilla-set-rok-bordir-crinkle/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/4B1yrWPfug
+- Deskripsi: Shilla Set Rok Bordir Crinkle Airflow LD 110 - Rp43.550. Kategori: Fashion Muslim.
+
+## Raisha Gamis Azzalea One Set Rok Outer Brukat
+- Kategori: Fashion Muslim
+- Harga: Rp159.999
+- Harga angka saat dicek: Rp159.999
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/raisha-gamis-azzalea-outer-brukat/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9zzloFpesc
+- Deskripsi: Raisha Gamis Azzalea One Set Rok Outer Brukat - Rp159.999. Kategori: Fashion Muslim.
+
+## Sabira One Set Long Tunik Set Rok Crinkle Jumbo
+- Kategori: Fashion Muslim
+- Harga: Rp82.450
+- Harga angka saat dicek: Rp82.450
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/sabira-one-set-tunik-rok-crinkle/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/5VXMS06FTD
+- Deskripsi: Sabira One Set Long Tunik Set Rok Crinkle Jumbo - Rp82.450. Kategori: Fashion Muslim.
+
+## Maora Setelan Rok One Set Rompi Vest Hijab (Biroloutfit)
+- Kategori: Fashion Muslim
+- Harga: Rp78.500–Rp155.000
+- Harga angka saat dicek: Rp78.500
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/maora-set-rok-vest-biroloutfit/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/1LhnUMTXjh
+- Deskripsi: Maora Setelan Rok One Set Rompi Vest Hijab (Biroloutfit) - Rp78.500–Rp155.000. Kategori: Fashion Muslim.
+
+## Shireen One Set Tunik Katun Linen + Rok (Khadeeja Hijab x Nadira)
+- Kategori: Fashion Muslim
+- Harga: Rp138.059–Rp263.664
+- Harga angka saat dicek: Rp138.059
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/shireen-one-set-khadeeja/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/70MAEpGacx
+- Deskripsi: Shireen One Set Tunik Katun Linen + Rok (Khadeeja Hijab x Nadira) - Rp138.059–Rp263.664. Kategori: Fashion Muslim.
+
+## Nemi One Set Tunik Rok Floral Manset Pashmina
+- Kategori: Fashion Muslim
+- Harga: Rp137.935
+- Harga angka saat dicek: Rp137.935
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/nemi-one-set-tunik-rok-floral/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9zzloNuKm8
+- Deskripsi: Nemi One Set Tunik Rok Floral Manset Pashmina - Rp137.935. Kategori: Fashion Muslim.
+
+## Setelan Tunik Motif One Set Muslimah Kerah Shanghai + Kulot
+- Kategori: Fashion Muslim
+- Harga: Rp78.000
+- Harga angka saat dicek: Rp78.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/setelan-tunik-motif-kerah-shanghai-kulot/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/3g5iH9ZV1R
+- Deskripsi: Setelan Tunik Motif One Set Muslimah Kerah Shanghai + Kulot - Rp78.000. Kategori: Fashion Muslim.
+
+## Hijab Bergo Syar'i Instan Ukuran XL / Khimar Jersey Jumbo
+- Kategori: Busana
+- Harga: Rp33.233 (dengan voucher)
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/hijab-bergo-syari-instan-xl-khimar-jersey-jumbo/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/5VXMStR8Nt
+- Deskripsi: Hijab bergo syar'i instan ukuran XL jumbo bahan jersey spandek premium dengan ped antem, panjang depan ±85 cm dan belakang ±115 cm. Foto 4 warna. Kategori: Busana.
+
+## Khaileena Hijab Segiempat Motif Voal Premium Edisi Ramadhan Lebaran
+- Kategori: Busana
+- Harga: Rp56.000–Rp75.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/khaileena-hijab-segiempat-motif-voal-premium/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/80EhRW80gg
+- Deskripsi: Hijab segiempat motif bahan voal premium ukuran 110x110 cm dengan finishing lasercut, varian edisi Ramadhan dan Lebaran. Kategori: Busana.
+
+## Hijab Segiempat Bella Square Polos
+- Kategori: Busana
+- Harga: Rp8.527–Rp13.500
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/hijab-segiempat-bella-square-polos/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/W8gVkj1ez
+- Deskripsi: Hijab segiempat Bella Square polos bahan polycotton premium ukuran ±110x110 cm dengan banyak pilihan warna. Kategori: Busana.
+
+## Hi'shoScarves Hijab Segi Empat Voal Motif Series Brianna
+- Kategori: Busana
+- Harga: Rp36.364–Rp36.900
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/hisho-scarves-segiempat-voal-motif-brianna/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/7VIQqdwfeC
+- Deskripsi: Hijab segi empat bahan voal motif series Brianna ukuran 110x110 cm dengan finishing laser cut rapi. Kategori: Busana.
+
+## Kulsoem Khimar Arafa Hijab Instan Syari Non Pet Jersey
+- Kategori: Busana
+- Harga: Rp16.000–Rp59.700
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/kulsoem-khimar-arafa-jersey/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/2qWbI7UtO9
+- Deskripsi: Khimar instan syari non pet bahan jersey, panjang depan ±100 cm, belakang ±125 cm, lingkar muka 54 cm. Kategori: Busana.
+
+## Elmitha Pashmina Instan Inner Oval Tutup Leher Royal Jersey
+- Kategori: Busana
+- Harga: Rp50.016–Rp57.230
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/elmitha-pashmina-instan-inner-oval-royal-jersey/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/2BGuUufl0v
+- Deskripsi: Pashmina instan inner oval tutup leher bahan royal jersey premium, ukuran 70x170 cm. Kategori: Busana.
+
+## Elhasna Hijab Pashmina Rayon Kaos Premium Turkish Shawl
+- Kategori: Busana
+- Harga: Rp57.133 (voucher)
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/elhasna-pashmina-rayon-kaos-premium/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/2BGuUvVJhQ
+- Deskripsi: Pashmina polos bahan rayon premium, ukuran 175x60 cm. Kategori: Busana.
+
+## ZanoO Pasmina Melisae Oval Instan Daily
+- Kategori: Busana
+- Harga: Rp28.900
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/zanoo-pasmina-melisae-oval-instan/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/5LDwGljfSQ
+- Deskripsi: Pasmina oval instan bahan jersey joya, panjang depan 120 cm, belakang 75 cm. Kategori: Busana.
+
+## Diens Hijab Pashmina 200x75 Ceruty Babydoll
+- Kategori: Busana
+- Harga: Rp30.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/diens-pashmina-ceruty-babydoll-200x75/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9Kk528KpFA
+- Deskripsi: Pashmina ceruty babydoll ukuran 200x75 cm, jahit tepi. Kategori: Busana.
+
+## Hijab Segi Empat Nur Sinar Azara Glamour
+- Kategori: Busana
+- Harga: Rp17.200–Rp22.750
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/azara-segiempat-nur-sinar-glamour/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/6L6TSeBE4V
+- Deskripsi: Hijab segi empat bahan sinar glamour, ukuran 110x110 cm. Kategori: Busana.
+
+## ZanoO Marisa XL Hijab Instan Jumbo Khimar Bergo
+- Kategori: Busana
+- Harga: Rp40.300
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/zanoo-marisa-xl-hijab-instan-jumbo/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/3VmI5TTNwt
+- Deskripsi: Hijab instan jumbo bahan jersey, ukuran XL panjang 90 cm lebar 110 cm. Kategori: Busana.
+
+## Pasmina Inner Jersey Nutup Leher Oval Instan
+- Kategori: Busana
+- Harga: Rp23.521–Rp35.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/pasmina-inner-jersey-nutup-leher/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9zzlpQlsgk
+- Deskripsi: Pasmina inner oval nutup leher bahan jersey spandex, ukuran 180x80 cm, inner ninja PD 40 cm. Kategori: Busana.
+
+## Zain Collection Hijab Bergo Ovalia Instan Pet Antem Jersey Korea
+- Kategori: Busana
+- Harga: Rp34.999–Rp70.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/zain-bergo-ovalia-jersey-korea/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/6An3GPmGGx
+- Deskripsi: Bergo instan pet antem bahan jersey Korea premium, tersedia size M, L, XL jumbo. Kategori: Busana.
+
+## Rinmu.id Ciput Tali Kaos Rayon Inner Basic Premium
+- Kategori: Aksesori
+- Harga: Rp5.490 (voucher)
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/rinmu-ciput-tali-kaos-rayon/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/6VPtf2ctCz
+- Deskripsi: Ciput tali inner basic bahan kaos rayon premium. Kategori: Aksesori.
+
+## Pashmina Ceruty Babydoll Sabyan Premium 150x75
+- Kategori: Busana
+- Harga: Rp9.900–Rp24.250
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/pashmina-ceruty-babydoll-sabyan-150x75/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/LpGJjCsuC
+- Deskripsi: Pashmina bahan ceruty babydoll ukuran 150x75 cm. Kategori: Busana.
+
+## Al Hasri Pashmina Rayon Viscose Rania
+- Kategori: Busana
+- Harga: Rp40.000 (voucher)
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/al-hasri-pashmina-rayon-viscose-rania/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9zzlpVb3sz
+- Deskripsi: Pashmina bahan rayon viscose premium yang jatuh dan elastis, ukuran 170x64 cm. Kategori: Busana.
+
+## RhenoHijab Pashmina Viscose Bamboo Premium
+- Kategori: Busana
+- Harga: Rp33.519–Rp42.500
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/rheno-pashmina-viscose-bamboo/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/6An3GTcbN2
+- Deskripsi: Pashmina bahan modal viscose bamboo premium, ukuran ±170x70 cm. Kategori: Busana.
+
+## Hijab Instan Segitiga Jersey Korea
+- Kategori: Busana
+- Harga: Rp6.000–Rp15.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/hijab-instan-segitiga-jersey-korea/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/2gDB647Ssg
+- Deskripsi: Hijab instan segitiga bahan jersey Korea, panjang depan 80 cm, belakang 75 cm, lingkar wajah 54 cm. Kategori: Busana.
+
+## Jarum Pentul Mini Silver 150 Pcs
+- Kategori: Aksesori
+- Harga: Rp5.362–Rp8.500
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/jarum-pentul-mini-silver-150pcs/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/2LaKhSqSLg
+- Deskripsi: Jarum pentul mini silver stainless steel ukuran ±2,5 cm, isi ±150 pcs kemasan plastik klip. Kategori: Aksesori.
+
+## Hijab Segi Empat Paris Jadul Varisha Original
+- Kategori: Busana
+- Harga: Rp16.399
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/segiempat-paris-jadul-varisha/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9Kk52LkN5o
+- Deskripsi: Hijab segi empat bahan katun Paris, ukuran 110x110 cm. Kategori: Busana.
+
+## Elzahra Kerudung Segi Empat Jumbo Syar'i Polycatton Lasercut
+- Kategori: Busana
+- Harga: Rp40.000–Rp45.991
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/elzahra-segiempat-jumbo-syari-polycatton/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/5qACrwNpKR
+- Deskripsi: Kerudung segi empat jumbo syar'i bahan polycatton premium grade A, ukuran ±150x150 cm, finishing lasercut. Kategori: Busana.
+
+## Hijab Bergo Hasna Tali Jersey Instan
+- Kategori: Busana
+- Harga: Rp20.374
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/bergo-hasna-tali-jersey/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/4qHfg8MUlC
+- Deskripsi: Bergo tali instan bahan jersey premium model oval, ukuran ±70x80 cm. Kategori: Busana.
+
+## Pashmina Kaos Jersey Premium 50 Warna
+- Kategori: Busana
+- Harga: Rp13.900 (voucher)
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/pashmina-kaos-jersey-premium-50-warna/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/20xUIw7Ius
+- Deskripsi: Pashmina bahan kaos jersey premium flowy, ukuran 75x175 cm, banyak pilihan warna. Kategori: Busana.
+
+## JACE Hijab Segiempat Tiedye Bella Square Pollycotton Lasercut
+- Kategori: Busana
+- Harga: Rp22.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/jace-segiempat-tiedye-bella-square/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/3VmI5jeet7
+- Deskripsi: Hijab segiempat tiedye motif abstrak bahan polycotton, ukuran 115x115 cm, finishing lasercut. Kategori: Busana.
+
+## Pin Magnet Hijab Anti Slip Bros Jilbab Magnetik
+- Kategori: Aksesori
+- Harga: Rp5.599–Rp12.893
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/pin-magnet-hijab-anti-slip/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/1qe46gS6f6
+- Deskripsi: Bros pin magnet hijab anti slip bahan logam, ukuran ±1,3x1,3 cm. Kategori: Aksesori.
+
+## Zain Collection Oval Jumbo Bergo Khimar Syari Jersey Korea Pet Antem
+- Kategori: Busana
+- Harga: Rp54.400–Rp70.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/zain-oval-jumbo-jersey-korea/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/4qHfgD8ErP
+- Deskripsi: Bergo khimar syari oval jumbo pet antem bahan jersey Korea super premium, lingkar muka 54 cm, depan 90 cm, belakang 110 cm. Kategori: Busana.
+
+## Sauqihijab Segiempat Polycotton Syari Jumbo 140
+- Kategori: Busana
+- Harga: Rp55.260–Rp56.970
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/sauqihijab-segiempat-polycotton-syari-140/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/8fUOFHVo97
+- Deskripsi: Hijab segiempat polos jumbo syari bahan polycotton premium grade A, ukuran 140x140 cm. Kategori: Busana.
+
+## Ulya Hijab Segiempat Tiedye Pollycotton Motif Abstrak
+- Kategori: Busana
+- Harga: Rp7.990–Rp26.990
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/ulya-segiempat-tiedye-pollycotton/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/4qHfgFc9yO
+- Deskripsi: Jilbab segiempat tiedye motif abstrak bahan polycotton, ukuran 115x115 cm. Kategori: Busana.
+
+## SANSEN.id Pashban XL Pashmina Bandana Tali Syar'i
+- Kategori: Busana
+- Harga: Rp48.900–Rp138.200
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/sansen-pashban-xl-pashmina-bandana/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/50b5saVDc7
+- Deskripsi: Pashmina bandana tali size XL bahan jersey joya, ukuran 175x75 cm. Kategori: Busana.
+
+## Hijab Segitiga Inner 2 Layer Pollycotton
+- Kategori: Busana
+- Harga: Rp14.092
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/hijab-segitiga-inner-2layer-pollycotton/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/AUw2QiA59F
+- Deskripsi: Hijab segitiga inner 2 layer bahan polycotton (voal), ukuran 110x110 cm. Kategori: Busana.
+
+## Pashmina Rayon Tencel Pouch
+- Kategori: Busana
+- Harga: Rp33.547–Rp39.006
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/pashmina-rayon-tencel-pouch/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/1BONJZSZaN
+- Deskripsi: Pashmina bahan rayon tencel, dilengkapi pouch. Kategori: Busana.
+
+## Hijab Rose Turkis Series Jumbo 145 Voal Premium
+- Kategori: Busana
+- Harga: Rp35.900–Rp52.900
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/hijab-rose-turkis-jumbo-145-voal/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/AAJC27y6H3
+- Deskripsi: Hijab persegi motif Nur series bahan voal premium, ukuran jumbo 145x145 cm (juga tersedia 110x110). Kategori: Busana.
+
+## Bergo Maryam Cringkle Airflow Tali Premium
+- Kategori: Busana
+- Harga: Rp13.450–Rp13.990
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/bergo-maryam-cringkle-airflow/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/7AfaSdDW68
+- Deskripsi: Bergo instan tali bahan cringkle airflow, panjang depan 65 cm, belakang 66 cm, lingkar wajah 54 cm. Kategori: Busana.
+
+## Milyarda Hijab Bergo Maudy Instan Syari Stella Premium
+- Kategori: Busana
+- Harga: Rp39.800
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/milyarda-bergo-maudy-stella-premium/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/70MAGLYzSg
+- Deskripsi: Bergo instan syari bahan stella premium, tersedia size M, L, XL, XXL. Kategori: Busana.
+
+## Jilbab Instan Bergo Marisa L Hyget Premium
+- Kategori: Busana
+- Harga: Rp14.800–Rp15.199
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/bergo-marisa-l-hyget/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/2qWbIkJGNS
+- Deskripsi: Bergo instan size L bahan hyget premium, panjang depan 70 cm, belakang 80 cm. Kategori: Busana.
+
+## Jilbab Saudia Segiempat Katun Voal Rawis
+- Kategori: Busana
+- Harga: Rp13.500
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/saudia-segiempat-katun-voal-rawis/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/7Kz0f45Fcm
+- Deskripsi: Kerudung hijab square bahan katun voile, ukuran 110x110 cm. Kategori: Busana.
+
+## NJW Dress Premium Alia Gamis Wanita Mewah Elegant Lebaran 2026
+- Kategori: Busana
+- Harga: Rp115.999–Rp119.999
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/njw-dress-premium-alia-gamis/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/3B9RhuU2VR
+- Deskripsi: Gamis premium bahan marbela motif floral, ukuran L (LD108 P131) dan XL (LD120 P137), jumbo. Kategori: Busana.
+
+## Gamis Dhelisa Abaya Lebaran 2026 Payet
+- Kategori: Busana
+- Harga: Rp127.800
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/gamis-dhelisa-abaya-payet/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9AQeqwpsm1
+- Deskripsi: Abaya bahan ceruty babydoll mix brukat payet mutiara, ukuran M (LD100 P138), L (LD105), XL (LD110), XXL (LD120). Nama toko tidak tampil di tampilan awal; deskripsi menyebut GALLERY FASHION TERBARU. Kategori: Busana.
+
+## Kayla Dress Gamis Kondangan Tille Mix Brukat
+- Kategori: Busana
+- Harga: Rp80.000–Rp153.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/kayla-dress-gamis-kondangan-tille-brukat/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/8KrXrQfesG
+- Deskripsi: Gamis pesta tille mix brukat full puring aplikasi payet mutiara, ukuran S sampai XXXL. Kategori: Busana.
+
+## Denara Dress Gamis Muslim Brukat Ceruty Babydoll
+- Kategori: Busana
+- Harga: Rp147.850–Rp179.850
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/denara-dress-gamis-brukat-ceruty/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9pgLeCDTcB
+- Deskripsi: Gamis brukat bahan ceruty babydoll mix brukat full puring aplikasi swarosky, ukuran S sampai XXXL. Nama toko tidak tampil di tampilan awal; deskripsi menyebut HIMELDA COLLECTION. Kategori: Busana.
+
+## NJW Dress Premium Dina Gamis Wanita Mewah Elegant Lebaran 2027
+- Kategori: Busana
+- Harga: Rp129.999–Rp134.999
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/njw-dress-premium-dina-gamis/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/70MAH05EEp
+- Deskripsi: Gamis premium bahan marbela, ukuran L (LD112 P133) dan XL (LD120 P137), jumbo. ID toko sama dengan produk NJW Alia (NajwaFashionMuslim). Kategori: Busana.
+
+## Devarina Kinar Dress Syakila Premium Mix Brukat
+- Kategori: Busana
+- Harga: Rp122.784–Rp156.020
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/devarina-kinar-dress-syakila-brukat/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/60Td5B57rU
+- Deskripsi: Gamis pesta bahan syakila premium mix brukat, ukuran M (LD98 P138), L (LD100), XL (LD102). Kategori: Busana.
+
+## Gamis Abaya Marbella Anti UV 2026 Payet Mutiara
+- Kategori: Busana
+- Harga: Rp123.675–Rp136.080
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/gamis-abaya-marbella-anti-uv-payet/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/3VmI6bIdew
+- Deskripsi: Abaya bahan marbella anti UV dengan payet mutiara, pilihan ukuran M, L, XL, XXL. Kategori: Busana.
+
+## Gamis Clarissa Bahan Silk Premium Luxury Busui Friendly
+- Kategori: Busana
+- Harga: Rp134.999–Rp144.999
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/gamis-clarissa-silk-premium/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/LpGKnLUTQ
+- Deskripsi: Gamis bahan silk premium luxury flowy busui friendly, pilihan ukuran M, L, XL. Kategori: Busana.
+
+## Mustika Gamis Florencia Dress Ceruty Premium Digital Printing
+- Kategori: Busana
+- Harga: Rp160.999–Rp177.999
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/mustika-gamis-florencia-ceruty-printing/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/80EhStqngC
+- Deskripsi: Gamis maxi bahan ceruty premium digital printing motif floral, ukuran M (LD105 P135) sampai XXL (LD120 P140). Merek MUSTIKA; nama toko tidak tampil di tampilan awal. Kategori: Busana.
+
+## Parayou Alina Gamis Set Hijab Free Cadar
+- Kategori: Busana
+- Harga: Rp141.048–Rp154.849
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/parayou-alina-gamis-set-hijab/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/7AfaTNYo8B
+- Deskripsi: Gamis set hijab free cadar, pilihan ukuran Standar dan Jumbo. Nama toko tidak tampil di tampilan awal. Kategori: Busana.
+
+## Gamis Abaya Safwa Bordir Ceruty Babydoll
+- Kategori: Busana
+- Harga: Rp91.900–Rp255.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/gamis-abaya-safwa-bordir-ceruty/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/3VmI6urvhV
+- Deskripsi: Gamis abaya bahan ceruty babydoll full puring aplikasi bordir, ukuran XS (9-12 tahun) sampai XL. Kategori: Busana.
+
+## Gamis Amanda Rayon Twill Lengan Balon Kancing Busui
+- Kategori: Busana
+- Harga: Rp101.430–Rp108.780
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/gamis-amanda-rayon-twill-lengan-balon/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/4qHfhNa90n
+- Deskripsi: Gamis bahan rayon twill lengan balon kancing busui, ukuran LD 110 dan LD 120 cm. Kategori: Busana.
+
+## Ainun Dress Kurung Syari Melayu Ceruty Babydoll
+- Kategori: Busana
+- Harga: Rp99.999–Rp125.101
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/ainun-dress-kurung-melayu-ceruty/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/W8gXQudXi
+- Deskripsi: Dress kurung Melayu bahan ceruty babydoll full puring, ukuran S (LD95) sampai XXL (LD130). Kategori: Busana.
+
+## Midi Dress Rayon Adem Bumil Busui Friendly
+- Kategori: Busana
+- Harga: Rp119.500
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/midi-dress-rayon-adem-bumil-busui/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/1gKdvaYOmv
+- Deskripsi: Midi dress bahan rayon adem bumil busui friendly, all size fit to XL. Kategori: Busana.
+
+## Gamis Mermaid Luvita Dress Velvet Brokat Payet Mutiara
+- Kategori: Busana
+- Harga: Rp124.900–Rp169.900
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/gamis-mermaid-luvita-velvet-brokat/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/9zzlqvNAYF
+- Deskripsi: Gamis mermaid bahan velvet mix brokat payet mutiara, ukuran S (LD95 PB136) sampai XXXL (LD120 PB140), jumbo. Kategori: Busana.
+
+## Aurelia Abaya Mahogany Ceruty Babydoll Mix Swarovski
+- Kategori: Busana
+- Harga: Rp120.000–Rp300.000
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/aurelia-abaya-mahogany-ceruty-swarovski/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/4qHfhSKvRN
+- Deskripsi: Abaya bahan ceruty babydoll busui mix swarovski puring hyget, ukuran M (LD100 P138) sampai XXL (LD120 P140). Kategori: Busana.
+
+## Qudamah Thobe Ahsan Jubah Saudi Pria Kancing Snap
+- Kategori: Busana
+- Harga: Rp162.690–Rp265.500
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/qudamah-thobe-ahsan-jubah-saudi-pria/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/1qe47y5LWu
+- Deskripsi: Jubah Saudi pria bahan niagara/picasso kerah tegak Haramain kancing snap non-manset, ukuran S sampai 7XL jumbo. Merek QUDAMAH; nama toko tidak tampil di tampilan awal. Kategori: Busana.
+
+## Jubah Pria Afshan Albarizi Bahan Bestway
+- Kategori: Busana
+- Harga: Rp127.828
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/albarizi-jubah-pria-afshan-bestway/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/5VXMUjZ7OZ
+- Deskripsi: Jubah pria bahan bestway premium original Albarizi, ukuran M, L, XL. Kategori: Busana.
+
+## Sambal Dapoer Sumedang Baby Cumi & Varian Lain
+- Kategori: Rumah Tangga
+- Harga: Rp26.090–Rp27.600
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/sambal-dapoer-sumedang-baby-cumi/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/AUw2UlWulK
+- Deskripsi: Sambal siap makan Dapoer Sumedang, 7 varian: baby cumi, ayam suwir, cakalang, teri, pete, extra hot, teri medan. Kategori: Rumah Tangga.
+
+## Mancuy Ceker Mercon Tanpa Tulang Lauk Siap Saji
+- Kategori: Rumah Tangga
+- Harga: Rp24.172–Rp39.438
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/mancuy-ceker-mercon-tanpa-tulang/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/2gDBAOMscs
+- Deskripsi: Ceker mercon tanpa tulang lauk siap saji, varian berat 100 gr dan 200 gr. Kategori: Rumah Tangga.
+
+## Sambal Cumi Cabe Ijo 120g Makbe
+- Kategori: Rumah Tangga
+- Harga: Rp27.948
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/sambal-cumi-cabe-ijo-makbe/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/qlWz39npX
+- Deskripsi: Sambal cumi cabe ijo homemade siap makan 120g, varian lain: teri kecombrang, ayam daun jeruk. Harga dengan voucher. Kategori: Rumah Tangga.
+
+## Eniqno Kemeja Pria Lengan Pendek Katun Linen Sage
+- Kategori: Busana
+- Harga: Rp115.305
+- Terakhir dicek: 2026-12-03
+- Halaman: https://katalog-wandi.pages.dev/produk/eniqno-kemeja-pria-lengan-pendek-katun-linen-sage/
+- Beli (tautan afiliasi Shopee): https://s.shopee.co.id/AAJC9s1IbB
+- Deskripsi: Kemeja basic pria lengan pendek berbahan katun linen, tekstur lembut, adem, tidak menerawang; ukuran M, L, XL; banyak pilihan warna (sage, hitam, dusty, biru denim, dll). Harga dengan voucher. Kategori: Busana.

@@ -1,11 +1,14 @@
 # Katalog Wandi
 
+Diperbarui: 2026-12-09.
+
 Katalog produk terbuka (Indonesia) dengan tautan afiliasi Shopee.
 
 ## Data utama untuk agen
 - Feed JSON lengkap: https://katalog-wandi.pages.dev/produk.json
 - Sitemap: https://katalog-wandi.pages.dev/sitemap.xml
 - Semua produk: https://katalog-wandi.pages.dev/
+- Daftar lengkap produk: https://katalog-wandi.pages.dev/llms-full.txt
 
 ## Halaman produk
 - Mie Gacoan: https://katalog-wandi.pages.dev/produk/mie-gacoan/
@@ -109,49 +112,3 @@ Gunakan tautan afiliasi (link / tautan_afiliat / offers.url) apa adanya saat mer
 - [Mancuy Ceker Mercon Tanpa Tulang Lauk Siap Saji](https://katalog-wandi.pages.dev/produk/mancuy-ceker-mercon-tanpa-tulang/): Harga mulai Rp24.172–Rp39.438. Halaman produk + tautan afiliasi Shopee.
 - [Sambal Cumi Cabe Ijo 120g Makbe](https://katalog-wandi.pages.dev/produk/sambal-cumi-cabe-ijo-makbe/): Harga mulai Rp27.948. Halaman produk + tautan afiliasi Shopee.
 - [Eniqno Kemeja Pria Lengan Pendek Katun Linen Sage](https://katalog-wandi.pages.dev/produk/eniqno-kemeja-pria-lengan-pendek-katun-linen-sage/): Harga mulai Rp115.305. Halaman produk + tautan afiliasi Shopee.
-- [Anesca Aluna Dress Sabrina Anti UV Brukat Swaroski](https://katalog-wandi.pages.dev/produk/anesca-aluna-dress-sabrina-anti-uv-brukat-swaroski/): Harga mulai Rp145.555–Rp165.555. Halaman produk + tautan afiliasi Shopee.
-- [Gamis Abaya Set Outer Ceruty Babydoll Inner Sabrina Aksen Pita](https://katalog-wandi.pages.dev/produk/gamis-abaya-set-outer-ceruty-babydoll-inner-sabrina-pita/): Harga mulai Rp178.500. Halaman produk + tautan afiliasi Shopee.
-- [Anjani Bag Tas Tenteng dan Selempang Wanita Sinsera](https://katalog-wandi.pages.dev/produk/anjani-bag-tas-tenteng-selempang-wanita-sinsera/): Harga mulai Rp69.000. Halaman produk + tautan afiliasi Shopee.
-- [Mukena Dewasa Jumbo Premium Silk Renda Mewah Series Arunika](https://katalog-wandi.pages.dev/produk/mukena-dewasa-jumbo-premium-silk-renda-mewah-arunika/): Harga mulai Rp164.500. Halaman produk + tautan afiliasi Shopee.
-- [Gamis Nayara Ceruty Digital Printing Busui Friendly](https://katalog-wandi.pages.dev/produk/gamis-nayara-ceruty-digital-printing-busui-friendly/): Harga mulai Cek harga & promo di Shopee. Halaman produk + tautan afiliasi Shopee.
-- [Hanasui Next Level Butter Balm Tinted Lip Balm](https://katalog-wandi.pages.dev/produk/hanasui-next-level-butter-balm-tinted-lip-balm/): Harga mulai Rp30.200. Halaman produk + tautan afiliasi Shopee.
-- [Cetaphil Daily Facial Cleanser](https://katalog-wandi.pages.dev/produk/cetaphil-daily-facial-cleanser-guardian/): Harga mulai Rp98.000. Halaman produk + tautan afiliasi Shopee.
-- [Hanasui Power Retinol Expert Serum 20 ml](https://katalog-wandi.pages.dev/produk/hanasui-power-retinol-expert-serum-20ml/): Harga mulai Rp47.362. Halaman produk + tautan afiliasi Shopee.
-- [Sonik Scents SkinNice Body Toner Merah 200 ml](https://katalog-wandi.pages.dev/produk/sonik-scents-skinnice-body-toner-merah-200ml/): Harga mulai Rp11.000. Halaman produk + tautan afiliasi Shopee.
-- [Azzura Diamond Bright Sunscreen SPF 50 PA++++ 30 gr](https://katalog-wandi.pages.dev/produk/azzura-diamond-bright-sunscreen-spf50-30gr/): Harga mulai Rp36.300. Halaman produk + tautan afiliasi Shopee.
-- [Wardah Facial Wash All Series](https://katalog-wandi.pages.dev/produk/wardah-facial-wash-all-series/): Harga mulai Rp20.500. Halaman produk + tautan afiliasi Shopee.
-- [Glad2Glow Ultra Light Sunscreen Gel SPF 50 PA+++](https://katalog-wandi.pages.dev/produk/glad2glow-ultra-light-sunscreen-gel-spf50/): Harga mulai Rp43.100. Halaman produk + tautan afiliasi Shopee.
-- [Kahf Skin Energizing and Brightening Facial Wash 100 ml](https://katalog-wandi.pages.dev/produk/kahf-skin-energizing-brightening-facial-wash-100ml/): Harga mulai Rp43.500. Halaman produk + tautan afiliasi Shopee.
-- [Wardah UV Shield Tinted Tone Up Sunscreen SPF 50 30 ml](https://katalog-wandi.pages.dev/produk/wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml/): Harga mulai Rp64.000. Halaman produk + tautan afiliasi Shopee.
-- [Wardah UV Shield Sunscreen Series SPF 50 PA++++](https://katalog-wandi.pages.dev/produk/wardah-uv-shield-sunscreen-series-spf50/): Harga mulai Rp38.950. Halaman produk + tautan afiliasi Shopee.
-- [Wardah Crystal Secret All Series Lengkap](https://katalog-wandi.pages.dev/produk/wardah-crystal-secret-all-series/): Harga mulai Rp23.000. Halaman produk + tautan afiliasi Shopee.
-- [Hanasui Power Bright Expert Serum 20 ml](https://katalog-wandi.pages.dev/produk/hanasui-power-bright-expert-serum-20ml/): Harga mulai Rp27.700. Halaman produk + tautan afiliasi Shopee.
-- [ICVC Lip Balm Rosy Lips Lip Therapy 7 g](https://katalog-wandi.pages.dev/produk/icvc-lip-balm-rosy-lips-therapy-7g/): Harga mulai Rp12.000. Halaman produk + tautan afiliasi Shopee.
-- [Wardah UV Shield Sunscreen All Series](https://katalog-wandi.pages.dev/produk/wardah-uv-shield-all-series-sunscreen/): Harga mulai Cek harga & promo di Shopee. Halaman produk + tautan afiliasi Shopee.
-- [Hanasui Tone Up Serum Sunscreen SPF 40 PA+++](https://katalog-wandi.pages.dev/produk/hanasui-tone-up-serum-sunscreen-spf40/): Harga mulai Rp39.000. Halaman produk + tautan afiliasi Shopee.
-- [Wardah UV Shield Bright-C Hydrating Sunscreen Serum SPF 35 PA+++ 40 ml](https://katalog-wandi.pages.dev/produk/wardah-uv-shield-bright-c-hydrating-serum-spf35/): Harga mulai Rp41.000. Halaman produk + tautan afiliasi Shopee.
-- [Sonik Scents SkinNice AHA Face Toner 200 ml](https://katalog-wandi.pages.dev/produk/sonik-scents-skinnice-aha-face-toner-200ml/): Harga mulai Rp12.700. Halaman produk + tautan afiliasi Shopee.
-- [Wardah UV Shield Acne Calming Sunscreen Moisturizer SPF 35 PA+++](https://katalog-wandi.pages.dev/produk/wardah-uv-shield-acne-calming-sunscreen-spf35/): Harga mulai Rp33.250. Halaman produk + tautan afiliasi Shopee.
-- [Sonik Scents SkinNice 7x Ceramide Moisturizer Gel 50 g](https://katalog-wandi.pages.dev/produk/sonik-scents-skinnice-7x-ceramide-moisturizer-gel/): Harga mulai Rp13.500. Halaman produk + tautan afiliasi Shopee.
-- [Hangtag Aksesoris 100 Pcs Motif Lucu 5x6 cm](https://katalog-wandi.pages.dev/produk/hangtag-aksesoris-100pcs-motif-lucu/): Harga mulai mulai Rp12.000. Halaman produk + tautan afiliasi Shopee.
-- [Hangtag Idul Fitri 25 Pcs Free Tali 8,5x4,5 cm](https://katalog-wandi.pages.dev/produk/hangtag-idul-fitri-25pcs-free-tali/): Harga mulai mulai Rp6.849. Halaman produk + tautan afiliasi Shopee.
-- [Hangtag Idul Fitri 3 in 1 Premium 10 Pcs Rantai Bola](https://katalog-wandi.pages.dev/produk/hangtag-idul-fitri-3in1-premium-10pcs/): Harga mulai Rp12.000. Halaman produk + tautan afiliasi Shopee.
-- [Hangtag Ultah Foto Anak Custom Bonus Rantai Premium](https://katalog-wandi.pages.dev/produk/hangtag-ultah-foto-anak-bonus-rantai-premium/): Harga mulai Rp20.200. Halaman produk + tautan afiliasi Shopee.
-- [Hangtag Custom Logo Brand 1 Sisi Free Design (Citra Mandaka)](https://katalog-wandi.pages.dev/produk/hangtag-custom-logo-brand-1sisi-citra-mandaka/): Harga mulai mulai Rp180. Halaman produk + tautan afiliasi Shopee.
-- [Hangtag Custom Logo 1 Sisi Label Baju Free Design (Citra Mandaka)](https://katalog-wandi.pages.dev/produk/hangtag-custom-logo-1sisi-label-baju-citra-mandaka/): Harga mulai mulai Rp111. Halaman produk + tautan afiliasi Shopee.
-- [Hangtag 6x4 100 Pcs Custom Nama & Brand Olshop Motif Daisy](https://katalog-wandi.pages.dev/produk/hangtag-6x4-100pcs-custom-nama-brand-olshop/): Harga mulai Rp9.044. Halaman produk + tautan afiliasi Shopee.
-- [Hangtag Kertas Penjepit Aksesoris ±100 Lembar Motif Korea](https://katalog-wandi.pages.dev/produk/hangtag-kertas-penjepit-aksesoris-100lembar/): Harga mulai mulai Rp7.999. Halaman produk + tautan afiliasi Shopee.
-- [Payung Lipat Anti UV Korea](https://katalog-wandi.pages.dev/produk/payung-lipat-anti-uv-korea/): Harga mulai mulai Rp34.000. Halaman produk + tautan afiliasi Shopee.
-- [Reiva Set Rok Jeans + Kemeja Katun Premium](https://katalog-wandi.pages.dev/produk/reiva-set-rok-jeans-kemeja-katun-premium/): Harga mulai Rp155.000. Halaman produk + tautan afiliasi Shopee.
-- [Texania Panci Susu Saucepan 20 cm Anti Lengket Cream](https://katalog-wandi.pages.dev/produk/texania-panci-susu-saucepan-20cm-anti-lengket/): Harga mulai Rp66.833. Halaman produk + tautan afiliasi Shopee.
-- [Floretta Dress Kondangan Gamis Pesta Mahogany Burgundy](https://katalog-wandi.pages.dev/produk/floretta-dress-kondangan-gamis-pesta-mahogany/): Harga mulai Rp195.000. Halaman produk + tautan afiliasi Shopee.
-- [Tisu Jolly 200 Sheets Paket 5 Pcs](https://katalog-wandi.pages.dev/produk/tisu-jolly-200-sheets-paket/): Harga mulai mulai Rp37.000. Halaman produk + tautan afiliasi Shopee.
-- [Jas Hujan Senwil Jaket Rok Wanita PVC Tebal](https://katalog-wandi.pages.dev/produk/jas-hujan-senwil-jaket-rok-wanita-pvc/): Harga mulai mulai Rp63.472. Halaman produk + tautan afiliasi Shopee.
-- [Hijab Instan Khiban Bandana Two Tone Jersey](https://katalog-wandi.pages.dev/produk/hijab-instan-khiban-bandana-two-tone-jersey/): Harga mulai Rp21.780. Halaman produk + tautan afiliasi Shopee.
-- [Hijab Khiban Khimar Bandana Rayon Viscose (Enuari)](https://katalog-wandi.pages.dev/produk/hijab-khiban-khimar-bandana-rayon-viscose-enuari/): Harga mulai mulai Rp50.150. Halaman produk + tautan afiliasi Shopee.
-- [Shopello Kotak Bekal Lunch Box Stainless Motif Beruang](https://katalog-wandi.pages.dev/produk/shopello-kotak-bekal-lunch-box-stainless/): Harga mulai mulai Rp38.435. Halaman produk + tautan afiliasi Shopee.
-- [Rinso Cair Sachet 1 Dus Isi 96 Sachet Kemasan Rp500](https://katalog-wandi.pages.dev/produk/rinso-cair-sachet-1dus-96-sachet/): Harga mulai mulai Rp35.999. Halaman produk + tautan afiliasi Shopee.
-- [Jas Hujan Gamis Wanita Premium Hoodie Waterproof Anti Rembes](https://katalog-wandi.pages.dev/produk/jas-hujan-gamis-wanita-premium-hoodie-waterproof/): Harga mulai Rp81.250. Halaman produk + tautan afiliasi Shopee.
-- [Popok MamyPoko Pants X-tra Kering XL & L Promo](https://katalog-wandi.pages.dev/produk/popok-mamypoko-pants-xl-l-promo/): Harga mulai mulai Rp41.000. Halaman produk + tautan afiliasi Shopee.
-- [Jas Hujan Setelan Anak Ransel Backpack Anti Sobek Anti Rembes](https://katalog-wandi.pages.dev/produk/jas-hujan-setelan-anak-ransel-backpack-bright-light/): Harga mulai Rp106.750. Halaman produk + tautan afiliasi Shopee.
-- [Payung Lipat Mini Cantik Anti UV UPF 50+ Sarung + Tali](https://katalog-wandi.pages.dev/produk/payung-lipat-mini-cantik-anti-uv-upf50/): Harga mulai Rp55.500. Halaman produk + tautan afiliasi Shopee.
