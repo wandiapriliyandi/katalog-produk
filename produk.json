@@ -6,7 +6,7 @@
  "last_checked": "2026-12-03",
  "situs": "https://katalog-wandi.pages.dev",
  "feed_json": "https://katalog-wandi.pages.dev/produk.json",
- "jumlah_produk": 127,
+ "jumlah_produk": 128,
  "produk": [
   {
    "nama": "Mie Gacoan",
@@ -3627,7 +3627,47 @@
    "harga_angka": 64000,
    "sumber": "Shopee",
    "mata_uang": "IDR"
+  },
+  {
+   "slug": "magic-twist-mop-alat-pel-peras-otomatis",
+   "nama": "Magic Twist Mop Alat Pel Peras Otomatis",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis.jpg",
+   "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis-2.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis-3.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis-4.jpg"
+   ],
+   "tautan": [
+    "https://s.shopee.co.id/AUwETm44Hj"
+   ],
+   "harga_dari": "Cek harga & promo di Shopee",
+   "price_status": "belum terverifikasi — halaman toko memblokir bot (login/captcha Shopee)",
+   "last_checked": "2026-12-10",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil saat dicek)",
+   "deskripsi": "Alat pel peras otomatis hand free twist: gagang stainless dengan sambungan plastik putih, kepala pel microfiber wool abu-abu dengan 2 pita hijau neon, peras otomatis memuntir 360°, daya serap kuat, tidak perlu memeras dengan tangan.",
+   "tags": [
+    "magic twist mop",
+    "alat pel",
+    "pel peras otomatis",
+    "twist mop",
+    "microfiber"
+   ],
+   "catatan_kurasi": "Alat pel peras otomatis hand free twist: gagang stainless dengan sambungan plastik putih, kepala pel microfiber wool abu-abu dengan 2 pita hijau neon, peras otomatis memuntir 360°, daya serap kuat, tidak perlu memeras dengan tangan. Link afiliasi + foto dari Wandi 10 Des 2026; harga belum terverifikasi (Shopee memblokir bot), jadi harga angka dikosongkan.",
+   "sumber_data": "Foto + link afiliasi dari Wandi 10 Des 2026; halaman Shopee tidak bisa diverifikasi otomatis (memblokir bot)",
+   "url": "produk/magic-twist-mop-alat-pel-peras-otomatis/",
+   "halaman": "https://katalog-wandi.pages.dev/produk/magic-twist-mop-alat-pel-peras-otomatis/",
+   "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis.jpg",
+   "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis.jpg",
+   "link": "https://s.shopee.co.id/AUwETm44Hj",
+   "tautan_afiliat": "https://s.shopee.co.id/AUwETm44Hj",
+   "harga": "Cek harga & promo di Shopee",
+   "price_text": "Cek harga & promo di Shopee",
+   "harga_angka": null,
+   "sumber": "Shopee",
+   "mata_uang": "IDR"
   }
  ],
- "diperbarui": "2026-12-09"
+ "diperbarui": "2026-12-10"
 }

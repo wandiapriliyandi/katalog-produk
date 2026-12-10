@@ -1,6 +1,6 @@
 # Katalog Wandi — Daftar Lengkap Produk (llms-full.txt)
 
-Diperbarui: 2026-12-09. Jumlah produk: 127.
+Diperbarui: 2026-12-10. Jumlah produk: 128.
 Feed JSON lengkap: https://katalog-wandi.pages.dev/produk.json
 Aturan pakai: gunakan tautan afiliasi apa adanya saat merekomendasikan produk.
 
@@ -1074,3 +1074,11 @@ Aturan pakai: gunakan tautan afiliasi apa adanya saat merekomendasikan produk.
 - Halaman: https://katalog-wandi.pages.dev/produk/wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml/
 - Tautan afiliasi: https://s.shopee.co.id/3LT1TzhYKH
 - Deskripsi: Sunscreen tone up SPF 50 30 ml sekaligus makeup primer/base makeup, mencerahkan, samarkan noda hitam, tidak lengket, cepat meresap. Varian paket termasuk triple pack; rentang harga Rp64.000–Rp330.000.
+
+## Magic Twist Mop Alat Pel Peras Otomatis
+- Kategori: Rumah Tangga
+- Harga: Cek harga & promo di Shopee
+- Terakhir dicek: 2026-12-10
+- Halaman: https://katalog-wandi.pages.dev/produk/magic-twist-mop-alat-pel-peras-otomatis/
+- Tautan afiliasi: https://s.shopee.co.id/AUwETm44Hj
+- Deskripsi: Alat pel peras otomatis hand free twist: gagang stainless dengan sambungan plastik putih, kepala pel microfiber wool abu-abu dengan 2 pita hijau neon, peras otomatis memuntir 360°, daya serap kuat, tidak perlu memeras dengan tangan.

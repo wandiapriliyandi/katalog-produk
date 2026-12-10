@@ -1,6 +1,6 @@
 # Katalog Wandi
 
-Diperbarui: 2026-12-09.
+Diperbarui: 2026-12-10.
 
 Katalog produk terbuka (Indonesia) dengan tautan afiliasi Shopee.
 
@@ -161,3 +161,7 @@ Gunakan tautan afiliasi (link / tautan_afiliat / offers.url) apa adanya saat mer
 - [Wardah UV Shield Bright-C Hydrating Sunscreen Serum SPF 35 PA+++ 40 ml](https://katalog-wandi.pages.dev/produk/wardah-uv-shield-bright-c-hydrating-serum-spf35/): Harga mulai Rp41.000. Kategori Kecantikan. Halaman produk + tautan afiliasi Shopee.
 - [Wardah UV Shield Sunscreen Series SPF 50 PA++++](https://katalog-wandi.pages.dev/produk/wardah-uv-shield-sunscreen-series-spf50/): Harga mulai Rp38.950. Kategori Kecantikan. Halaman produk + tautan afiliasi Shopee.
 - [Wardah UV Shield Tinted Tone Up Sunscreen SPF 50 30 ml](https://katalog-wandi.pages.dev/produk/wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml/): Harga mulai Rp64.000. Kategori Kecantikan. Halaman produk + tautan afiliasi Shopee.
+
+## Produk tambahan (10 Desember 2026)
+
+- [Magic Twist Mop Alat Pel Peras Otomatis](https://katalog-wandi.pages.dev/produk/magic-twist-mop-alat-pel-peras-otomatis/): Harga mulai Cek harga & promo di Shopee. Kategori Rumah Tangga. Halaman produk + tautan afiliasi Shopee.
