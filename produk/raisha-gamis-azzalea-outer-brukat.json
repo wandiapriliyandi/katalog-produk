@@ -18,5 +18,21 @@
   "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru",
   "tautan": [
     "https://s.shopee.co.id/9zzloFpesc"
-  ]
+  ],
+  "toko": "Raisha_Gamis",
+  "deskripsi": "One set rok outer brukat premium (outer dan rok saja, belum termasuk inner/dalaman/manset).",
+  "tags": [
+    "raisha",
+    "gamis",
+    "azzalea",
+    "one",
+    "set"
+  ],
+  "nama_halaman_produk": "Raisha Gamis Azzalea One Set Rok Outer Brukat",
+  "harga_dari": "Rp159.999",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/raisha-gamis-azzalea.jpg"
+  ],
+  "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+  "url": "produk/raisha-gamis-azzalea-outer-brukat/"
 }

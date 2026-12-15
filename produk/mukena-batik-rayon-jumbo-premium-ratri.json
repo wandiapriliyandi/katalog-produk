@@ -18,5 +18,20 @@
   "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)",
   "tautan": [
     "https://s.shopee.co.id/9fMvPUypCj"
-  ]
+  ],
+  "toko": "hanifah_store.id",
+  "deskripsi": "Mukena batik rayon jumbo premium motif kekinian.",
+  "tags": [
+    "mukena",
+    "batik",
+    "rayon",
+    "ratri"
+  ],
+  "nama_halaman_produk": "Mukena Batik Rayon Jumbo Premium (Ratri)",
+  "harga_dari": "Rp65.231",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-batik-ratri.jpg"
+  ],
+  "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+  "url": "produk/mukena-batik-rayon-jumbo-premium-ratri/"
 }

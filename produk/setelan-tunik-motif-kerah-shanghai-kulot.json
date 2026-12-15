@@ -18,5 +18,21 @@
   "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 (dengan voucher) — cek tautan untuk harga & promo terbaru",
   "tautan": [
     "https://s.shopee.co.id/3g5iH9ZV1R"
-  ]
+  ],
+  "toko": "Niku Fashion1",
+  "deskripsi": "Setelan tunik motif one set Muslimah kerah Shanghai, atasan tunik panjang longgar full kancing depan busui friendly + celana kulot panjang. Bahan polymicro, ukuran Standar (LD ±110cm) dan Jumbo (LD ±125cm).",
+  "tags": [
+    "setelan",
+    "tunik",
+    "motif",
+    "one",
+    "set"
+  ],
+  "nama_halaman_produk": "Setelan Tunik Motif One Set Muslimah Kerah Shanghai + Kulot",
+  "harga_dari": "Rp78.000",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/setelan-tunik-motif-shanghai.jpg"
+  ],
+  "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+  "url": "produk/setelan-tunik-motif-kerah-shanghai-kulot/"
 }

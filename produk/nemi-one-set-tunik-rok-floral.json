@@ -18,5 +18,21 @@
   "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)",
   "tautan": [
     "https://s.shopee.co.id/9zzloNuKm8"
-  ]
+  ],
+  "toko": "Fitmee Stylee",
+  "deskripsi": "Nemi one set Korean style: tunik coklat, rok floral cream, manset basic, pashmina.",
+  "tags": [
+    "nemi",
+    "one",
+    "set",
+    "tunik",
+    "rok"
+  ],
+  "nama_halaman_produk": "Nemi One Set Tunik Rok Floral Manset Pashmina",
+  "harga_dari": "Rp137.935",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nemi-one-set.jpg"
+  ],
+  "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+  "url": "produk/nemi-one-set-tunik-rok-floral/"
 }

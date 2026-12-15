@@ -25,7 +25,20 @@
       "harga_angka": null,
       "catatan_kurasi": "",
       "price_text": "Pesan via ShopeeFood — harga per menu di aplikasi",
-      "price_status": "tidak ada harga tunggal — model menu/pesanan ShopeeFood, harga per menu di aplikasi"
+      "price_status": "tidak ada harga tunggal — model menu/pesanan ShopeeFood, harga per menu di aplikasi",
+      "deskripsi": "Mie Gacoan.",
+      "tags": [
+        "mie",
+        "gacoan"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Mie Gacoan",
+      "harga_dari": "Pesan via ShopeeFood — harga per menu di aplikasi",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gacoan.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mie-gacoan/"
     },
     {
       "nama": "FamilyMart Cipayung",
@@ -44,7 +57,20 @@
       "harga_angka": null,
       "catatan_kurasi": "",
       "price_text": "Pesan via ShopeeFood — harga per menu di aplikasi",
-      "price_status": "tidak ada harga tunggal — model menu/pesanan ShopeeFood, harga per menu di aplikasi"
+      "price_status": "tidak ada harga tunggal — model menu/pesanan ShopeeFood, harga per menu di aplikasi",
+      "deskripsi": "FamilyMart Cipayung.",
+      "tags": [
+        "familymart",
+        "cipayung"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "FamilyMart Cipayung",
+      "harga_dari": "Pesan via ShopeeFood — harga per menu di aplikasi",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/familymart.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/familymart-cipayung/"
     },
     {
       "nama": "Sarung Bordir Pintu Aceh Motif Timbul",
@@ -63,7 +89,23 @@
       "harga_angka": null,
       "catatan_kurasi": "",
       "price_text": "Cek harga & promo di Shopee",
-      "price_status": "belum terverifikasi — halaman toko memblokir bot (login/captcha Shopee)"
+      "price_status": "belum terverifikasi — halaman toko memblokir bot (login/captcha Shopee)",
+      "deskripsi": "Sarung Bordir Pintu Aceh Motif Timbul.",
+      "tags": [
+        "sarung",
+        "bordir",
+        "pintu",
+        "aceh",
+        "motif"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Sarung Bordir Pintu Aceh Motif Timbul",
+      "harga_dari": "Cek harga & promo di Shopee",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/sarung-bordir-pintu-aceh-motif-timbul/"
     },
     {
       "nama": "Nescafe Classic & Americano Sachet",
@@ -82,7 +124,22 @@
       "harga_angka": null,
       "catatan_kurasi": "",
       "price_text": "Cek harga & promo di Shopee",
-      "price_status": "belum terverifikasi — halaman toko memblokir bot (login/captcha Shopee)"
+      "price_status": "belum terverifikasi — halaman toko memblokir bot (login/captcha Shopee)",
+      "deskripsi": "Nescafe Classic & Americano Sachet.",
+      "tags": [
+        "nescafe",
+        "classic",
+        "americano",
+        "sachet"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Nescafe Classic & Americano Sachet",
+      "harga_dari": "Cek harga & promo di Shopee",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/nescafe-classic-and-americano-sachet/"
     },
     {
       "nama": "Jas Hujan Ponco Setelan Wanita Tebal",
@@ -101,7 +158,23 @@
       "harga_angka": null,
       "catatan_kurasi": "",
       "price_text": "Cek harga & promo di Shopee",
-      "price_status": "belum terverifikasi — halaman toko memblokir bot (login/captcha Shopee)"
+      "price_status": "belum terverifikasi — halaman toko memblokir bot (login/captcha Shopee)",
+      "deskripsi": "Jas Hujan Ponco Setelan Wanita Tebal.",
+      "tags": [
+        "jas",
+        "hujan",
+        "ponco",
+        "setelan",
+        "tebal"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Jas Hujan Ponco Setelan Wanita Tebal",
+      "harga_dari": "Cek harga & promo di Shopee",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jashujan.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/jas-hujan-ponco-setelan-wanita-tebal/"
     },
     {
       "nama": "Tumbler Vacuum Insulated Mug Tahan Panas & Dingin",
@@ -120,7 +193,23 @@
       "harga_angka": null,
       "catatan_kurasi": "",
       "price_text": "Cek harga & promo di Shopee",
-      "price_status": "belum terverifikasi — halaman toko memblokir bot (login/captcha Shopee)"
+      "price_status": "belum terverifikasi — halaman toko memblokir bot (login/captcha Shopee)",
+      "deskripsi": "Tumbler Vacuum Insulated Mug Tahan Panas & Dingin.",
+      "tags": [
+        "tumbler",
+        "vacuum",
+        "insulated",
+        "mug",
+        "tahan"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Tumbler Vacuum Insulated Mug Tahan Panas & Dingin",
+      "harga_dari": "Cek harga & promo di Shopee",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tumbler.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/tumbler-vacuum-insulated-mug-tahan-panas-and-dingin/"
     },
     {
       "nama": "Mukena Lotus Series | Mukena Dewasa Medium Pouch Motif | Mukena 2in1 Motif Resleting Dagu | Mukena biasa dan lasercut",
@@ -142,7 +231,23 @@
       "price_status": "harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/7VIQnbokBa"
-      ]
+      ],
+      "deskripsi": "Mukena 2in1 resleting dagu, medium pouch motif, lasercut.",
+      "tags": [
+        "mukena",
+        "lotus",
+        "medium",
+        "pouch",
+        "motif"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Mukena Lotus Series | Mukena Dewasa Medium Pouch Motif | Mukena 2in1 Motif Resleting Dagu | Mukena biasa dan lasercut",
+      "harga_dari": "Rp49.112",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mukena-lotus-series-2in1-resleting-dagu/"
     },
     {
       "nama": "Latifa - Mukena Falisha Dewasa 2in1 Katun Foil Renda Mewah Bahan Adem (Free Tas)",
@@ -164,7 +269,23 @@
       "price_status": "harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/1gKdqxifbC"
-      ]
+      ],
+      "deskripsi": "Mukena 2in1 katun foil renda, bahan adem, free tas.",
+      "tags": [
+        "latifa",
+        "mukena",
+        "falisha",
+        "2in1",
+        "katun"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Latifa - Mukena Falisha Dewasa 2in1 Katun Foil Renda Mewah Bahan Adem (Free Tas)",
+      "harga_dari": "Rp95.400",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-falisha-latifa.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mukena-falisha-latifa-2in1-katun-foil-renda/"
     },
     {
       "nama": "Mukena Melati Dewasa Rayon Premium Bordir Mix Renda Jumbo (Free Tas)",
@@ -186,7 +307,23 @@
       "price_status": "harga dari kartu daftar Shopee Affiliate 2 Des 2026 untuk mukena rayon motif melati — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/AUw2OKYfVh"
-      ]
+      ],
+      "deskripsi": "Mukena dewasa rayon premium motif melati bordir mix renda, ukuran jumbo, free tas.",
+      "tags": [
+        "mukena",
+        "melati",
+        "rayon",
+        "bordir",
+        "mix"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Mukena Melati Dewasa Rayon Premium Bordir Mix Renda Jumbo (Free Tas)",
+      "harga_dari": "Rp59.500",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mukena-melati-rayon-bordir-renda-jumbo/"
     },
     {
       "nama": "Mukena Traveling Mini Pouch 2in1 Lasercut (Free Tas Mutiara)",
@@ -208,7 +345,23 @@
       "price_status": "harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/9V3VCo4Cl3"
-      ]
+      ],
+      "deskripsi": "Mukena traveling mini pouch 2in1 lasercut, free tas mutiara.",
+      "tags": [
+        "mukena",
+        "traveling",
+        "mini",
+        "pouch",
+        "2in1"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Mukena Traveling Mini Pouch 2in1 Lasercut (Free Tas Mutiara)",
+      "harga_dari": "Rp50.531",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-mutiara.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara/"
     },
     {
       "nama": "Mukena Silk Premium Jumbo 2in1",
@@ -230,7 +383,21 @@
       "price_status": "harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/8VAy102ntY"
-      ]
+      ],
+      "deskripsi": "Mukena silk premium ukuran jumbo 2in1, motif bunga dengan renda dan tas senada.",
+      "tags": [
+        "mukena",
+        "silk",
+        "2in1"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Mukena Silk Premium Jumbo 2in1",
+      "harga_dari": "Rp149.900",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mukena-silk-premium-jumbo-2in1/"
     },
     {
       "nama": "Mysha_store.official Mukena Siti Khodijah Renda Katun",
@@ -252,7 +419,23 @@
       "price_status": "harga dari kartu daftar Shopee Affiliate 2 Des 2026 — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/80EhQGN1Df"
-      ]
+      ],
+      "deskripsi": "Mukena Siti Khodijah bahan katun dengan renda lebar.",
+      "tags": [
+        "mysha",
+        "store",
+        "official",
+        "mukena",
+        "siti"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Mysha_store.official Mukena Siti Khodijah Renda Katun",
+      "harga_dari": "Rp50.322",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mukena-siti-khodijah-renda-katun/"
     },
     {
       "nama": "Mukena Batik Rayon Jumbo Premium (Ratri)",
@@ -274,7 +457,22 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)",
       "tautan": [
         "https://s.shopee.co.id/9fMvPUypCj"
-      ]
+      ],
+      "deskripsi": "Mukena batik rayon jumbo premium motif kekinian.",
+      "tags": [
+        "mukena",
+        "batik",
+        "rayon",
+        "ratri"
+      ],
+      "toko": "hanifah_store.id",
+      "nama_halaman_produk": "Mukena Batik Rayon Jumbo Premium (Ratri)",
+      "harga_dari": "Rp65.231",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-batik-ratri.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mukena-batik-rayon-jumbo-premium-ratri/"
     },
     {
       "nama": "Abizard Mukena Bali Rayon Premium Traveling (Granite)",
@@ -296,7 +494,23 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)",
       "tautan": [
         "https://s.shopee.co.id/40iYf77DV3"
-      ]
+      ],
+      "deskripsi": "Mukena Bali dewasa rayon premium untuk traveling, motif tie dye, ukuran standar.",
+      "tags": [
+        "abizard",
+        "mukena",
+        "bali",
+        "rayon",
+        "traveling"
+      ],
+      "toko": "Batik Abizard Official",
+      "nama_halaman_produk": "Abizard Mukena Bali Rayon Premium Traveling (Granite)",
+      "harga_dari": "Rp81.300–Rp87.900",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-granite-abizard.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mukena-granite-abizard/"
     },
     {
       "nama": "Hampers Mukena Sultan 2in1 Gift Box (Alsha)",
@@ -318,7 +532,23 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)",
       "tautan": [
         "https://s.shopee.co.id/80EhQUcbgR"
-      ]
+      ],
+      "deskripsi": "Hampers mukena dewasa 2in1 dalam gift box, bahan katun.",
+      "tags": [
+        "hampers",
+        "mukena",
+        "sultan",
+        "2in1",
+        "gift"
+      ],
+      "toko": "Alsha.Co",
+      "nama_halaman_produk": "Hampers Mukena Sultan 2in1 Gift Box (Alsha)",
+      "harga_dari": "Rp124.160–Rp128.000",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hampers-mukena-alsha.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/hampers-mukena-alsha/"
     },
     {
       "nama": "One Set Rok Tunik Syar'i Set Pashmina Oval (Samira)",
@@ -340,7 +570,23 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher)",
       "tautan": [
         "https://s.shopee.co.id/114x5g3PyC"
-      ]
+      ],
+      "deskripsi": "One set rok tunik syar'i set pashmina oval, bahan crinkle ukuran jumbo.",
+      "tags": [
+        "one",
+        "set",
+        "rok",
+        "tunik",
+        "syar'i"
+      ],
+      "toko": "SHAQUEENA.IND",
+      "nama_halaman_produk": "One Set Rok Tunik Syar'i Set Pashmina Oval (Samira)",
+      "harga_dari": "Rp146.999",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/samira-set-rok.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/samira-set-rok/"
     },
     {
       "nama": "Shilla Set Rok Bordir Crinkle Airflow LD 110",
@@ -363,7 +609,23 @@
       "tautan": [
         "https://s.shopee.co.id/4B1yrWPfug",
         "https://s.shopee.co.id/2gDB5RjDb7"
-      ]
+      ],
+      "deskripsi": "One set rok Shilla bordir bahan crinkle airflow LD 110 untuk dewasa/remaja. Punya 2 link afiliasi dari toko yang sama (terverifikasi 3 Des 2026).",
+      "tags": [
+        "shilla",
+        "set",
+        "rok",
+        "bordir",
+        "crinkle"
+      ],
+      "toko": "NOEFATAGROSIR",
+      "nama_halaman_produk": "Shilla Set Rok Bordir Crinkle Airflow LD 110",
+      "harga_dari": "Rp43.550",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shilla-set-rok.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/shilla-set-rok-bordir-crinkle/"
     },
     {
       "nama": "Raisha Gamis Azzalea One Set Rok Outer Brukat",
@@ -385,7 +647,23 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/9zzloFpesc"
-      ]
+      ],
+      "deskripsi": "One set rok outer brukat premium (outer dan rok saja, belum termasuk inner/dalaman/manset).",
+      "tags": [
+        "raisha",
+        "gamis",
+        "azzalea",
+        "one",
+        "set"
+      ],
+      "toko": "Raisha_Gamis",
+      "nama_halaman_produk": "Raisha Gamis Azzalea One Set Rok Outer Brukat",
+      "harga_dari": "Rp159.999",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/raisha-gamis-azzalea.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/raisha-gamis-azzalea-outer-brukat/"
     },
     {
       "nama": "Sabira One Set Long Tunik Set Rok Crinkle Jumbo",
@@ -407,7 +685,23 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/5VXMS06FTD"
-      ]
+      ],
+      "deskripsi": "One set long tunik set rok bahan crinkle airflow, ukuran L/XL/XXL jumbo.",
+      "tags": [
+        "sabira",
+        "one",
+        "set",
+        "long",
+        "tunik"
+      ],
+      "toko": "Chindy_Fashion11",
+      "nama_halaman_produk": "Sabira One Set Long Tunik Set Rok Crinkle Jumbo",
+      "harga_dari": "Rp82.450",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabira-one-set.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/sabira-one-set-tunik-rok-crinkle/"
     },
     {
       "nama": "Maora Setelan Rok One Set Rompi Vest Hijab (Biroloutfit)",
@@ -429,7 +723,23 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)",
       "tautan": [
         "https://s.shopee.co.id/1LhnUMTXjh"
-      ]
+      ],
+      "deskripsi": "Setelan rok one set rompi vest hijab bahan katun premium.",
+      "tags": [
+        "maora",
+        "setelan",
+        "rok",
+        "one",
+        "set"
+      ],
+      "toko": "Birol.outfitters",
+      "nama_halaman_produk": "Maora Setelan Rok One Set Rompi Vest Hijab (Biroloutfit)",
+      "harga_dari": "Rp78.500–Rp155.000",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maora-set-rok.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/maora-set-rok-vest-biroloutfit/"
     },
     {
       "nama": "Shireen One Set Tunik Katun Linen + Rok (Khadeeja Hijab x Nadira)",
@@ -451,7 +761,23 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)",
       "tautan": [
         "https://s.shopee.co.id/70MAEpGacx"
-      ]
+      ],
+      "deskripsi": "Shireen one set tunik katun linen model coquette pita lengan karet scallop cutting, set tunik + rok.",
+      "tags": [
+        "shireen",
+        "one",
+        "set",
+        "tunik",
+        "katun"
+      ],
+      "toko": "Khadeeja Hijab Official",
+      "nama_halaman_produk": "Shireen One Set Tunik Katun Linen + Rok (Khadeeja Hijab x Nadira)",
+      "harga_dari": "Rp138.059–Rp263.664",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shireen-one-set.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/shireen-one-set-khadeeja/"
     },
     {
       "nama": "Nemi One Set Tunik Rok Floral Manset Pashmina",
@@ -473,7 +799,23 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (dengan voucher/flash sale)",
       "tautan": [
         "https://s.shopee.co.id/9zzloNuKm8"
-      ]
+      ],
+      "deskripsi": "Nemi one set Korean style: tunik coklat, rok floral cream, manset basic, pashmina.",
+      "tags": [
+        "nemi",
+        "one",
+        "set",
+        "tunik",
+        "rok"
+      ],
+      "toko": "Fitmee Stylee",
+      "nama_halaman_produk": "Nemi One Set Tunik Rok Floral Manset Pashmina",
+      "harga_dari": "Rp137.935",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nemi-one-set.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/nemi-one-set-tunik-rok-floral/"
     },
     {
       "nama": "Setelan Tunik Motif One Set Muslimah Kerah Shanghai + Kulot",
@@ -495,7 +837,23 @@
       "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 (dengan voucher) — cek tautan untuk harga & promo terbaru",
       "tautan": [
         "https://s.shopee.co.id/3g5iH9ZV1R"
-      ]
+      ],
+      "deskripsi": "Setelan tunik motif one set Muslimah kerah Shanghai, atasan tunik panjang longgar full kancing depan busui friendly + celana kulot panjang. Bahan polymicro, ukuran Standar (LD ±110cm) dan Jumbo (LD ±125cm).",
+      "tags": [
+        "setelan",
+        "tunik",
+        "motif",
+        "one",
+        "set"
+      ],
+      "toko": "Niku Fashion1",
+      "nama_halaman_produk": "Setelan Tunik Motif One Set Muslimah Kerah Shanghai + Kulot",
+      "harga_dari": "Rp78.000",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/setelan-tunik-motif-shanghai.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/setelan-tunik-motif-kerah-shanghai-kulot/"
     },
     {
       "slug": "hijab-bergo-syari-instan-xl-khimar-jersey-jumbo",

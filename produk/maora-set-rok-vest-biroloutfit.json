@@ -18,5 +18,21 @@
   "price_status": "harga terverifikasi dari halaman produk Shopee 3 Des 2026 — cek tautan untuk harga & promo terbaru (rentang harga per varian)",
   "tautan": [
     "https://s.shopee.co.id/1LhnUMTXjh"
-  ]
+  ],
+  "toko": "Birol.outfitters",
+  "deskripsi": "Setelan rok one set rompi vest hijab bahan katun premium.",
+  "tags": [
+    "maora",
+    "setelan",
+    "rok",
+    "one",
+    "set"
+  ],
+  "nama_halaman_produk": "Maora Setelan Rok One Set Rompi Vest Hijab (Biroloutfit)",
+  "harga_dari": "Rp78.500–Rp155.000",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maora-set-rok.jpg"
+  ],
+  "sumber_data": "Data katalog awal, last_checked 2026-12-03; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+  "url": "produk/maora-set-rok-vest-biroloutfit/"
 }
