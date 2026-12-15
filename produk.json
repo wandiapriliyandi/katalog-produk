@@ -6,7 +6,7 @@
  "last_checked": "2026-12-15",
  "situs": "https://katalog-wandi.pages.dev",
  "feed_json": "https://katalog-wandi.pages.dev/produk.json",
- "jumlah_produk": 134,
+ "jumlah_produk": 148,
  "produk": [
   {
    "nama": "Mie Gacoan",
@@ -4169,6 +4169,337 @@
    "catatan_kurasi": "Data dari tampilan awal halaman produk Shopee 15 Des 2026: harga Rp39.600-Rp107.800, rating 4.8 dari 1,4RB penilaian, terjual 5RB+, pre-order tidak terlihat. Nama toko tidak tampil dan tidak dikarang. Foto produk belum ada, menunggu foto dari Wandi.",
    "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi, dimasukkan ke katalog 15 Des 2026; foto belum ada",
    "url": "produk/kotak-bekal-stainless-2-tingkat-304/"
+  },
+  {
+   "slug": "rak-troli-dapur-4-susun-beroda",
+   "nama": "Rak Troli Dapur 4 Susun Serbaguna Beroda Rak Penyimpanan Portable Organize Kamar Mandi",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/2qWvHREeHP"
+   ],
+   "harga_dari": "mulai Rp13.900",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp13.900-Rp33.900), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Rak Troli Dapur 4 Susun Serbaguna Beroda Rak Penyimpanan Portable Organize Kamar Mandi",
+   "deskripsi": "Rak Troli Dapur 4 Susun Serbaguna Beroda Rak Penyimpanan Portable Organize Kamar Mandi. Rating 4.9 dari 23,6RB penilaian, terjual 10RB+.",
+   "tags": [
+    "rak troli",
+    "rak dapur",
+    "rak penyimpanan"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp13.900-Rp33.900, rating 4.9 dari 23,6RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/rak-troli-dapur-4-susun-beroda/"
+  },
+  {
+   "slug": "kain-lap-microfiber-30x30",
+   "nama": "Kain Lap Microfiber Multifungsi 30x30 cm Kain Lap Motor Mobil Dapur Rumah Cleaning",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/1gKxtIwcQ0"
+   ],
+   "harga_dari": "mulai Rp12.000",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp12.000), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Kain Lap Microfiber Multifungsi 30x30 cm Kain Lap Motor Mobil Dapur Rumah Cleaning",
+   "deskripsi": "Kain Lap Microfiber Multifungsi 30x30 cm Kain Lap Motor Mobil Dapur Rumah Cleaning. Rating 4.5 dari 329 penilaian, terjual 1RB+.",
+   "tags": [
+    "kain lap",
+    "microfiber",
+    "lap dapur"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp12.000, rating 4.5 dari 329 penilaian, terjual 1RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/kain-lap-microfiber-30x30/"
+  },
+  {
+   "slug": "botol-tumbler-900ml-stainless",
+   "nama": "Botol Tumbler 900ml Stainless Steel Tahan Panas Dingin",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/4Vf9GWY5kf"
+   ],
+   "harga_dari": "mulai Rp63.990",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp63.990-Rp69.999), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Botol Tumbler 900ml Stainless Steel Tahan Panas Dingin",
+   "deskripsi": "Botol Tumbler 900ml Stainless Steel Tahan Panas Dingin. Rating 4.8 dari 8,3RB penilaian, terjual 10RB+.",
+   "tags": [
+    "tumbler",
+    "botol minum",
+    "stainless"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp63.990-Rp69.999, rating 4.8 dari 8,3RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/botol-tumbler-900ml-stainless/"
+  },
+  {
+   "slug": "alat-press-bawang-putih-bulat",
+   "nama": "Alat Press Bawang Putih Bulat Garlic Presser - Penghancur Bawang Parutan Bawang",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/6q342tiIIO"
+   ],
+   "harga_dari": "mulai Rp11.288",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp11.288), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Alat Press Bawang Putih Bulat Garlic Presser - Penghancur Bawang Parutan Bawang",
+   "deskripsi": "Alat Press Bawang Putih Bulat Garlic Presser - Penghancur Bawang Parutan Bawang. Rating 4.7 dari 18,7RB penilaian, terjual 10RB+.",
+   "tags": [
+    "press bawang",
+    "garlic press",
+    "alat dapur"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp11.288, rating 4.7 dari 18,7RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/alat-press-bawang-putih-bulat/"
+  },
+  {
+   "slug": "rak-wastafel-plastik-tempat-sabun",
+   "nama": "Rak wastafel plastik rak dapur serbaguna tempat sabun portable dengan holder kain",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/qlqtsjtyD"
+   ],
+   "harga_dari": "mulai Rp10.900",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp10.900), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Rak wastafel plastik rak dapur serbaguna tempat sabun portable dengan holder kain",
+   "deskripsi": "Rak wastafel plastik rak dapur serbaguna tempat sabun portable dengan holder kain. Rating 4.9 dari 6,2RB penilaian, terjual 10RB+.",
+   "tags": [
+    "rak wastafel",
+    "tempat sabun",
+    "rak dapur"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp10.900, rating 4.9 dari 6,2RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/rak-wastafel-plastik-tempat-sabun/"
+  },
+  {
+   "slug": "karpet-bulu-rasfur-150x100",
+   "nama": "Karpet Bulu Rasfur Tebal 5mm 150x100 Daswol",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/7AfuRWy9Rb"
+   ],
+   "harga_dari": "mulai Rp36.923",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp36.923), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Karpet Bulu Rasfur Tebal 5mm 150x100 Daswol",
+   "deskripsi": "Karpet Bulu Rasfur Tebal 5mm 150x100 Daswol. Rating 4.6 dari 8,2RB penilaian, terjual 10RB+.",
+   "tags": [
+    "karpet bulu",
+    "rasfur",
+    "karpet"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp36.923, rating 4.6 dari 8,2RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/karpet-bulu-rasfur-150x100/"
+  },
+  {
+   "slug": "indo-packaging-aluminium-foil-tray-bx4381",
+   "nama": "INDO PACKAGING Alumunium Foil Tray BX 4381 Ekonomis Cup Tutup Pisah",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/3qPSTQbw37"
+   ],
+   "harga_dari": "mulai Rp620",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp620-Rp1.054), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "INDO PACKAGING Alumunium Foil Tray BX 4381 Ekonomis Cup Tutup Pisah",
+   "deskripsi": "INDO PACKAGING Alumunium Foil Tray BX 4381 Ekonomis Cup Tutup Pisah. Rating 4.8 dari 2,8RB penilaian, terjual 10RB+.",
+   "tags": [
+    "aluminium foil tray",
+    "wadah foil",
+    "packaging"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp620-Rp1.054, rating 4.8 dari 2,8RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/indo-packaging-aluminium-foil-tray-bx4381/"
+  },
+  {
+   "slug": "sabun-cuci-piring-1-liter",
+   "nama": "Sabun Cuci Piring 1 Liter",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/9pgfcSsthk"
+   ],
+   "harga_dari": "mulai Rp11.000",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp11.000), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Sabun Cuci Piring 1 Liter",
+   "deskripsi": "Sabun Cuci Piring 1 Liter. Rating 4.3 dari 6,5RB penilaian, terjual 10RB+.",
+   "tags": [
+    "sabun cuci piring",
+    "deterjen cair"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp11.000, rating 4.3 dari 6,5RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/sabun-cuci-piring-1-liter/"
+  },
+  {
+   "slug": "piring-rotan-plastik-12-pcs",
+   "nama": "Piring Rotan Plastik 12 PCS (1 Lusin) BPA Free",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/3LTBsWzIQA"
+   ],
+   "harga_dari": "mulai Rp15.898",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp15.898), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Piring Rotan Plastik 12 PCS (1 Lusin) BPA Free",
+   "deskripsi": "Piring Rotan Plastik 12 PCS (1 Lusin) BPA Free. Rating 4.9 dari 2,3RB penilaian, terjual 10RB+.",
+   "tags": [
+    "piring rotan",
+    "piring plastik"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp15.898, rating 4.9 dari 2,3RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/piring-rotan-plastik-12-pcs/"
+  },
+  {
+   "slug": "gorden-kolong-dapur-katun-embos",
+   "nama": "Gorden Kolong Dapur Tinggi 50-90 Lebar 120cm Bahan Katun Polos Embos Tebal 100gsm",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/8po8Qf4Q9w"
+   ],
+   "harga_dari": "mulai Rp17.999",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp17.999-Rp23.999), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Gorden Kolong Dapur Tinggi 50-90 Lebar 120cm Bahan Katun Polos Embos Tebal 100gsm",
+   "deskripsi": "Gorden Kolong Dapur Tinggi 50-90 Lebar 120cm Bahan Katun Polos Embos Tebal 100gsm. Rating 4.9 dari 1,2RB penilaian, terjual 8RB+.",
+   "tags": [
+    "gorden kolong",
+    "gorden dapur"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp17.999-Rp23.999, rating 4.9 dari 1,2RB penilaian, terjual 8RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/gorden-kolong-dapur-katun-embos/"
+  },
+  {
+   "slug": "remdin-rak-sepatu-susun",
+   "nama": "Remdin Rak Sepatu X Rak Sepatu Susun Rak Sendal Serbaguna Plastik",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/3g62HCHzMb"
+   ],
+   "harga_dari": "mulai Rp11.700",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp11.700), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Remdin Rak Sepatu X Rak Sepatu Susun Rak Sendal Serbaguna Plastik",
+   "deskripsi": "Remdin Rak Sepatu X Rak Sepatu Susun Rak Sendal Serbaguna Plastik. Rating 4.7 dari 3,4RB penilaian, terjual 10RB+.",
+   "tags": [
+    "rak sepatu",
+    "rak sendal"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp11.700, rating 4.7 dari 3,4RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/remdin-rak-sepatu-susun/"
+  },
+  {
+   "slug": "sonic-cleaner-pembersih-green-tea",
+   "nama": "Sonic Cleaner Pembersih Serbaguna Green Tea Cairan Pembersih Kulkas Kompor Peralatan Dapur Rumah Tangga",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/4LLj4RfNP2"
+   ],
+   "harga_dari": "mulai Rp9.900",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp9.900), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Sonic Cleaner Pembersih Serbaguna Green Tea Cairan Pembersih Kulkas Kompor Peralatan Dapur Rumah Tangga",
+   "deskripsi": "Sonic Cleaner Pembersih Serbaguna Green Tea Cairan Pembersih Kulkas Kompor Peralatan Dapur Rumah Tangga. Rating 4.7 dari 346 penilaian, terjual 909.",
+   "tags": [
+    "cairan pembersih",
+    "sonic cleaner",
+    "pembersih dapur"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp9.900, rating 4.7 dari 346 penilaian, terjual 909, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/sonic-cleaner-pembersih-green-tea/"
+  },
+  {
+   "slug": "paket-6-mangkok-bowl-microwave",
+   "nama": "Paket Isi 6 Mangkok Bowl Microwave Tahan Panas Anti Pecah",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/40isfqXZzZ"
+   ],
+   "harga_dari": "mulai Rp8.999",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp8.999-Rp15.999), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Paket Isi 6 Mangkok Bowl Microwave Tahan Panas Anti Pecah",
+   "deskripsi": "Paket Isi 6 Mangkok Bowl Microwave Tahan Panas Anti Pecah. Rating 4.8 dari 6RB penilaian, terjual 10RB+.",
+   "tags": [
+    "mangkok",
+    "bowl microwave"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp8.999-Rp15.999, rating 4.8 dari 6RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/paket-6-mangkok-bowl-microwave/"
+  },
+  {
+   "slug": "set-12-pcs-melamin-tebal",
+   "nama": "Set Isi 12 PCS Melamin Tebal 4 Piring Makan 4 Mangkuk Bakso 4 Gelas Minum Melamin Terlaris SNI",
+   "gambar": "",
+   "galeri": [],
+   "tautan": [
+    "https://s.shopee.co.id/4qHzfOYGVx"
+   ],
+   "harga_dari": "mulai Rp29.000",
+   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp29.000), bisa berubah",
+   "last_checked": "2026-12-15",
+   "kategori": "Rumah Tangga",
+   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+   "nama_halaman_produk": "Set Isi 12 PCS Melamin Tebal 4 Piring Makan 4 Mangkuk Bakso 4 Gelas Minum Melamin Terlaris SNI",
+   "deskripsi": "Set Isi 12 PCS Melamin Tebal 4 Piring Makan 4 Mangkuk Bakso 4 Gelas Minum Melamin Terlaris SNI. Rating 4.7 dari 533 penilaian, terjual 1RB+.",
+   "tags": [
+    "set melamin",
+    "piring melamin",
+    "mangkuk melamin"
+   ],
+   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp29.000, rating 4.7 dari 533 penilaian, terjual 1RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+   "url": "produk/set-12-pcs-melamin-tebal/"
   }
  ],
  "diperbarui": "2026-12-15"
