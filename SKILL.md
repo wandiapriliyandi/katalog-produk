@@ -205,3 +205,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Jaket Hade Pria Tren Terbaru Casual (`jaket-hade-pria-tren-terbaru-casual`) — mulai Rp135.000 (foto belum ada)
 - Rok Panjang Wanita Drill Cargo Adventure Rok Hijab Casual Kekinian All Size (`rok-panjang-wanita-drill-cargo-adventure`) — Rp175.000 (foto belum ada)
 - Panci Portable Listrik Multifunctional Lapisan Teflon 450 Watt (`panci-portable-listrik-multifunctional-teflon-450watt`) — mulai Rp58.000 (foto belum ada)
+- Kotak Bekal Stainless 2 Tingkat Stainless Steel 304 / Lunch Box Vacuum Sup Dengan Sendok Stainless (`kotak-bekal-stainless-2-tingkat-304`) — mulai Rp39.600 (foto belum ada)
