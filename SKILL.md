@@ -201,3 +201,7 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Jas Hujan Setelan Anak Ransel Backpack Anti Sobek Anti Rembes (`jas-hujan-setelan-anak-ransel-backpack-bright-light`) — mulai Rp106.750
 - Payung Lipat Mini Cantik Anti UV UPF 50+ Sarung + Tali (`payung-lipat-mini-cantik-anti-uv-upf50`) — mulai Rp55.500
 - Cloudia Gamis Syar'i Jumbo Tangan Renda Variasi Mewah (`cloudia-gamis-syari-jumbo-tangan-renda`) — mulai Rp121.000 (foto belum ada)
+- Wardah Lightening Cream Day Cream / Night Cream (`wardah-lightening-cream-day-night-cream`) — Rp27.682 (foto belum ada)
+- Jaket Hade Pria Tren Terbaru Casual (`jaket-hade-pria-tren-terbaru-casual`) — mulai Rp135.000 (foto belum ada)
+- Rok Panjang Wanita Drill Cargo Adventure Rok Hijab Casual Kekinian All Size (`rok-panjang-wanita-drill-cargo-adventure`) — Rp175.000 (foto belum ada)
+- Panci Portable Listrik Multifunctional Lapisan Teflon 450 Watt (`panci-portable-listrik-multifunctional-teflon-450watt`) — mulai Rp58.000 (foto belum ada)
