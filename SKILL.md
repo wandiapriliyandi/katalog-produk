@@ -220,3 +220,4 @@ Shopping answers live inside the chat. This assistant works from one open produc
 - Sonic Cleaner Pembersih Serbaguna Green Tea Cairan Pembersih Kulkas Kompor Peralatan Dapur Rumah Tangga (`sonic-cleaner-pembersih-green-tea`) — mulai Rp9.900 (foto belum ada)
 - Paket Isi 6 Mangkok Bowl Microwave Tahan Panas Anti Pecah (`paket-6-mangkok-bowl-microwave`) — mulai Rp8.999 (foto belum ada)
 - Set Isi 12 PCS Melamin Tebal 4 Piring Makan 4 Mangkuk Bakso 4 Gelas Minum Melamin Terlaris SNI (`set-12-pcs-melamin-tebal`) — mulai Rp29.000 (foto belum ada)
+- Rinso Cair 500an Isi 96 Pcs (Botolan) (`rinso-cair-botolan-500an-isi-96`) — mulai Rp10.400 (foto belum ada)
