@@ -6,7 +6,7 @@
  "last_checked": "2026-12-19",
  "situs": "https://katalog-wandi.pages.dev",
  "feed_json": "https://katalog-wandi.pages.dev/produk.json",
- "jumlah_produk": 150,
+ "jumlah_produk": 151,
  "produk": [
   {
    "nama": "Mie Gacoan",
@@ -4571,6 +4571,44 @@
    "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-2-tingkat.jpg",
    "link": "https://s.shopee.co.id/4LLpp8DmDq",
    "tautan_afiliat": "https://s.shopee.co.id/4LLpp8DmDq",
+   "harga": "Cek harga & promo di Shopee",
+   "price_text": "Cek harga & promo di Shopee",
+   "sumber": "Shopee",
+   "mata_uang": "IDR"
+  },
+  {
+   "slug": "mini-rice-cooker-multifungsi-us-stores",
+   "nama": "Mini Rice Cooker Multifungsi U.S. Stores",
+   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mini-rice-cooker-multifungsi-us-stores.jpg",
+   "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mini-rice-cooker-multifungsi-us-stores.jpg"
+   ],
+   "tautan": [
+    "https://s.shopee.co.id/80F8CXrEu5"
+   ],
+   "harga_dari": "Cek harga & promo di Shopee",
+   "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+   "last_checked": "2026-12-19",
+   "kategori": "Rumah Tangga",
+   "toko": "U.S. Stores (terlihat di gambar)",
+   "nama_halaman_produk": "Mini Rice Cooker Multifungsi U.S. Stores",
+   "deskripsi": "Mini rice cooker multifungsi untuk masak, kukus, dan hangatkan, desain ringkas hemat tempat, 1 set lengkap dengan panci dalam, wadah kukus stainless, gelas takar, dan centong seperti terlihat di gambar.",
+   "tags": [
+    "rice cooker",
+    "mini rice cooker",
+    "penanak nasi",
+    "rice cooker multifungsi",
+    "u.s. stores",
+    "peralatan dapur"
+   ],
+   "catatan_kurasi": "Data dari gambar dan link yang dikirim Wandi 19 Des 2026. Gambar menampilkan tulisan Mini Rice Cooker Multifungsi, Masak - Kukus - Hangatkan, 1 Set Lengkap, desain ringkas, hemat tempat mudah disimpan. Harga, rating, kapasitas, dan watt tidak terlihat, jadi tidak dikarang; cek tautan Shopee untuk detail terbaru.",
+   "sumber_data": "Gambar dan link afiliasi dari Wandi 19 Des 2026; harga belum terverifikasi",
+   "url": "produk/mini-rice-cooker-multifungsi-us-stores/",
+   "halaman": "https://katalog-wandi.pages.dev/produk/mini-rice-cooker-multifungsi-us-stores/",
+   "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mini-rice-cooker-multifungsi-us-stores.jpg",
+   "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mini-rice-cooker-multifungsi-us-stores.jpg",
+   "link": "https://s.shopee.co.id/80F8CXrEu5",
+   "tautan_afiliat": "https://s.shopee.co.id/80F8CXrEu5",
    "harga": "Cek harga & promo di Shopee",
    "price_text": "Cek harga & promo di Shopee",
    "sumber": "Shopee",
