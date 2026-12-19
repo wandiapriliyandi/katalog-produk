@@ -6,7 +6,7 @@
   "last_checked": "2026-12-19",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 153,
+  "jumlah_produk": 154,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -4704,6 +4704,47 @@
       "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus.jpg",
       "link": "https://s.shopee.co.id/8KrybLgvgL",
       "tautan_afiliat": "https://s.shopee.co.id/8KrybLgvgL",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "panci-bbq-grill-30cm-m-1053",
+      "nama": "Panci BBQ Grill 30cm M-1053 Alat Pemanggang Barbeque Portable",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053-2.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053-3.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053-4.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AAJcmoLI1E"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-19",
+      "kategori": "Rumah Tangga",
+      "toko": "Shopee (nama toko tidak tampil di gambar)",
+      "nama_halaman_produk": "Panci BBQ Grill 30cm M-1053/M-1053A Grill Pan Multifungsi Alat Pemanggang Barbeque",
+      "deskripsi": "Panci BBQ grill 30cm M-1053/M-1053A alat pemanggang barbeque portable multifungsi dengan jaring panggangan, wadah arang, dan pegangan anti panas seperti terlihat di gambar. Praktis untuk memanggang sate dan barbeque di rumah.",
+      "tags": [
+        "panci bbq grill",
+        "alat pemanggang barbeque",
+        "grill pan",
+        "pemanggang portable",
+        "bbq grill 30cm",
+        "peralatan dapur"
+      ],
+      "catatan_kurasi": "Data dari 4 gambar dan link yang dikirim Wandi 19 Des 2026; halaman Shopee tidak terbaca teksnya saat dicek, jadi nama persis halaman produk, harga, dan rating tidak dikarang. Tulisan di gambar: Grill Pan Multifungsi Alat Pemanggang Barbeque, Panci BBQ Grill 30cm M-1053/M-1053A, memanggang portable dan mudah, desain pegangan anti panas. Cek tautan Shopee untuk detail terbaru.",
+      "sumber_data": "Gambar dan link afiliasi dari Wandi 19 Des 2026; harga belum terverifikasi",
+      "url": "produk/panci-bbq-grill-30cm-m-1053/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/panci-bbq-grill-30cm-m-1053/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053.jpg",
+      "link": "https://s.shopee.co.id/AAJcmoLI1E",
+      "tautan_afiliat": "https://s.shopee.co.id/AAJcmoLI1E",
       "harga": "Cek harga & promo di Shopee",
       "price_text": "Cek harga & promo di Shopee",
       "sumber": "Shopee",
