@@ -6,7 +6,7 @@
   "last_checked": "2026-12-20",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 158,
+  "jumlah_produk": 159,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -4906,6 +4906,43 @@
       "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-fibertherapy-creambath-100ml.jpg",
       "link": "https://s.shopee.co.id/9pgntZOYB0",
       "tautan_afiliat": "https://s.shopee.co.id/9pgntZOYB0",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet",
+      "nama": "Makarizo Hair Energy Fibertherapy Conditioning Shampoo Royal Jelly Sachet 1pcs",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/A00E5xUhCx"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-20",
+      "kategori": "Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil di gambar)",
+      "nama_halaman_produk": "Makarizo Hair Energy Fibertherapy Conditioning Shampoo Royal Jelly Extract Sachet",
+      "deskripsi": "Sampo conditioning Makarizo Hair Energy Fibertherapy ekstrak royal jelly dengan keratin dan pH-balanced, untuk rambut kering dan rusak, kemasan sachet 1 pcs seperti di gambar.",
+      "tags": [
+        "makarizo",
+        "shampoo sachet",
+        "hair energy",
+        "royal jelly",
+        "sampo rambut kering"
+      ],
+      "catatan_kurasi": "Data dari gambar dan link Wandi 20 Des 2026; harga/rating tidak dikarang.",
+      "sumber_data": "Gambar dan link afiliasi dari Wandi 20 Des 2026",
+      "url": "produk/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet.jpg",
+      "link": "https://s.shopee.co.id/A00E5xUhCx",
+      "tautan_afiliat": "https://s.shopee.co.id/A00E5xUhCx",
       "harga": "Cek harga & promo di Shopee",
       "price_text": "Cek harga & promo di Shopee",
       "sumber": "Shopee",
