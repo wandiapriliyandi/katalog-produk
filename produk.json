@@ -6,7 +6,7 @@
   "last_checked": "2026-12-22",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 197,
+  "jumlah_produk": 198,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -7162,6 +7162,70 @@
       "tautan_afiliat": "https://s.shopee.co.id/8AYd3QWsPY",
       "harga": "Rp69.000-Rp110.700",
       "price_text": "Rp69.000-Rp110.700",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable",
+      "nama": "Panci Listrik Watt Rendah Serbaguna 2.2L Kompor Elektrik Portable",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5frIFGRd8i"
+      ],
+      "harga_dari": "Rp295.450",
+      "price_status": "harga terlihat Rp295.450 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Rumah Tangga",
+      "toko": "KokohFit-Gubuk",
+      "nama_halaman_produk": "COD Panci Listrik Watt Rendah Serbaguna 2.2L / Kompor Elektrik Portable / Travel Electric Cooker / Kompor Listrik Multifungsi",
+      "deskripsi": "Panci listrik watt rendah serbaguna 2.2L, kompor elektrik portable travel electric cooker multifungsi.",
+      "tags": [
+        "panci listrik",
+        "kompor elektrik portable",
+        "electric cooker"
+      ],
+      "varian": [
+        {
+          "nama": "Hijau Tua",
+          "warna": "Hijau Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable-hijau-tua.jpg",
+          "harga": "Rp295.450"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable-putih.jpg",
+          "harga": "Rp295.450"
+        },
+        {
+          "nama": "Hijau muda",
+          "warna": "Hijau muda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable-hijau-muda.jpg",
+          "harga": "Rp295.450"
+        },
+        {
+          "nama": "hitam",
+          "warna": "hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable-hitam.jpg",
+          "harga": "Rp295.450"
+        }
+      ],
+      "ukuran": [
+        "2.2L"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable.jpg",
+      "link": "https://s.shopee.co.id/5frIFGRd8i",
+      "tautan_afiliat": "https://s.shopee.co.id/5frIFGRd8i",
+      "harga": "Rp295.450",
+      "price_text": "Rp295.450",
       "sumber": "Shopee",
       "mata_uang": "IDR"
     }
