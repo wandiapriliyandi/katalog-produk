@@ -6,7 +6,7 @@
   "last_checked": "2026-12-22",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 167,
+  "jumlah_produk": 177,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -5233,6 +5233,356 @@
       "tautan_afiliat": "https://s.shopee.co.id/7Ag5qlLKZn",
       "harga": "Rp68.400",
       "price_text": "Rp68.400",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam",
+      "nama": "Hanasui Next Level Liplast Cream Matte Tahan Lama 16 Jam",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/50bbH3ogwS"
+      ],
+      "harga_dari": "Rp37.500 - Rp132.789",
+      "price_status": "harga terlihat Rp37.500 - Rp132.789 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "[BEST SELLER] Hanasui Next Level Liplast Cream - Tahan Lama 16 Jam Pigmented Matte Finish Maximum Coverage Ringan Tidak Lengket, Transferproof Foodproof Waterproof Warna Intense Liptint Lipgloss Lipstik Lipstick Makeup Official Store",
+      "deskripsi": "Lip cream Hanasui Next Level Liplast, pigmented matte finish, maximum coverage, ringan tidak lengket, transferproof foodproof waterproof, tahan lama 16 jam.",
+      "tags": [
+        "hanasui liplast",
+        "lip cream matte",
+        "lipstik tahan lama"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam.jpg",
+      "link": "https://s.shopee.co.id/50bbH3ogwS",
+      "tautan_afiliat": "https://s.shopee.co.id/50bbH3ogwS",
+      "harga": "Rp37.500 - Rp132.789",
+      "price_text": "Rp37.500 - Rp132.789",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e",
+      "nama": "Hanasui Mattedorable Lip Cream Velvet Matte Vitamin E",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1LiIuKfd4f"
+      ],
+      "harga_dari": "Rp33.000 - Rp66.000",
+      "price_status": "harga terlihat Rp33.000 - Rp66.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "Hanasui Mattedorable Lip Cream - Velvet Matte Finish Melembabkan Ringan Tahan Lama Pigmented Olive Oil Vitamin E",
+      "deskripsi": "Lip cream Hanasui Mattedorable velvet matte finish, melembabkan, ringan, tahan lama, pigmented, dengan olive oil dan vitamin E.",
+      "tags": [
+        "hanasui mattedorable",
+        "lip cream velvet matte",
+        "lip cream tahan lama"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e.jpg",
+      "link": "https://s.shopee.co.id/1LiIuKfd4f",
+      "tautan_afiliat": "https://s.shopee.co.id/1LiIuKfd4f",
+      "harga": "Rp33.000 - Rp66.000",
+      "price_text": "Rp33.000 - Rp66.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "hanasui-mattedorable-lip-cream-30-gr",
+      "nama": "Hanasui Mattedorable Lip Cream 30 gr",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-30-gr.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-30-gr.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/A00HEH3h7s"
+      ],
+      "harga_dari": "Rp65.000",
+      "price_status": "harga terlihat Rp65.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "meta cosmetics store",
+      "nama_halaman_produk": "HANASUI Mattedorable Lip Cream, 30 gr - Lipcream matte tahan lama",
+      "deskripsi": "Lip cream matte Hanasui Mattedorable 30 gr, tahan lama.",
+      "tags": [
+        "hanasui mattedorable",
+        "lip cream matte",
+        "lipcream 30 gr"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lip-cream-30-gr/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lip-cream-30-gr/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-30-gr.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-30-gr.jpg",
+      "link": "https://s.shopee.co.id/A00HEH3h7s",
+      "tautan_afiliat": "https://s.shopee.co.id/A00HEH3h7s",
+      "harga": "Rp65.000",
+      "price_text": "Rp65.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "hanasui-mattedorable-lipstick-anti-geser-smudgeproof",
+      "nama": "Hanasui Mattedorable Lipstick Anti Geser Smudgeproof",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lipstick-anti-geser-smudgeproof.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lipstick-anti-geser-smudgeproof.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3VmnULSAnF"
+      ],
+      "harga_dari": "Rp35.000 - Rp37.000",
+      "price_status": "harga terlihat Rp35.000 - Rp37.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "Hanasui Mattedorable Lipstick - Anti Geser Formula Smudgeproof Transferproof Long Lasting Tahan Lama Melembabkan Hidrasi Optimal",
+      "deskripsi": "Lipstick Hanasui Mattedorable anti geser, smudgeproof transferproof long lasting, melembabkan dengan hidrasi optimal.",
+      "tags": [
+        "hanasui lipstick",
+        "lipstik smudgeproof",
+        "lipstik tahan lama"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lipstick-anti-geser-smudgeproof/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lipstick-anti-geser-smudgeproof/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lipstick-anti-geser-smudgeproof.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lipstick-anti-geser-smudgeproof.jpg",
+      "link": "https://s.shopee.co.id/3VmnULSAnF",
+      "tautan_afiliat": "https://s.shopee.co.id/3VmnULSAnF",
+      "harga": "Rp35.000 - Rp37.000",
+      "price_text": "Rp35.000 - Rp37.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "hanasui-next-level-blurry-tint-bpom",
+      "nama": "Hanasui Next Level Blurry Tint BPOM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-blurry-tint-bpom.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-blurry-tint-bpom.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5frI4LS2rs"
+      ],
+      "harga_dari": "Rp23.500",
+      "price_status": "harga terlihat Rp23.500 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "DOMBA_beauty",
+      "nama_halaman_produk": "BPOM Hanasui Next Level Blurry Tint",
+      "deskripsi": "Hanasui Next Level Blurry Tint, BPOM.",
+      "tags": [
+        "hanasui blurry tint",
+        "lip tint",
+        "hanasui next level"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-next-level-blurry-tint-bpom/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-next-level-blurry-tint-bpom/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-blurry-tint-bpom.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-blurry-tint-bpom.jpg",
+      "link": "https://s.shopee.co.id/5frI4LS2rs",
+      "tautan_afiliat": "https://s.shopee.co.id/5frI4LS2rs",
+      "harga": "Rp23.500",
+      "price_text": "Rp23.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "hanasui-mattedorable-lip-cream-matte-melembapkan-ringan",
+      "nama": "Hanasui Mattedorable Lip Cream Matte Melembapkan Ringan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/30qWtTgCXr"
+      ],
+      "harga_dari": "Rp61.000 - Rp65.000",
+      "price_status": "harga terlihat Rp61.000 - Rp65.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "duniashlmyolshop02",
+      "nama_halaman_produk": "Hanasui Mattedorable Lip Cream - Matte Tahan Lama, Melembapkan, Tekstur Ringan",
+      "deskripsi": "Lip cream Hanasui Mattedorable matte tahan lama, melembapkan, tekstur ringan.",
+      "tags": [
+        "hanasui mattedorable",
+        "lip cream matte",
+        "lip cream ringan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan.jpg",
+      "link": "https://s.shopee.co.id/30qWtTgCXr",
+      "tautan_afiliat": "https://s.shopee.co.id/30qWtTgCXr",
+      "harga": "Rp61.000 - Rp65.000",
+      "price_text": "Rp61.000 - Rp65.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "hanasui-mattedorable-lip-cream-matcha-latte-edition",
+      "nama": "Hanasui Mattedorable Lip Cream Matcha Latte Edition",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matcha-latte-edition.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matcha-latte-edition.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6VQP3vtLvf"
+      ],
+      "harga_dari": "Rp32.760",
+      "price_status": "harga terlihat Rp32.760 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "citracosmetic.makassar",
+      "nama_halaman_produk": "Hanasui Mattedorable Lip Cream Matcha Latte Edition",
+      "deskripsi": "Lip cream Hanasui Mattedorable edisi Matcha Latte.",
+      "tags": [
+        "hanasui matcha latte",
+        "lip cream matcha",
+        "hanasui mattedorable"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lip-cream-matcha-latte-edition/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lip-cream-matcha-latte-edition/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matcha-latte-edition.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matcha-latte-edition.jpg",
+      "link": "https://s.shopee.co.id/6VQP3vtLvf",
+      "tautan_afiliat": "https://s.shopee.co.id/6VQP3vtLvf",
+      "harga": "Rp32.760",
+      "price_text": "Rp32.760",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy",
+      "nama": "Hanasui Next Level Hydraglaze Lip Stain PDRN Glossy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5qAiGjH0Jk"
+      ],
+      "harga_dari": "Rp37.989 - Rp78.125",
+      "price_status": "harga terlihat Rp37.989 - Rp78.125 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "[NEW] Hanasui Next Level Hydraglaze Lip Stain with PDRN Glossy Finish 12H Longlasting Lip Serum Infused - Liptint Lipgloss Lip cream Tahan Lama Warna Intense Coverage Tinggi Tutup Bibir Gelap Transferproof Natural",
+      "deskripsi": "Lip stain Hanasui Next Level Hydraglaze dengan PDRN, glossy finish, 12H longlasting, lip serum infused, warna intense coverage tinggi, transferproof.",
+      "tags": [
+        "hanasui hydraglaze",
+        "lip stain pdrn",
+        "lip tint glossy"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy.jpg",
+      "link": "https://s.shopee.co.id/5qAiGjH0Jk",
+      "tautan_afiliat": "https://s.shopee.co.id/5qAiGjH0Jk",
+      "harga": "Rp37.989 - Rp78.125",
+      "price_text": "Rp37.989 - Rp78.125",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "wardah-facial-wash-all-series-sabun-cuci-muka",
+      "nama": "Wardah Facial Wash All Series Sabun Cuci Muka",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series-sabun-cuci-muka.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series-sabun-cuci-muka.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1BOsiBpM3G"
+      ],
+      "harga_dari": "Rp23.030",
+      "price_status": "harga terlihat Rp23.030 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Facial Wash All Series - Acnederm, C-Defense, Lightening Lightplus, Perfect Bright Now, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser - Face Wash, Sabun Cuci Muka - Skincare",
+      "deskripsi": "Facial wash Wardah semua seri: Acnederm, C-Defense, Lightening Lightplus, Perfect Bright, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser.",
+      "tags": [
+        "wardah facial wash",
+        "sabun cuci muka",
+        "pembersih wajah wardah"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-facial-wash-all-series-sabun-cuci-muka/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-facial-wash-all-series-sabun-cuci-muka/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series-sabun-cuci-muka.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series-sabun-cuci-muka.jpg",
+      "link": "https://s.shopee.co.id/1BOsiBpM3G",
+      "tautan_afiliat": "https://s.shopee.co.id/1BOsiBpM3G",
+      "harga": "Rp23.030",
+      "price_text": "Rp23.030",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "wardah-sunscreen-uv-shield-all-series-spf-50",
+      "nama": "Wardah Sunscreen UV Shield All Series SPF 50",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-sunscreen-uv-shield-all-series-spf-50.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-sunscreen-uv-shield-all-series-spf-50.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2VuGIeJc7f"
+      ],
+      "harga_dari": "Rp75.411",
+      "price_status": "harga terlihat Rp75.411 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "Wardah Sunscreen UV Shield All Series (Airy Smooth Essential Gel Acne Calming Aqua Fresh Tone Up Physical) Sunscreen SPF 50 PA SPF 35 PA Sunscreen No.1 Sunscreen of the Year - Skincare",
+      "deskripsi": "Sunscreen Wardah UV Shield semua seri: Airy Smooth, Essential Gel, Acne Calming, Aqua Fresh, Tone Up, Physical, SPF 50 PA dan SPF 35 PA.",
+      "tags": [
+        "wardah sunscreen",
+        "uv shield spf 50",
+        "sunscreen wajah"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-sunscreen-uv-shield-all-series-spf-50/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-sunscreen-uv-shield-all-series-spf-50/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-sunscreen-uv-shield-all-series-spf-50.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-sunscreen-uv-shield-all-series-spf-50.jpg",
+      "link": "https://s.shopee.co.id/2VuGIeJc7f",
+      "tautan_afiliat": "https://s.shopee.co.id/2VuGIeJc7f",
+      "harga": "Rp75.411",
+      "price_text": "Rp75.411",
       "sumber": "Shopee",
       "mata_uang": "IDR"
     }
