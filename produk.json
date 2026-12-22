@@ -6,7 +6,7 @@
   "last_checked": "2026-12-22",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 187,
+  "jumlah_produk": 197,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -5933,6 +5933,1235 @@
       "tautan_afiliat": "https://s.shopee.co.id/AKd7dIrzY0",
       "harga": "Rp58.500",
       "price_text": "Rp58.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer",
+      "nama": "Milano Cardigan Wanita Panjang Korea Style Fashion Muslim Outer",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/qm2JqvvN3"
+      ],
+      "harga_dari": "Rp59.280-Rp99.280",
+      "price_status": "harga terlihat Rp59.280-Rp99.280 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Az Zahra Grosir Official",
+      "nama_halaman_produk": "AM - Milano Cardigan Wanita Panjang Korea Style Fashion Muslim Outer",
+      "deskripsi": "Cardigan Milano wanita panjang Korea style, fashion muslim outer. Ukuran L/BB40-70 dan XL/BB71-85.",
+      "tags": [
+        "cardigan milano",
+        "cardigan panjang",
+        "outer korea"
+      ],
+      "varian": [
+        {
+          "nama": "Caramel",
+          "warna": "Caramel",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-caramel.jpg"
+        },
+        {
+          "nama": "Mahogany",
+          "warna": "Mahogany",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-mahogany.jpg"
+        },
+        {
+          "nama": "Taupe",
+          "warna": "Taupe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-taupe.jpg"
+        },
+        {
+          "nama": "Mocca",
+          "warna": "Mocca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-mocca.jpg"
+        },
+        {
+          "nama": "Choco",
+          "warna": "Choco",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-choco.jpg"
+        },
+        {
+          "nama": "Black",
+          "warna": "Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-black.jpg"
+        },
+        {
+          "nama": "Grey",
+          "warna": "Grey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-grey.jpg"
+        },
+        {
+          "nama": "Dark Grey",
+          "warna": "Dark Grey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-dark-grey.jpg"
+        },
+        {
+          "nama": "Botol",
+          "warna": "Botol",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-botol.jpg"
+        },
+        {
+          "nama": "Maroon",
+          "warna": "Maroon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-maroon.jpg"
+        },
+        {
+          "nama": "Navi",
+          "warna": "Navi",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-navi.jpg"
+        },
+        {
+          "nama": "White (BW)",
+          "warna": "White (BW)",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-white-bw.jpg"
+        },
+        {
+          "nama": "Celana Kulot Hitam",
+          "warna": "Celana Kulot Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer-celana-kulot-hitam.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/milano-cardigan-wanita-panjang-korea-style-fashion-muslim-outer.jpg",
+      "link": "https://s.shopee.co.id/qm2JqvvN3",
+      "tautan_afiliat": "https://s.shopee.co.id/qm2JqvvN3",
+      "harga": "Rp59.280-Rp99.280",
+      "price_text": "Rp59.280-Rp99.280",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "ukuran": [
+        "L/BB40-70",
+        "XL/BB71-85"
+      ]
+    },
+    {
+      "slug": "jaket-hijab-muslimah-panjang-wanita-hijabers",
+      "nama": "Jaket Hijab Muslimah Panjang Wanita Hijabers",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8AYd3LHdoW"
+      ],
+      "harga_dari": "Rp117.999-Rp175.000",
+      "price_status": "harga terlihat Rp117.999-Rp175.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Fashion Muslim",
+      "toko": "INSTINGSTORE",
+      "nama_halaman_produk": "Jaket Hijab Muslimah Panjang Wanita Hijabers",
+      "deskripsi": "Jaket hijab muslimah panjang untuk wanita hijabers, ukuran L, XL, XXL, 32 pilihan warna.",
+      "tags": [
+        "jaket hijab",
+        "jaket muslimah",
+        "outer hijab"
+      ],
+      "varian": [
+        {
+          "nama": "Medina Purple",
+          "warna": "Medina Purple",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-medina-purple.jpg"
+        },
+        {
+          "nama": "Medina Brown",
+          "warna": "Medina Brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-medina-brown.jpg"
+        },
+        {
+          "nama": "Medina Sage",
+          "warna": "Medina Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-medina-sage.jpg"
+        },
+        {
+          "nama": "Medina black Grey",
+          "warna": "Medina black Grey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-medina-black-grey.jpg"
+        },
+        {
+          "nama": "Medina Black Pink",
+          "warna": "Medina Black Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-medina-black-pink.jpg"
+        },
+        {
+          "nama": "Medina Black Red",
+          "warna": "Medina Black Red",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-medina-black-red.jpg"
+        },
+        {
+          "nama": "Medina Nevy Grey",
+          "warna": "Medina Nevy Grey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-medina-nevy-grey.jpg"
+        },
+        {
+          "nama": "Medina Nevi Pink",
+          "warna": "Medina Nevi Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-medina-nevi-pink.jpg"
+        },
+        {
+          "nama": "Medina Nevy Red",
+          "warna": "Medina Nevy Red",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-medina-nevy-red.jpg"
+        },
+        {
+          "nama": "Adeeva Brown",
+          "warna": "Adeeva Brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-adeeva-brown.jpg"
+        },
+        {
+          "nama": "Adeeva Maroon",
+          "warna": "Adeeva Maroon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-adeeva-maroon.jpg"
+        },
+        {
+          "nama": "Adeeva Black",
+          "warna": "Adeeva Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-adeeva-black.jpg"
+        },
+        {
+          "nama": "Zaiba Brown",
+          "warna": "Zaiba Brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-zaiba-brown.jpg"
+        },
+        {
+          "nama": "Zaiba Denim",
+          "warna": "Zaiba Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-zaiba-denim.jpg"
+        },
+        {
+          "nama": "Zaiba Taro",
+          "warna": "Zaiba Taro",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-zaiba-taro.jpg"
+        },
+        {
+          "nama": "Zaiba Charcoal",
+          "warna": "Zaiba Charcoal",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-zaiba-charcoal.jpg"
+        },
+        {
+          "nama": "Belva Milo",
+          "warna": "Belva Milo",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-belva-milo.jpg"
+        },
+        {
+          "nama": "Belva Plum",
+          "warna": "Belva Plum",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-belva-plum.jpg"
+        },
+        {
+          "nama": "Belva Hitam",
+          "warna": "Belva Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-belva-hitam.jpg"
+        },
+        {
+          "nama": "Belva Denim",
+          "warna": "Belva Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-belva-denim.jpg"
+        },
+        {
+          "nama": "Belva Dusty Rose",
+          "warna": "Belva Dusty Rose",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-belva-dusty-rose.jpg"
+        },
+        {
+          "nama": "Belva Nevi",
+          "warna": "Belva Nevi",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-belva-nevi.jpg"
+        },
+        {
+          "nama": "Zaiba Hitam",
+          "warna": "Zaiba Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-zaiba-hitam.jpg"
+        },
+        {
+          "nama": "Zaiba Beige",
+          "warna": "Zaiba Beige",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-zaiba-beige.jpg"
+        },
+        {
+          "nama": "Zaiba Darkgrey",
+          "warna": "Zaiba Darkgrey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-zaiba-darkgrey.jpg"
+        },
+        {
+          "nama": "Zaiba Mahogani",
+          "warna": "Zaiba Mahogani",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-zaiba-mahogani.jpg"
+        },
+        {
+          "nama": "Sabrina Latte",
+          "warna": "Sabrina Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-sabrina-latte.jpg"
+        },
+        {
+          "nama": "Sabrina Mahogani",
+          "warna": "Sabrina Mahogani",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-sabrina-mahogani.jpg"
+        },
+        {
+          "nama": "Sabrina Taro",
+          "warna": "Sabrina Taro",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-sabrina-taro.jpg"
+        },
+        {
+          "nama": "Sabrina Brown",
+          "warna": "Sabrina Brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-sabrina-brown.jpg"
+        },
+        {
+          "nama": "Sabrina Denim",
+          "warna": "Sabrina Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-sabrina-denim.jpg"
+        },
+        {
+          "nama": "Sabrina Coksu",
+          "warna": "Sabrina Coksu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers-sabrina-coksu.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/jaket-hijab-muslimah-panjang-wanita-hijabers/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/jaket-hijab-muslimah-panjang-wanita-hijabers/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jaket-hijab-muslimah-panjang-wanita-hijabers.jpg",
+      "link": "https://s.shopee.co.id/8AYd3LHdoW",
+      "tautan_afiliat": "https://s.shopee.co.id/8AYd3LHdoW",
+      "harga": "Rp117.999-Rp175.000",
+      "price_text": "Rp117.999-Rp175.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "ukuran": [
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "slug": "elhasna-jacket-hoodie-muslimah-outer-hijab-polos",
+      "nama": "Elhasna Jacket Hoodie Muslimah Outer Hijab Polos",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4B2UHzwNDo"
+      ],
+      "harga_dari": "Rp147.000-Rp160.000",
+      "price_status": "harga terlihat Rp147.000-Rp160.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Fashion Muslim",
+      "toko": "Elhasna Official Shop",
+      "nama_halaman_produk": "ELHASNA Jacket Hoodie Muslimah Outer Hijab Polos Lengan Panjang",
+      "deskripsi": "Jacket hoodie muslimah Elhasna, outer hijab polos lengan panjang, ukuran L, XL, XXL.",
+      "tags": [
+        "jacket hoodie muslimah",
+        "outer hijab",
+        "elhasna"
+      ],
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Mohoagany",
+          "warna": "Mohoagany",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-mohoagany.jpg"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-putih.jpg"
+        },
+        {
+          "nama": "Burgundy",
+          "warna": "Burgundy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-burgundy.jpg"
+        },
+        {
+          "nama": "Silver",
+          "warna": "Silver",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-silver.jpg"
+        },
+        {
+          "nama": "Coksu",
+          "warna": "Coksu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-coksu.jpg"
+        },
+        {
+          "nama": "denim",
+          "warna": "denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-denim.jpg"
+        },
+        {
+          "nama": "maroon",
+          "warna": "maroon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-maroon.jpg"
+        },
+        {
+          "nama": "Abu Tua",
+          "warna": "Abu Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-abu-tua.jpg"
+        },
+        {
+          "nama": "navy",
+          "warna": "navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-navy.jpg"
+        },
+        {
+          "nama": "Dusty Pink",
+          "warna": "Dusty Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-dusty-pink.jpg"
+        },
+        {
+          "nama": "Mocca",
+          "warna": "Mocca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos-mocca.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/elhasna-jacket-hoodie-muslimah-outer-hijab-polos/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/elhasna-jacket-hoodie-muslimah-outer-hijab-polos/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/elhasna-jacket-hoodie-muslimah-outer-hijab-polos.jpg",
+      "link": "https://s.shopee.co.id/4B2UHzwNDo",
+      "tautan_afiliat": "https://s.shopee.co.id/4B2UHzwNDo",
+      "harga": "Rp147.000-Rp160.000",
+      "price_text": "Rp147.000-Rp160.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "ukuran": [
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "slug": "outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik",
+      "nama": "Outer Brokat Premium Hari Raya Kondangan Lengan Panjang Tunik",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1qeZVif4ZW"
+      ],
+      "harga_dari": "Rp83.830",
+      "price_status": "harga terlihat Rp83.830 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Nurpuji store",
+      "nama_halaman_produk": "Outer Brokat Premium Hari Raya Kondangan Lengan Panjang Tunik",
+      "deskripsi": "Outer brokat premium lengan panjang model tunik untuk hari raya dan kondangan.",
+      "tags": [
+        "outer brokat",
+        "outer kondangan",
+        "outer hari raya"
+      ],
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-hitam.jpg"
+        },
+        {
+          "nama": "Bw",
+          "warna": "Bw",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-bw.jpg"
+        },
+        {
+          "nama": "Rose gold",
+          "warna": "Rose gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-rose-gold.jpg"
+        },
+        {
+          "nama": "Maroon",
+          "warna": "Maroon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-maroon.jpg"
+        },
+        {
+          "nama": "Burgundy",
+          "warna": "Burgundy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-burgundy.jpg"
+        },
+        {
+          "nama": "Mahogany",
+          "warna": "Mahogany",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-mahogany.jpg"
+        },
+        {
+          "nama": "Ice blue",
+          "warna": "Ice blue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-ice-blue.jpg"
+        },
+        {
+          "nama": "milo",
+          "warna": "milo",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-milo.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-navy.jpg"
+        },
+        {
+          "nama": "silver",
+          "warna": "silver",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-silver.jpg"
+        },
+        {
+          "nama": "jotol",
+          "warna": "jotol",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-jotol.jpg"
+        },
+        {
+          "nama": "teracotta",
+          "warna": "teracotta",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-teracotta.jpg"
+        },
+        {
+          "nama": "sage",
+          "warna": "sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-sage.jpg"
+        },
+        {
+          "nama": "denim",
+          "warna": "denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-denim.jpg"
+        },
+        {
+          "nama": "lilac",
+          "warna": "lilac",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik-lilac.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-premium-hari-raya-kondangan-lengan-panjang-tunik.jpg",
+      "link": "https://s.shopee.co.id/1qeZVif4ZW",
+      "tautan_afiliat": "https://s.shopee.co.id/1qeZVif4ZW",
+      "harga": "Rp83.830",
+      "price_text": "Rp83.830",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "minji-long-outer-wanita-casual-elegan-korea",
+      "nama": "Minji Long Outer Wanita Casual Elegan Korea",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4LLuUK9I49"
+      ],
+      "harga_dari": "Rp119.000-Rp129.000",
+      "price_status": "harga terlihat Rp119.000-Rp129.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Az Zahra Grosir Official",
+      "nama_halaman_produk": "AM MINJI Long Outer Wanita Casual Elegan Korea",
+      "deskripsi": "Long outer Minji wanita casual elegan Korea, ukuran L, XL, XXL.",
+      "tags": [
+        "long outer",
+        "outer korea",
+        "outer wanita"
+      ],
+      "varian": [
+        {
+          "nama": "Taupe",
+          "warna": "Taupe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea-taupe.jpg"
+        },
+        {
+          "nama": "Choco",
+          "warna": "Choco",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea-choco.jpg"
+        },
+        {
+          "nama": "Mahogany",
+          "warna": "Mahogany",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea-mahogany.jpg"
+        },
+        {
+          "nama": "Caramel",
+          "warna": "Caramel",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea-caramel.jpg"
+        },
+        {
+          "nama": "Dark Grey",
+          "warna": "Dark Grey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea-dark-grey.jpg"
+        },
+        {
+          "nama": "Black",
+          "warna": "Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea-black.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/minji-long-outer-wanita-casual-elegan-korea/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/minji-long-outer-wanita-casual-elegan-korea/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/minji-long-outer-wanita-casual-elegan-korea.jpg",
+      "link": "https://s.shopee.co.id/4LLuUK9I49",
+      "tautan_afiliat": "https://s.shopee.co.id/4LLuUK9I49",
+      "harga": "Rp119.000-Rp129.000",
+      "price_text": "Rp119.000-Rp129.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "ukuran": [
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "slug": "outer-long-vest-crinkle-airflow-kondangan-wanita",
+      "nama": "Outer Long Vest Crinkle Airflow Kondangan Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKd7dMLmg9"
+      ],
+      "harga_dari": "Rp39.400",
+      "price_status": "harga terlihat Rp39.400 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Alfiani Store",
+      "nama_halaman_produk": "Outer Long Vest Crinkle Airflow Kondangan Wanita",
+      "deskripsi": "Outer long vest crinkle airflow untuk kondangan wanita, all size.",
+      "tags": [
+        "long vest",
+        "outer crinkle",
+        "outer kondangan"
+      ],
+      "varian": [
+        {
+          "nama": "Coksu",
+          "warna": "Coksu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-coksu.jpg"
+        },
+        {
+          "nama": "Bw",
+          "warna": "Bw",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-bw.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-navy.jpg"
+        },
+        {
+          "nama": "Lemon",
+          "warna": "Lemon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-lemon.jpg"
+        },
+        {
+          "nama": "Golden brown",
+          "warna": "Golden brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-golden-brown.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-hitam.jpg"
+        },
+        {
+          "nama": "Teracota",
+          "warna": "Teracota",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-teracota.jpg"
+        },
+        {
+          "nama": "Maroon",
+          "warna": "Maroon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-maroon.jpg"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-pink.jpg"
+        },
+        {
+          "nama": "Sage",
+          "warna": "Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-sage.jpg"
+        },
+        {
+          "nama": "Ijo botol",
+          "warna": "Ijo botol",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-ijo-botol.jpg"
+        },
+        {
+          "nama": "Abu muda",
+          "warna": "Abu muda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-abu-muda.jpg"
+        },
+        {
+          "nama": "Lillac",
+          "warna": "Lillac",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-lillac.jpg"
+        },
+        {
+          "nama": "Denim",
+          "warna": "Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita-denim.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/outer-long-vest-crinkle-airflow-kondangan-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/outer-long-vest-crinkle-airflow-kondangan-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-long-vest-crinkle-airflow-kondangan-wanita.jpg",
+      "link": "https://s.shopee.co.id/AKd7dMLmg9",
+      "tautan_afiliat": "https://s.shopee.co.id/AKd7dMLmg9",
+      "harga": "Rp39.400",
+      "price_text": "Rp39.400",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "ukuran": [
+        "All size"
+      ]
+    },
+    {
+      "slug": "sally-outer-cardigan-batwing-wolfis-premium",
+      "nama": "Sally Outer Cardigan Batwing Wolfis Premium",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6L6ys19w0L"
+      ],
+      "harga_dari": "Rp25.980-Rp29.618",
+      "price_status": "harga terlihat Rp25.980-Rp29.618 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Nurahma Fashion",
+      "nama_halaman_produk": "Sally Outer Cardigan Batwing Wolfis Premium",
+      "deskripsi": "Outer cardigan batwing Sally bahan wolfis premium.",
+      "tags": [
+        "outer batwing",
+        "cardigan wolfis",
+        "outer sally"
+      ],
+      "varian": [
+        {
+          "nama": "ARMY",
+          "warna": "ARMY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-army.jpg"
+        },
+        {
+          "nama": "BIREL",
+          "warna": "BIREL",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-birel.jpg"
+        },
+        {
+          "nama": "BLACK",
+          "warna": "BLACK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-black.jpg"
+        },
+        {
+          "nama": "BOTOL",
+          "warna": "BOTOL",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-botol.jpg"
+        },
+        {
+          "nama": "BROKEN WHITE",
+          "warna": "BROKEN WHITE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-broken-white.jpg"
+        },
+        {
+          "nama": "COFFE",
+          "warna": "COFFE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-coffe.jpg"
+        },
+        {
+          "nama": "COKSU",
+          "warna": "COKSU",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-coksu.jpg"
+        },
+        {
+          "nama": "DUSTY",
+          "warna": "DUSTY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-dusty.jpg"
+        },
+        {
+          "nama": "GREY",
+          "warna": "GREY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-grey.jpg"
+        },
+        {
+          "nama": "LAVENDER",
+          "warna": "LAVENDER",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-lavender.jpg"
+        },
+        {
+          "nama": "LEMON",
+          "warna": "LEMON",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-lemon.jpg"
+        },
+        {
+          "nama": "MAROON",
+          "warna": "MAROON",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-maroon.jpg"
+        },
+        {
+          "nama": "MILO",
+          "warna": "MILO",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-milo.jpg"
+        },
+        {
+          "nama": "MOKA",
+          "warna": "MOKA",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-moka.jpg"
+        },
+        {
+          "nama": "MUSTARD",
+          "warna": "MUSTARD",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-mustard.jpg"
+        },
+        {
+          "nama": "NAVY",
+          "warna": "NAVY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-navy.jpg"
+        },
+        {
+          "nama": "SALEM",
+          "warna": "SALEM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-salem.jpg"
+        },
+        {
+          "nama": "SILVER",
+          "warna": "SILVER",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-silver.jpg"
+        },
+        {
+          "nama": "TOSKA",
+          "warna": "TOSKA",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-toska.jpg"
+        },
+        {
+          "nama": "WARDAH",
+          "warna": "WARDAH",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium-wardah.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/sally-outer-cardigan-batwing-wolfis-premium/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sally-outer-cardigan-batwing-wolfis-premium/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sally-outer-cardigan-batwing-wolfis-premium.jpg",
+      "link": "https://s.shopee.co.id/6L6ys19w0L",
+      "tautan_afiliat": "https://s.shopee.co.id/6L6ys19w0L",
+      "harga": "Rp25.980-Rp29.618",
+      "price_text": "Rp25.980-Rp29.618",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "outer-scarf-batwing-motif-premium-kardigan-lengan-pendek",
+      "nama": "Outer Scarf Batwing Motif Premium Kardigan Lengan Pendek",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3LTNIWCuN0"
+      ],
+      "harga_dari": "Rp35.200",
+      "price_status": "harga terlihat Rp35.200 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Makki Hijab",
+      "nama_halaman_produk": "Outer Scarf Batwing Motif Premium Kardigan Lengan Pendek",
+      "deskripsi": "Outer scarf batwing motif premium, kardigan lengan pendek, 32 pilihan motif.",
+      "tags": [
+        "outer batwing motif",
+        "outer scarf",
+        "kardigan lengan pendek"
+      ],
+      "varian": [
+        {
+          "nama": "outer batwing 01",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-outer-batwing-01.jpg"
+        },
+        {
+          "nama": "02",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-02.jpg"
+        },
+        {
+          "nama": "03",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-03.jpg"
+        },
+        {
+          "nama": "04",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-04.jpg"
+        },
+        {
+          "nama": "005",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-005.jpg"
+        },
+        {
+          "nama": "06",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-06.jpg"
+        },
+        {
+          "nama": "07",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-07.jpg"
+        },
+        {
+          "nama": "08",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-08.jpg"
+        },
+        {
+          "nama": "09",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-09.jpg"
+        },
+        {
+          "nama": "010",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-010.jpg"
+        },
+        {
+          "nama": "011",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-011.jpg"
+        },
+        {
+          "nama": "012",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-012.jpg"
+        },
+        {
+          "nama": "013",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-013.jpg"
+        },
+        {
+          "nama": "014",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-014.jpg"
+        },
+        {
+          "nama": "015",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-015.jpg"
+        },
+        {
+          "nama": "016",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-016.jpg"
+        },
+        {
+          "nama": "017",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-017.jpg"
+        },
+        {
+          "nama": "018",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-018.jpg"
+        },
+        {
+          "nama": "019",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-019.jpg"
+        },
+        {
+          "nama": "020",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-020.jpg"
+        },
+        {
+          "nama": "021",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-021.jpg"
+        },
+        {
+          "nama": "022",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-022.jpg"
+        },
+        {
+          "nama": "023",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-023.jpg"
+        },
+        {
+          "nama": "024",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-024.jpg"
+        },
+        {
+          "nama": "025",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-025.jpg"
+        },
+        {
+          "nama": "026",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-026.jpg"
+        },
+        {
+          "nama": "027",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-027.jpg"
+        },
+        {
+          "nama": "028",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-028.jpg"
+        },
+        {
+          "nama": "029",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-029.jpg"
+        },
+        {
+          "nama": "030",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-030.jpg"
+        },
+        {
+          "nama": "031",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-031.jpg"
+        },
+        {
+          "nama": "032",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek-032.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-motif-premium-kardigan-lengan-pendek.jpg",
+      "link": "https://s.shopee.co.id/3LTNIWCuN0",
+      "tautan_afiliat": "https://s.shopee.co.id/3LTNIWCuN0",
+      "harga": "Rp35.200",
+      "price_text": "Rp35.200",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "outer-brokat-sapto-tunik-kondangan-nafisaoutfit",
+      "nama": "Outer Brokat Sapto Tunik Kondangan Nafisaoutfit",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/W9BvK0oK6"
+      ],
+      "harga_dari": "Rp69.996-Rp72.496",
+      "price_status": "harga terlihat Rp69.996-Rp72.496 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Nafisaoutfit",
+      "nama_halaman_produk": "Outer Brokat Sapto Tunik Kondangan NAFISAoutfit",
+      "deskripsi": "Outer brokat Sapto model tunik untuk kondangan, NAFISAoutfit.",
+      "tags": [
+        "outer brokat",
+        "outer kondangan",
+        "tunik brokat"
+      ],
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-hitam.jpg"
+        },
+        {
+          "nama": "Rose Gold",
+          "warna": "Rose Gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-rose-gold.jpg"
+        },
+        {
+          "nama": "Sage",
+          "warna": "Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-sage.jpg"
+        },
+        {
+          "nama": "Abu-abu Muda",
+          "warna": "Abu-abu Muda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-abu-abu-muda.jpg"
+        },
+        {
+          "nama": "Burgundy",
+          "warna": "Burgundy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-burgundy.jpg"
+        },
+        {
+          "nama": "Marun",
+          "warna": "Marun",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-marun.jpg"
+        },
+        {
+          "nama": "Taro",
+          "warna": "Taro",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-taro.jpg"
+        },
+        {
+          "nama": "Mocca",
+          "warna": "Mocca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-mocca.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-navy.jpg"
+        },
+        {
+          "nama": "Off-white",
+          "warna": "Off-white",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-off-white.jpg"
+        },
+        {
+          "nama": "Denim",
+          "warna": "Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-denim.jpg"
+        },
+        {
+          "nama": "Ice blue",
+          "warna": "Ice blue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-ice-blue.jpg"
+        },
+        {
+          "nama": "Hitam mix",
+          "warna": "Hitam mix",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-hitam-mix.jpg"
+        },
+        {
+          "nama": "Mahoghany",
+          "warna": "Mahoghany",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-mahoghany.jpg"
+        },
+        {
+          "nama": "White skin",
+          "warna": "White skin",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-white-skin.jpg"
+        },
+        {
+          "nama": "Skin",
+          "warna": "Skin",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit-skin.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/outer-brokat-sapto-tunik-kondangan-nafisaoutfit/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/outer-brokat-sapto-tunik-kondangan-nafisaoutfit/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-brokat-sapto-tunik-kondangan-nafisaoutfit.jpg",
+      "link": "https://s.shopee.co.id/W9BvK0oK6",
+      "tautan_afiliat": "https://s.shopee.co.id/W9BvK0oK6",
+      "harga": "Rp69.996-Rp72.496",
+      "price_text": "Rp69.996-Rp72.496",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "outer-alluna-brokat-premium-hari-raya-kondangan",
+      "nama": "Outer Alluna Brokat Premium Hari Raya Kondangan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8AYd3QWsPY"
+      ],
+      "harga_dari": "Rp69.000-Rp110.700",
+      "price_status": "harga terlihat Rp69.000-Rp110.700 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Azzahra colletion",
+      "nama_halaman_produk": "Outer Alluna Brokat Premium Hari Raya Kondangan",
+      "deskripsi": "Outer Alluna brokat premium untuk hari raya dan kondangan.",
+      "tags": [
+        "outer brokat",
+        "outer alluna",
+        "outer kondangan"
+      ],
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-hitam.jpg"
+        },
+        {
+          "nama": "Bw",
+          "warna": "Bw",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-bw.jpg"
+        },
+        {
+          "nama": "Rose gold",
+          "warna": "Rose gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-rose-gold.jpg"
+        },
+        {
+          "nama": "Maroon",
+          "warna": "Maroon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-maroon.jpg"
+        },
+        {
+          "nama": "Burgundy",
+          "warna": "Burgundy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-burgundy.jpg"
+        },
+        {
+          "nama": "Mahogany",
+          "warna": "Mahogany",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-mahogany.jpg"
+        },
+        {
+          "nama": "Ice blue",
+          "warna": "Ice blue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-ice-blue.jpg"
+        },
+        {
+          "nama": "Moca",
+          "warna": "Moca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-moca.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-navy.jpg"
+        },
+        {
+          "nama": "Silver",
+          "warna": "Silver",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-silver.jpg"
+        },
+        {
+          "nama": "Hijou botol",
+          "warna": "Hijou botol",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-hijou-botol.jpg"
+        },
+        {
+          "nama": "Taracota",
+          "warna": "Taracota",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-taracota.jpg"
+        },
+        {
+          "nama": "Sage",
+          "warna": "Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-sage.jpg"
+        },
+        {
+          "nama": "Hitam mix olla",
+          "warna": "Hitam mix olla",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan-hitam-mix-olla.jpg"
+        }
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/outer-alluna-brokat-premium-hari-raya-kondangan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/outer-alluna-brokat-premium-hari-raya-kondangan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-alluna-brokat-premium-hari-raya-kondangan.jpg",
+      "link": "https://s.shopee.co.id/8AYd3QWsPY",
+      "tautan_afiliat": "https://s.shopee.co.id/8AYd3QWsPY",
+      "harga": "Rp69.000-Rp110.700",
+      "price_text": "Rp69.000-Rp110.700",
       "sumber": "Shopee",
       "mata_uang": "IDR"
     }
