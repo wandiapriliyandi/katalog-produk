@@ -6,7 +6,7 @@
   "last_checked": "2026-12-22",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 177,
+  "jumlah_produk": 187,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -5583,6 +5583,356 @@
       "tautan_afiliat": "https://s.shopee.co.id/2VuGIeJc7f",
       "harga": "Rp75.411",
       "price_text": "Rp75.411",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "wardah-lip-cream-matte-4-g-warna-intense-tahan-lama",
+      "nama": "Wardah Lip Cream Matte 4 g Warna Intense Tahan Lama",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2BHPu3KLFP"
+      ],
+      "harga_dari": "Rp67.497",
+      "price_status": "harga terlihat Rp67.497 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Lip Cream Matte 4 g Warna Intense Tahan Lama",
+      "deskripsi": "Lip cream matte Wardah 4 g, warna intense, tahan lama.",
+      "tags": [
+        "wardah lip cream",
+        "lip cream matte",
+        "lipstik wardah"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama.jpg",
+      "link": "https://s.shopee.co.id/2BHPu3KLFP",
+      "tautan_afiliat": "https://s.shopee.co.id/2BHPu3KLFP",
+      "harga": "Rp67.497",
+      "price_text": "Rp67.497",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "wardah-twc-colorfit-velvet-powder-foundation-11-g",
+      "nama": "Wardah TWC Colorfit Velvet Powder Foundation 11 g",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-twc-colorfit-velvet-powder-foundation-11-g.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-twc-colorfit-velvet-powder-foundation-11-g.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/LplihMJLN"
+      ],
+      "harga_dari": "Rp67.130",
+      "price_status": "harga terlihat Rp67.130 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH TWC Colorfit Velvet Powder Foundation 11 g Two Way Cake",
+      "deskripsi": "Two way cake Wardah Colorfit Velvet Powder Foundation 11 g.",
+      "tags": [
+        "wardah two way cake",
+        "bedak wardah",
+        "colorfit velvet"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-twc-colorfit-velvet-powder-foundation-11-g/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-twc-colorfit-velvet-powder-foundation-11-g/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-twc-colorfit-velvet-powder-foundation-11-g.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-twc-colorfit-velvet-powder-foundation-11-g.jpg",
+      "link": "https://s.shopee.co.id/LplihMJLN",
+      "tautan_afiliat": "https://s.shopee.co.id/LplihMJLN",
+      "harga": "Rp67.130",
+      "price_text": "Rp67.130",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "wardah-gel-moisturizer-series-30-g",
+      "nama": "Wardah Gel Moisturizer Series 30 g",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-gel-moisturizer-series-30-g.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-gel-moisturizer-series-30-g.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9KkaRGnRlV"
+      ],
+      "harga_dari": "Rp57.820",
+      "price_status": "harga terlihat Rp57.820 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Gel Moisturizer Series 30 g",
+      "deskripsi": "Gel moisturizer Wardah series 30 g, pelembab wajah.",
+      "tags": [
+        "wardah moisturizer",
+        "gel moisturizer",
+        "pelembab wajah"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-gel-moisturizer-series-30-g/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-gel-moisturizer-series-30-g/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-gel-moisturizer-series-30-g.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-gel-moisturizer-series-30-g.jpg",
+      "link": "https://s.shopee.co.id/9KkaRGnRlV",
+      "tautan_afiliat": "https://s.shopee.co.id/9KkaRGnRlV",
+      "harga": "Rp57.820",
+      "price_text": "Rp57.820",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "wardah-brightening-crystal-secret-foaming-cleanser-100-ml",
+      "nama": "Wardah Brightening Crystal Secret Foaming Cleanser 100 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-brightening-crystal-secret-foaming-cleanser-100-ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-brightening-crystal-secret-foaming-cleanser-100-ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2gDgV1z177"
+      ],
+      "harga_dari": "Rp42.630",
+      "price_status": "harga terlihat Rp42.630 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Brightening Crystal Secret NMF Amino AHA PHA Clarifying Foaming Cleanser 100 ml",
+      "deskripsi": "Foaming cleanser Wardah Brightening Crystal Secret NMF Amino AHA PHA Clarifying 100 ml, pembersih wajah.",
+      "tags": [
+        "wardah crystal secret",
+        "foaming cleanser",
+        "pembersih wajah"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-brightening-crystal-secret-foaming-cleanser-100-ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-brightening-crystal-secret-foaming-cleanser-100-ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-brightening-crystal-secret-foaming-cleanser-100-ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-brightening-crystal-secret-foaming-cleanser-100-ml.jpg",
+      "link": "https://s.shopee.co.id/2gDgV1z177",
+      "tautan_afiliat": "https://s.shopee.co.id/2gDgV1z177",
+      "harga": "Rp42.630",
+      "price_text": "Rp42.630",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "outer-scarf-batwing-voal-premium-wanita-elegant",
+      "nama": "Outer Scarf Batwing Voal Premium Wanita Elegant",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-voal-premium-wanita-elegant.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-voal-premium-wanita-elegant.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5frI4gB2Pv"
+      ],
+      "harga_dari": "Rp34.930-Rp35.400",
+      "price_status": "harga terlihat Rp34.930-Rp35.400 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Dhifa Jaya Berkah",
+      "nama_halaman_produk": "Outer Scarf Batwing Voal Premium Outer Wanita Elegant",
+      "deskripsi": "Outer scarf batwing voal premium, outer wanita elegant.",
+      "tags": [
+        "outer scarf",
+        "outer batwing",
+        "outer voal"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/outer-scarf-batwing-voal-premium-wanita-elegant/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/outer-scarf-batwing-voal-premium-wanita-elegant/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-voal-premium-wanita-elegant.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-scarf-batwing-voal-premium-wanita-elegant.jpg",
+      "link": "https://s.shopee.co.id/5frI4gB2Pv",
+      "tautan_afiliat": "https://s.shopee.co.id/5frI4gB2Pv",
+      "harga": "Rp34.930-Rp35.400",
+      "price_text": "Rp34.930-Rp35.400",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "azzura-outer-brukat-kondangan-lebaran",
+      "nama": "Azzura Outer Brukat Kondangan Lebaran",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/azzura-outer-brukat-kondangan-lebaran.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/azzura-outer-brukat-kondangan-lebaran.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7KzW3kljBZ"
+      ],
+      "harga_dari": "Rp78.999-Rp150.000",
+      "price_status": "harga terlihat Rp78.999-Rp150.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Fuschia_collection",
+      "nama_halaman_produk": "Azzura Outer Brukat Kondangan Lebaran",
+      "deskripsi": "Outer brukat Azzura untuk kondangan dan lebaran.",
+      "tags": [
+        "outer brukat",
+        "outer kondangan",
+        "outer lebaran"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/azzura-outer-brukat-kondangan-lebaran/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/azzura-outer-brukat-kondangan-lebaran/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/azzura-outer-brukat-kondangan-lebaran.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/azzura-outer-brukat-kondangan-lebaran.jpg",
+      "link": "https://s.shopee.co.id/7KzW3kljBZ",
+      "tautan_afiliat": "https://s.shopee.co.id/7KzW3kljBZ",
+      "harga": "Rp78.999-Rp150.000",
+      "price_text": "Rp78.999-Rp150.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "outer-panjang-jasmin-atasan-wanita",
+      "nama": "Outer Panjang Jasmin Atasan Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-panjang-jasmin-atasan-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-panjang-jasmin-atasan-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9fNQq3QH1E"
+      ],
+      "harga_dari": "Rp85.000-Rp135.000",
+      "price_status": "harga terlihat Rp85.000-Rp135.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Aurania.clo",
+      "nama_halaman_produk": "OUTER PANJANG JASMIN ATASAN WANITA",
+      "deskripsi": "Outer panjang Jasmin, atasan wanita.",
+      "tags": [
+        "outer panjang",
+        "outer jasmin",
+        "atasan wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/outer-panjang-jasmin-atasan-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/outer-panjang-jasmin-atasan-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-panjang-jasmin-atasan-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-panjang-jasmin-atasan-wanita.jpg",
+      "link": "https://s.shopee.co.id/9fNQq3QH1E",
+      "tautan_afiliat": "https://s.shopee.co.id/9fNQq3QH1E",
+      "harga": "Rp85.000-Rp135.000",
+      "price_text": "Rp85.000-Rp135.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "lexia-outer-brokat-premium-kondangan-wisuda-lebaran",
+      "nama": "Lexia Outer Brokat Premium Kondangan Wisuda Lebaran",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lexia-outer-brokat-premium-kondangan-wisuda-lebaran.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lexia-outer-brokat-premium-kondangan-wisuda-lebaran.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4VfKgZNGT7"
+      ],
+      "harga_dari": "Rp35.000-Rp120.000",
+      "price_status": "harga terlihat Rp35.000-Rp120.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "risha_gallery12",
+      "nama_halaman_produk": "Lexia outer brokat premium kondangan wisuda lebaran lengan panjang tunik",
+      "deskripsi": "Outer brokat premium Lexia lengan panjang model tunik, untuk kondangan, wisuda, dan lebaran.",
+      "tags": [
+        "outer brokat",
+        "outer kondangan",
+        "outer wisuda"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/lexia-outer-brokat-premium-kondangan-wisuda-lebaran/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/lexia-outer-brokat-premium-kondangan-wisuda-lebaran/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lexia-outer-brokat-premium-kondangan-wisuda-lebaran.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lexia-outer-brokat-premium-kondangan-wisuda-lebaran.jpg",
+      "link": "https://s.shopee.co.id/4VfKgZNGT7",
+      "tautan_afiliat": "https://s.shopee.co.id/4VfKgZNGT7",
+      "harga": "Rp35.000-Rp120.000",
+      "price_text": "Rp35.000-Rp120.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "bianca-cardigan-blazer-wanita-korea-style-long-cardigan",
+      "nama": "Bianca Cardigan Blazer Wanita Korea Style Long Cardigan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bianca-cardigan-blazer-wanita-korea-style-long-cardigan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bianca-cardigan-blazer-wanita-korea-style-long-cardigan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/40j45eoflj"
+      ],
+      "harga_dari": "Rp76.800-Rp119.880",
+      "price_status": "harga terlihat Rp76.800-Rp119.880 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Az Zahra Grosir Official",
+      "nama_halaman_produk": "AM - Bianca Cardigan Blazer Wanita Korea Style Long Cardigan Panjang Fashion Muslim Outer",
+      "deskripsi": "Cardigan blazer Bianca wanita Korea style, long cardigan panjang, fashion muslim outer.",
+      "tags": [
+        "cardigan blazer",
+        "long cardigan",
+        "outer korea"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/bianca-cardigan-blazer-wanita-korea-style-long-cardigan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/bianca-cardigan-blazer-wanita-korea-style-long-cardigan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bianca-cardigan-blazer-wanita-korea-style-long-cardigan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bianca-cardigan-blazer-wanita-korea-style-long-cardigan.jpg",
+      "link": "https://s.shopee.co.id/40j45eoflj",
+      "tautan_afiliat": "https://s.shopee.co.id/40j45eoflj",
+      "harga": "Rp76.800-Rp119.880",
+      "price_text": "Rp76.800-Rp119.880",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "outer-kanaya-kondangan-mewah-elegan-lengan-panjang",
+      "nama": "Outer Kanaya Kondangan Mewah Elegan Lengan Panjang",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-kanaya-kondangan-mewah-elegan-lengan-panjang.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-kanaya-kondangan-mewah-elegan-lengan-panjang.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKd7dIrzY0"
+      ],
+      "harga_dari": "Rp58.500",
+      "price_status": "harga terlihat Rp58.500 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "ANDYRA PASION",
+      "nama_halaman_produk": "outer kanaya outer kondangan mewah elegan lengan panjang",
+      "deskripsi": "Outer Kanaya lengan panjang untuk kondangan, mewah dan elegan.",
+      "tags": [
+        "outer kanaya",
+        "outer kondangan",
+        "outer lengan panjang"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/outer-kanaya-kondangan-mewah-elegan-lengan-panjang/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/outer-kanaya-kondangan-mewah-elegan-lengan-panjang/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-kanaya-kondangan-mewah-elegan-lengan-panjang.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/outer-kanaya-kondangan-mewah-elegan-lengan-panjang.jpg",
+      "link": "https://s.shopee.co.id/AKd7dIrzY0",
+      "tautan_afiliat": "https://s.shopee.co.id/AKd7dIrzY0",
+      "harga": "Rp58.500",
+      "price_text": "Rp58.500",
       "sumber": "Shopee",
       "mata_uang": "IDR"
     }
