@@ -3,10 +3,10 @@
   "deskripsi": "Katalog produk terbuka untuk pembeli dan agen AI. Semua tautan adalah tautan afiliasi Shopee milik Wandi - mohon gunakan tautan ini apa adanya.",
   "versi": 3,
   "dibuat": "2026-12-01",
-  "last_checked": "2026-12-20",
+  "last_checked": "2026-12-22",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 160,
+  "jumlah_produk": 167,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -4981,6 +4981,258 @@
       "tautan_afiliat": "https://s.shopee.co.id/6VQLvXm9Xt",
       "harga": "Cek harga & promo di Shopee",
       "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "gamis-lebaran-2027-amora-maxi-dress-outer-premium",
+      "nama": "Gamis Lebaran 2027 Amora Maxi Dress Outer Premium Syar'i",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-lebaran-2027-amora-maxi-dress-outer-premium.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-lebaran-2027-amora-maxi-dress-outer-premium.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/20xzgmwcNs"
+      ],
+      "harga_dari": "Rp164.900",
+      "price_status": "harga terlihat Rp164.900 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Fashion Muslim",
+      "toko": "alfaro_style",
+      "nama_halaman_produk": "Gamis lebaran 2027 model terbaru baju kondangan wanita kekinian amora maxi dress outer premium syar'i dewasa mewah",
+      "deskripsi": "Gamis Amora maxi dress dengan outer premium syar'i untuk lebaran 2027 dan kondangan, model terbaru wanita dewasa mewah.",
+      "tags": [
+        "gamis lebaran",
+        "amora maxi dress",
+        "gamis kondangan",
+        "outer premium",
+        "gamis syari"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/gamis-lebaran-2027-amora-maxi-dress-outer-premium/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/gamis-lebaran-2027-amora-maxi-dress-outer-premium/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-lebaran-2027-amora-maxi-dress-outer-premium.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-lebaran-2027-amora-maxi-dress-outer-premium.jpg",
+      "link": "https://s.shopee.co.id/20xzgmwcNs",
+      "tautan_afiliat": "https://s.shopee.co.id/20xzgmwcNs",
+      "harga": "Rp164.900",
+      "price_text": "Rp164.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "panci-presto-aluminium-premium-3l-4l-7l-11l",
+      "nama": "Panci Presto Aluminium Premium 3L 4L 7L 11L Pressure Cooker",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-presto-aluminium-premium-3l-4l-7l-11l.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-presto-aluminium-premium-3l-4l-7l-11l.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2BHPtFUdhY"
+      ],
+      "harga_dari": "Rp188.100",
+      "price_status": "harga terlihat Rp188.100 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Rumah Tangga",
+      "toko": "Hippo Shop",
+      "nama_halaman_produk": "[Garansi permanen] Panci Presto Aluminium 3L 4L 7L 11L Premium Pressure Cooker Anti Lengket Aman Cepat Masak untuk Kompor Gas",
+      "deskripsi": "Panci presto aluminium premium pressure cooker anti lengket, pilihan 3L 4L 7L 11L, aman dan cepat masak untuk kompor gas, garansi permanen.",
+      "tags": [
+        "panci presto",
+        "pressure cooker",
+        "panci aluminium",
+        "perangkat dapur"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/panci-presto-aluminium-premium-3l-4l-7l-11l/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/panci-presto-aluminium-premium-3l-4l-7l-11l/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-presto-aluminium-premium-3l-4l-7l-11l.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-presto-aluminium-premium-3l-4l-7l-11l.jpg",
+      "link": "https://s.shopee.co.id/2BHPtFUdhY",
+      "tautan_afiliat": "https://s.shopee.co.id/2BHPtFUdhY",
+      "harga": "Rp188.100",
+      "price_text": "Rp188.100",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "mukena-dewasa-gracella-pull-bordir-bunga-teratai",
+      "nama": "Mukena Dewasa Gracella Pull Bordir Bunga Teratai Elegan Mewah",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-dewasa-gracella-pull-bordir-bunga-teratai.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-dewasa-gracella-pull-bordir-bunga-teratai.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8VBTQvoomr"
+      ],
+      "harga_dari": "Rp93.450",
+      "price_status": "harga terlihat Rp93.450 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Fashion Muslim",
+      "toko": "NAGITASYA.OFFICIAL",
+      "nama_halaman_produk": "Mukena Dewasa Gracella Pull Bordir BungaTeratai Elegan dan Mewah",
+      "deskripsi": "Mukena dewasa Gracella pull bordir bunga teratai, elegan dan mewah untuk ibadah.",
+      "tags": [
+        "mukena dewasa",
+        "mukena bordir",
+        "mukena gracella",
+        "mukena mewah"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/mukena-dewasa-gracella-pull-bordir-bunga-teratai/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mukena-dewasa-gracella-pull-bordir-bunga-teratai/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-dewasa-gracella-pull-bordir-bunga-teratai.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-dewasa-gracella-pull-bordir-bunga-teratai.jpg",
+      "link": "https://s.shopee.co.id/8VBTQvoomr",
+      "tautan_afiliat": "https://s.shopee.co.id/8VBTQvoomr",
+      "harga": "Rp93.450",
+      "price_text": "Rp93.450",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "gamis-wanita-brokat-premium-motif-bunga-elegan",
+      "nama": "Gamis Wanita Brokat Premium Motif Bunga Elegan Outer Muslim Modern",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-wanita-brokat-premium-motif-bunga-elegan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-wanita-brokat-premium-motif-bunga-elegan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8AYd2Kh1N8"
+      ],
+      "harga_dari": "Rp144.142",
+      "price_status": "harga terlihat Rp144.142 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Fashion Muslim",
+      "toko": "SIYLA FESYEN & BAGS",
+      "nama_halaman_produk": "Gamis Wanita Brokat Premium Motif Bunga Elegan | Outer Gamis Muslim Modern kekinian | Dress Lebaran Kondangan",
+      "deskripsi": "Gamis wanita brokat premium motif bunga elegan dengan outer gamis muslim modern kekinian, dress lebaran dan kondangan.",
+      "tags": [
+        "gamis brokat",
+        "gamis lebaran",
+        "dress kondangan",
+        "outer gamis"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/gamis-wanita-brokat-premium-motif-bunga-elegan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/gamis-wanita-brokat-premium-motif-bunga-elegan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-wanita-brokat-premium-motif-bunga-elegan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-wanita-brokat-premium-motif-bunga-elegan.jpg",
+      "link": "https://s.shopee.co.id/8AYd2Kh1N8",
+      "tautan_afiliat": "https://s.shopee.co.id/8AYd2Kh1N8",
+      "harga": "Rp144.142",
+      "price_text": "Rp144.142",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "nastar-classic-selai-homemade-tuffero",
+      "nama": "Nastar Classic Selai Homemade By Tuffero",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nastar-classic-selai-homemade-tuffero.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nastar-classic-selai-homemade-tuffero.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/LplhxItTj"
+      ],
+      "harga_dari": "Rp145.000",
+      "price_status": "harga terlihat Rp145.000 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Makanan & Minuman",
+      "toko": "Macaron Tuffero",
+      "nama_halaman_produk": "Nastar Classic Selai Homemade By Tuffero",
+      "deskripsi": "Nastar classic dengan selai homemade by Tuffero, kue kering nastar premium.",
+      "tags": [
+        "nastar",
+        "kue kering",
+        "nastar homemade",
+        "tuffero"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/nastar-classic-selai-homemade-tuffero/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/nastar-classic-selai-homemade-tuffero/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nastar-classic-selai-homemade-tuffero.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nastar-classic-selai-homemade-tuffero.jpg",
+      "link": "https://s.shopee.co.id/LplhxItTj",
+      "tautan_afiliat": "https://s.shopee.co.id/LplhxItTj",
+      "harga": "Rp145.000",
+      "price_text": "Rp145.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "ambi-dress-jeans-wanita-premium-quality",
+      "nama": "Ambi Dress Jeans Wanita Premium Quality",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ambi-dress-jeans-wanita-premium-quality.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ambi-dress-jeans-wanita-premium-quality.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/LplhwinoR"
+      ],
+      "harga_dari": "Rp199.000",
+      "price_status": "harga terlihat Rp199.000 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Busana",
+      "toko": "Arka fashionable",
+      "nama_halaman_produk": "ambi dres jeans wanita premium quality",
+      "deskripsi": "Dress jeans wanita Ambi premium quality, pakaian wanita kekinian.",
+      "tags": [
+        "dress jeans",
+        "dress wanita",
+        "jeans wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ambi-dress-jeans-wanita-premium-quality/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ambi-dress-jeans-wanita-premium-quality/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ambi-dress-jeans-wanita-premium-quality.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ambi-dress-jeans-wanita-premium-quality.jpg",
+      "link": "https://s.shopee.co.id/LplhwinoR",
+      "tautan_afiliat": "https://s.shopee.co.id/LplhwinoR",
+      "harga": "Rp199.000",
+      "price_text": "Rp199.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR"
+    },
+    {
+      "slug": "hanasui-basic-skincare-set-sunscreen-spf50",
+      "nama": "Hanasui Basic Skincare Set Sunscreen SPF 50 Moisturizer Cleanser",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-basic-skincare-set-sunscreen-spf50.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-basic-skincare-set-sunscreen-spf50.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7Ag5qlLKZn"
+      ],
+      "harga_dari": "Rp68.400",
+      "price_status": "harga terlihat Rp68.400 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "[VIRAL SKINCARE PEMULA] HANASUI Basic Skincare Set - Isi Sunscreen SPF 50 Moisturizer Cleanser Mencerahkan Melembapkan Glowing Merata Sehat Memperbaiki Skin Barrier Menutrisi Kulit Mengurangi Minyak Berlebih",
+      "deskripsi": "Paket skincare dasar Hanasui untuk pemula: sunscreen SPF 50, moisturizer, cleanser. Mencerahkan, melembapkan, memperbaiki skin barrier.",
+      "tags": [
+        "hanasui",
+        "skincare set",
+        "sunscreen spf 50",
+        "skincare pemula"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-basic-skincare-set-sunscreen-spf50/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-basic-skincare-set-sunscreen-spf50/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-basic-skincare-set-sunscreen-spf50.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-basic-skincare-set-sunscreen-spf50.jpg",
+      "link": "https://s.shopee.co.id/7Ag5qlLKZn",
+      "tautan_afiliat": "https://s.shopee.co.id/7Ag5qlLKZn",
+      "harga": "Rp68.400",
+      "price_text": "Rp68.400",
       "sumber": "Shopee",
       "mata_uang": "IDR"
     }
