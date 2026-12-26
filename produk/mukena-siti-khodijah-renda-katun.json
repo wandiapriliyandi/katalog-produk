@@ -34,5 +34,83 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah.jpg"
   ],
   "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
-  "url": "produk/mukena-siti-khodijah-renda-katun/"
+  "url": "produk/mukena-siti-khodijah-renda-katun/",
+  "varian": [
+    {
+      "nama": "Putih",
+      "warna": "Putih",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-putih.jpg"
+    },
+    {
+      "nama": "Hitam",
+      "warna": "Hitam",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-hitam.jpg"
+    },
+    {
+      "nama": "Maroon",
+      "warna": "Maroon",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-maroon.jpg"
+    },
+    {
+      "nama": "Sage",
+      "warna": "Sage",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-sage.jpg"
+    },
+    {
+      "nama": "Wardah",
+      "warna": "Wardah",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-wardah.jpg"
+    },
+    {
+      "nama": "Abu",
+      "warna": "Abu",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-abu.jpg"
+    },
+    {
+      "nama": "Dusty pink",
+      "warna": "Dusty pink",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-dusty-pink.jpg"
+    },
+    {
+      "nama": "mahogany",
+      "warna": "mahogany",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-mahogany.jpg"
+    },
+    {
+      "nama": "navy",
+      "warna": "navy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-navy.jpg"
+    },
+    {
+      "nama": "Army",
+      "warna": "Army",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-army.jpg"
+    },
+    {
+      "nama": "Putihh",
+      "warna": "Putihh",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-putihh.jpg"
+    },
+    {
+      "nama": "Lavender",
+      "warna": "Lavender",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-lavender.jpg"
+    },
+    {
+      "nama": "Coksu",
+      "warna": "Coksu",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-coksu.jpg"
+    },
+    {
+      "nama": "KH. Renda Random",
+      "warna": "KH. Renda Random",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-kh-renda-random.jpg"
+    },
+    {
+      "nama": "hijau botol",
+      "warna": "hijau botol",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-hijau-botol.jpg"
+    }
+  ],
+  "varian_dicek": "2026-12-26"
 }

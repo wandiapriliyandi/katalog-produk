@@ -34,5 +34,62 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati.jpg"
   ],
   "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
-  "url": "produk/mukena-melati-rayon-bordir-renda-jumbo/"
+  "url": "produk/mukena-melati-rayon-bordir-renda-jumbo/",
+  "varian": [
+    {
+      "nama": "Abu",
+      "warna": "Abu",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-abu.jpg"
+    },
+    {
+      "nama": "Hitam",
+      "warna": "Hitam",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-hitam.jpg"
+    },
+    {
+      "nama": "Hijau botol",
+      "warna": "Hijau botol",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-hijau-botol.jpg"
+    },
+    {
+      "nama": "Navy",
+      "warna": "Navy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-navy.jpg"
+    },
+    {
+      "nama": "Putih",
+      "warna": "Putih",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-putih.jpg"
+    },
+    {
+      "nama": "Lavender",
+      "warna": "Lavender",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-lavender.jpg"
+    },
+    {
+      "nama": "Coklat",
+      "warna": "Coklat",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-coklat.jpg"
+    },
+    {
+      "nama": "Hijau semen",
+      "warna": "Hijau semen",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-hijau-semen.jpg"
+    },
+    {
+      "nama": "Maron",
+      "warna": "Maron",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-maron.jpg"
+    },
+    {
+      "nama": "Putih katun renda",
+      "warna": "Putih katun renda",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-putih-katun-renda.jpg"
+    },
+    {
+      "nama": "Jumbo",
+      "kelompok": "Ukuran"
+    }
+  ],
+  "varian_dicek": "2026-12-26"
 }

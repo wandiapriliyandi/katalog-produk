@@ -1,38 +1,175 @@
 {
- "nama": "Sarung Bordir Pintu Aceh Motif Timbul",
- "slug": "sarung-bordir-pintu-aceh-motif-timbul",
- "kategori": "Fashion Muslim",
- "harga": "mulai Rp139.518",
- "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg",
- "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg",
- "link": "https://s.shopee.co.id/1CEZ4Ls1q",
- "tautan_afiliat": "https://s.shopee.co.id/1CEZ4Ls1q",
- "halaman": "https://katalog-wandi.pages.dev/produk/sarung-bordir-pintu-aceh-motif-timbul/",
- "last_checked": "2026-12-15",
- "sumber": "Shopee",
- "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg",
- "mata_uang": "IDR",
- "harga_angka": 139518,
- "catatan_kurasi": "Harga kartu produk Threads 15 Des 2026: Rp139.518-Rp170 ribu lebih, ujung atas terpotong kartu; rating visual 4,5 bintang dari 628 penilaian (label penilaian terpotong kartu). Nama toko dan jumlah terjual tidak tampil di kartu.",
- "price_text": "mulai Rp139.518",
- "price_status": "harga kartu produk Threads 15 Des 2026 (Rp139.518-Rp170 ribu lebih, ujung atas terpotong kartu), bisa berubah",
- "tautan": [
-  "https://s.shopee.co.id/1CEZ4Ls1q"
- ],
- "deskripsi": "Sarung Bordir Pintu Aceh Motif Timbul.",
- "tags": [
-  "sarung",
-  "bordir",
-  "pintu",
-  "aceh",
-  "motif"
- ],
- "toko": "Shopee (nama toko tidak tampil saat dicek)",
- "nama_halaman_produk": "Wadimor - Sarung Bordir Pintu Aceh Motif Timbul Premium",
- "harga_dari": "mulai Rp139.518",
- "galeri": [
-  "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg"
- ],
- "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada; harga+rating dicek kartu produk Threads 15 Des 2026",
- "url": "produk/sarung-bordir-pintu-aceh-motif-timbul/"
+  "nama": "Sarung Bordir Pintu Aceh Motif Timbul",
+  "slug": "sarung-bordir-pintu-aceh-motif-timbul",
+  "kategori": "Fashion Muslim",
+  "harga": "mulai Rp139.518",
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg",
+  "link": "https://s.shopee.co.id/1CEZ4Ls1q",
+  "tautan_afiliat": "https://s.shopee.co.id/1CEZ4Ls1q",
+  "halaman": "https://katalog-wandi.pages.dev/produk/sarung-bordir-pintu-aceh-motif-timbul/",
+  "last_checked": "2026-12-15",
+  "sumber": "Shopee",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg",
+  "mata_uang": "IDR",
+  "harga_angka": 139518,
+  "catatan_kurasi": "Harga kartu produk Threads 15 Des 2026: Rp139.518-Rp170 ribu lebih, ujung atas terpotong kartu; rating visual 4,5 bintang dari 628 penilaian (label penilaian terpotong kartu). Nama toko dan jumlah terjual tidak tampil di kartu.",
+  "price_text": "mulai Rp139.518",
+  "price_status": "harga kartu produk Threads 15 Des 2026 (Rp139.518-Rp170 ribu lebih, ujung atas terpotong kartu), bisa berubah",
+  "tautan": [
+    "https://s.shopee.co.id/1CEZ4Ls1q"
+  ],
+  "deskripsi": "Sarung Bordir Pintu Aceh Motif Timbul.",
+  "tags": [
+    "sarung",
+    "bordir",
+    "pintu",
+    "aceh",
+    "motif"
+  ],
+  "toko": "Shopee (nama toko tidak tampil saat dicek)",
+  "nama_halaman_produk": "Wadimor - Sarung Bordir Pintu Aceh Motif Timbul Premium",
+  "harga_dari": "mulai Rp139.518",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung.jpg"
+  ],
+  "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada; harga+rating dicek kartu produk Threads 15 Des 2026",
+  "url": "produk/sarung-bordir-pintu-aceh-motif-timbul/",
+  "varian": [
+    {
+      "nama": "HITAM BORDIR PUTIH",
+      "warna": "HITAM BORDIR PUTIH"
+    },
+    {
+      "nama": "HITAM BORDIR GOLD",
+      "warna": "HITAM BORDIR GOLD",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-hitam-bordir-gold.jpg"
+    },
+    {
+      "nama": "ABU BORDIR PUTIH",
+      "warna": "ABU BORDIR PUTIH",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-abu-bordir-putih.jpg"
+    },
+    {
+      "nama": "COKSU BORDIR PUTIH",
+      "warna": "COKSU BORDIR PUTIH",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-coksu-bordir-putih.jpg"
+    },
+    {
+      "nama": "COKSU BORDIR HITAM",
+      "warna": "COKSU BORDIR HITAM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-coksu-bordir-hitam.jpg"
+    },
+    {
+      "nama": "WHP 008",
+      "warna": "WHP 008",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-whp-008.jpg"
+    },
+    {
+      "nama": "WHG 008",
+      "warna": "WHG 008",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-whg-008.jpg"
+    },
+    {
+      "nama": "WNP 008",
+      "warna": "WNP 008",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wnp-008.jpg"
+    },
+    {
+      "nama": "WMP 008",
+      "warna": "WMP 008",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wmp-008.jpg"
+    },
+    {
+      "nama": "WAP 008",
+      "warna": "WAP 008",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wap-008.jpg"
+    },
+    {
+      "nama": "WCP 008",
+      "warna": "WCP 008",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wcp-008.jpg"
+    },
+    {
+      "nama": "WCH 008",
+      "warna": "WCH 008",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wch-008.jpg"
+    },
+    {
+      "nama": "WPH 008",
+      "warna": "WPH 008",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wph-008.jpg"
+    },
+    {
+      "nama": "Army 008",
+      "warna": "Army 008",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-army-008.jpg"
+    },
+    {
+      "nama": "MAROON 001",
+      "warna": "MAROON 001",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-maroon-001.jpg"
+    },
+    {
+      "nama": "ARMY 001",
+      "warna": "ARMY 001",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-army-001.jpg"
+    },
+    {
+      "nama": "NAVY 001",
+      "warna": "NAVY 001",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-navy-001.jpg"
+    },
+    {
+      "nama": "HG NEW 01",
+      "warna": "HG NEW 01",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-hg-new-01.jpg"
+    },
+    {
+      "nama": "HP NEW 01",
+      "warna": "HP NEW 01",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-hp-new-01.jpg"
+    },
+    {
+      "nama": "Kaffah pasundan",
+      "warna": "Kaffah pasundan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-pasundan.jpg"
+    },
+    {
+      "nama": "Kaffah T lampung",
+      "warna": "Kaffah T lampung",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-t-lampung.jpg"
+    },
+    {
+      "nama": "Kaffah 015 Putih",
+      "warna": "Kaffah 015 Putih",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-015-putih.jpg"
+    },
+    {
+      "nama": "Kaffah 015 Gold",
+      "warna": "Kaffah 015 Gold",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-015-gold.jpg"
+    },
+    {
+      "nama": "Kaffah 015 coksu",
+      "warna": "Kaffah 015 coksu",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-015-coksu.jpg"
+    },
+    {
+      "nama": "kaffah 015 putih BH",
+      "warna": "kaffah 015 putih BH",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-015-putih-bh.jpg"
+    },
+    {
+      "nama": "Kaffah Putih Gold",
+      "warna": "Kaffah Putih Gold",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-putih-gold.jpg"
+    },
+    {
+      "nama": "Kaffah Putih Tosca",
+      "warna": "Kaffah Putih Tosca",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-putih-tosca.jpg"
+    }
+  ],
+  "varian_dicek": "2026-12-26"
 }

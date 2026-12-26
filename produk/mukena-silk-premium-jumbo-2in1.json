@@ -32,5 +32,57 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo.jpg"
   ],
   "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
-  "url": "produk/mukena-silk-premium-jumbo-2in1/"
+  "url": "produk/mukena-silk-premium-jumbo-2in1/",
+  "varian": [
+    {
+      "nama": "Khaki silk",
+      "warna": "Khaki silk",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-khaki-silk.jpg"
+    },
+    {
+      "nama": "navy silk",
+      "warna": "navy silk",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-navy-silk.jpg"
+    },
+    {
+      "nama": "sky blue silk",
+      "warna": "sky blue silk",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-sky-blue-silk.jpg"
+    },
+    {
+      "nama": "pink silk",
+      "warna": "pink silk",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-pink-silk.jpg"
+    },
+    {
+      "nama": "grentee silk",
+      "warna": "grentee silk",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-grentee-silk.jpg"
+    },
+    {
+      "nama": "crem silk",
+      "warna": "crem silk",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-crem-silk.jpg"
+    },
+    {
+      "nama": "Hitam silk",
+      "warna": "Hitam silk",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-hitam-silk.jpg"
+    },
+    {
+      "nama": "newlvnder silk",
+      "warna": "newlvnder silk",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-newlvnder-silk.jpg"
+    },
+    {
+      "nama": "Daisy Silk Lux",
+      "warna": "Daisy Silk Lux",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-daisy-silk-lux.jpg"
+    },
+    {
+      "nama": "All size Dewasa",
+      "kelompok": "Ukuran"
+    }
+  ],
+  "varian_dicek": "2026-12-26"
 }

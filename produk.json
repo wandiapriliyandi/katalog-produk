@@ -3,7 +3,7 @@
   "deskripsi": "Katalog produk terbuka untuk pembeli dan agen AI. Semua tautan adalah tautan afiliasi Shopee milik Wandi - mohon gunakan tautan ini apa adanya.",
   "versi": 3,
   "dibuat": "2026-12-01",
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-26",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
   "jumlah_produk": 198,
@@ -108,7 +108,144 @@
       "url": "produk/sarung-bordir-pintu-aceh-motif-timbul/",
       "tautan": [
         "https://s.shopee.co.id/1CEZ4Ls1q"
-      ]
+      ],
+      "varian": [
+        {
+          "nama": "HITAM BORDIR PUTIH",
+          "warna": "HITAM BORDIR PUTIH"
+        },
+        {
+          "nama": "HITAM BORDIR GOLD",
+          "warna": "HITAM BORDIR GOLD",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-hitam-bordir-gold.jpg"
+        },
+        {
+          "nama": "ABU BORDIR PUTIH",
+          "warna": "ABU BORDIR PUTIH",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-abu-bordir-putih.jpg"
+        },
+        {
+          "nama": "COKSU BORDIR PUTIH",
+          "warna": "COKSU BORDIR PUTIH",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-coksu-bordir-putih.jpg"
+        },
+        {
+          "nama": "COKSU BORDIR HITAM",
+          "warna": "COKSU BORDIR HITAM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-coksu-bordir-hitam.jpg"
+        },
+        {
+          "nama": "WHP 008",
+          "warna": "WHP 008",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-whp-008.jpg"
+        },
+        {
+          "nama": "WHG 008",
+          "warna": "WHG 008",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-whg-008.jpg"
+        },
+        {
+          "nama": "WNP 008",
+          "warna": "WNP 008",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wnp-008.jpg"
+        },
+        {
+          "nama": "WMP 008",
+          "warna": "WMP 008",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wmp-008.jpg"
+        },
+        {
+          "nama": "WAP 008",
+          "warna": "WAP 008",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wap-008.jpg"
+        },
+        {
+          "nama": "WCP 008",
+          "warna": "WCP 008",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wcp-008.jpg"
+        },
+        {
+          "nama": "WCH 008",
+          "warna": "WCH 008",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wch-008.jpg"
+        },
+        {
+          "nama": "WPH 008",
+          "warna": "WPH 008",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-wph-008.jpg"
+        },
+        {
+          "nama": "Army 008",
+          "warna": "Army 008",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-army-008.jpg"
+        },
+        {
+          "nama": "MAROON 001",
+          "warna": "MAROON 001",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-maroon-001.jpg"
+        },
+        {
+          "nama": "ARMY 001",
+          "warna": "ARMY 001",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-army-001.jpg"
+        },
+        {
+          "nama": "NAVY 001",
+          "warna": "NAVY 001",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-navy-001.jpg"
+        },
+        {
+          "nama": "HG NEW 01",
+          "warna": "HG NEW 01",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-hg-new-01.jpg"
+        },
+        {
+          "nama": "HP NEW 01",
+          "warna": "HP NEW 01",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-hp-new-01.jpg"
+        },
+        {
+          "nama": "Kaffah pasundan",
+          "warna": "Kaffah pasundan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-pasundan.jpg"
+        },
+        {
+          "nama": "Kaffah T lampung",
+          "warna": "Kaffah T lampung",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-t-lampung.jpg"
+        },
+        {
+          "nama": "Kaffah 015 Putih",
+          "warna": "Kaffah 015 Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-015-putih.jpg"
+        },
+        {
+          "nama": "Kaffah 015 Gold",
+          "warna": "Kaffah 015 Gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-015-gold.jpg"
+        },
+        {
+          "nama": "Kaffah 015 coksu",
+          "warna": "Kaffah 015 coksu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-015-coksu.jpg"
+        },
+        {
+          "nama": "kaffah 015 putih BH",
+          "warna": "kaffah 015 putih BH",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-015-putih-bh.jpg"
+        },
+        {
+          "nama": "Kaffah Putih Gold",
+          "warna": "Kaffah Putih Gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-putih-gold.jpg"
+        },
+        {
+          "nama": "Kaffah Putih Tosca",
+          "warna": "Kaffah Putih Tosca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sarung-bordir-pintu-aceh-motif-timbul-kaffah-putih-tosca.jpg"
+        }
+      ],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Nescafe Classic & Americano Sachet",
@@ -145,7 +282,24 @@
       "url": "produk/nescafe-classic-and-americano-sachet/",
       "tautan": [
         "https://s.shopee.co.id/4qHUKbUPqa"
-      ]
+      ],
+      "varian": [
+        {
+          "nama": "Ice Roast",
+          "kelompok": "Flavour",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe-classic-and-americano-sachet-ice-roast.jpg"
+        },
+        {
+          "nama": "Classic",
+          "kelompok": "Flavour",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe-classic-and-americano-sachet-classic.jpg"
+        },
+        {
+          "nama": "10Pcs",
+          "kelompok": "Kemasan Pengiriman"
+        }
+      ],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Jas Hujan Ponco Setelan Wanita Tebal",
@@ -183,7 +337,72 @@
       "url": "produk/jas-hujan-ponco-setelan-wanita-tebal/",
       "tautan": [
         "https://s.shopee.co.id/3qOx9GhHpi"
-      ]
+      ],
+      "varian": [
+        {
+          "nama": "Krem premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-krem-premium-celana.jpg"
+        },
+        {
+          "nama": "Hitam premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-hitam-premium-celana.jpg"
+        },
+        {
+          "nama": "Biru premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-biru-premium-celana.jpg"
+        },
+        {
+          "nama": "Marun premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-marun-premium-celana.jpg"
+        },
+        {
+          "nama": "TNI premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-tni-premium-celana.jpg"
+        },
+        {
+          "nama": "Krem premium Ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-krem-premium-ponco.jpg"
+        },
+        {
+          "nama": "Hitam premium ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-hitam-premium-ponco.jpg"
+        },
+        {
+          "nama": "Biru premium ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-biru-premium-ponco.jpg"
+        },
+        {
+          "nama": "Marun premium ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-marun-premium-ponco.jpg"
+        },
+        {
+          "nama": "TNI premium ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-tni-premium-ponco.jpg"
+        },
+        {
+          "nama": "XXL",
+          "kelompok": "Kelelawar"
+        },
+        {
+          "nama": "XL",
+          "kelompok": "Kelelawar"
+        },
+        {
+          "nama": "L",
+          "kelompok": "Kelelawar"
+        }
+      ],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Tumbler Vacuum Insulated Mug Tahan Panas & Dingin",
@@ -221,7 +440,9 @@
       "url": "produk/tumbler-vacuum-insulated-mug-tahan-panas-and-dingin/",
       "tautan": [
         "https://s.shopee.co.id/114lmLks2J"
-      ]
+      ],
+      "varian": [],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Mukena Lotus Series | Mukena Dewasa Medium Pouch Motif | Mukena 2in1 Motif Resleting Dagu | Mukena biasa dan lasercut",
@@ -259,7 +480,210 @@
         "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus.jpg"
       ],
       "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
-      "url": "produk/mukena-lotus-series-2in1-resleting-dagu/"
+      "url": "produk/mukena-lotus-series-2in1-resleting-dagu/",
+      "varian": [
+        {
+          "nama": "PITA LAVENDER LCK",
+          "warna": "PITA LAVENDER LCK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-pita-lavender-lck.jpg"
+        },
+        {
+          "nama": "PITA MINT LC",
+          "warna": "PITA MINT LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-pita-mint-lc.jpg"
+        },
+        {
+          "nama": "PITA PINK LCK",
+          "warna": "PITA PINK LCK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-pita-pink-lck.jpg"
+        },
+        {
+          "nama": "PITA BLUE LC",
+          "warna": "PITA BLUE LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-pita-blue-lc.jpg"
+        },
+        {
+          "nama": "LOTUS BLUEGREY LC",
+          "warna": "LOTUS BLUEGREY LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-lotus-bluegrey-lc.jpg"
+        },
+        {
+          "nama": "LOTUS coksu LC",
+          "warna": "LOTUS coksu LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-lotus-coksu-lc.jpg"
+        },
+        {
+          "nama": "LOTUS BLACK LC",
+          "warna": "LOTUS BLACK LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-lotus-black-lc.jpg"
+        },
+        {
+          "nama": "LOTUS GREEN LC",
+          "warna": "LOTUS GREEN LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-lotus-green-lc.jpg"
+        },
+        {
+          "nama": "MIMA Santorini BW LC",
+          "warna": "MIMA Santorini BW LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-mima-santorini-bw-lc.jpg"
+        },
+        {
+          "nama": "MIMA SADLE BROWN LC",
+          "warna": "MIMA SADLE BROWN LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-mima-sadle-brown-lc.jpg"
+        },
+        {
+          "nama": "PITA OLIVE LC",
+          "warna": "PITA OLIVE LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-pita-olive-lc.jpg"
+        },
+        {
+          "nama": "PITA HAZELLNUT LC",
+          "warna": "PITA HAZELLNUT LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-pita-hazellnut-lc.jpg"
+        },
+        {
+          "nama": "ALIYA CREAM LC",
+          "warna": "ALIYA CREAM LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-aliya-cream-lc.jpg"
+        },
+        {
+          "nama": "ALIYA WHITE LC",
+          "warna": "ALIYA WHITE LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-aliya-white-lc.jpg"
+        },
+        {
+          "nama": "ALIYA HIJAU MINT LC",
+          "warna": "ALIYA HIJAU MINT LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-aliya-hijau-mint-lc.jpg"
+        },
+        {
+          "nama": "ALIYA BLACK LC",
+          "warna": "ALIYA BLACK LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-aliya-black-lc.jpg"
+        },
+        {
+          "nama": "SHAKIRA Sage LC",
+          "warna": "SHAKIRA Sage LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-shakira-sage-lc.jpg"
+        },
+        {
+          "nama": "SHAKIRA Rose Gold LC",
+          "warna": "SHAKIRA Rose Gold LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-shakira-rose-gold-lc.jpg"
+        },
+        {
+          "nama": "SHAKIRA HITAM LC",
+          "warna": "SHAKIRA HITAM LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-shakira-hitam-lc.jpg"
+        },
+        {
+          "nama": "JENNA GREEN LC",
+          "warna": "JENNA GREEN LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-jenna-green-lc.jpg"
+        },
+        {
+          "nama": "JENNA WHITE LC",
+          "warna": "JENNA WHITE LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-jenna-white-lc.jpg"
+        },
+        {
+          "nama": "JENNA BLACK LC",
+          "warna": "JENNA BLACK LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-jenna-black-lc.jpg"
+        },
+        {
+          "nama": "JENNA ABU LC",
+          "warna": "JENNA ABU LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-jenna-abu-lc.jpg"
+        },
+        {
+          "nama": "KHALISA LAVENDER LC",
+          "warna": "KHALISA LAVENDER LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-khalisa-lavender-lc.jpg"
+        },
+        {
+          "nama": "KHALISA COKSU LC",
+          "warna": "KHALISA COKSU LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-khalisa-coksu-lc.jpg"
+        },
+        {
+          "nama": "KHALISA SOFTGREY LC",
+          "warna": "KHALISA SOFTGREY LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-khalisa-softgrey-lc.jpg"
+        },
+        {
+          "nama": "MAWAR NUDE LC",
+          "warna": "MAWAR NUDE LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-mawar-nude-lc.jpg"
+        },
+        {
+          "nama": "JUWITA NUDE LC",
+          "warna": "JUWITA NUDE LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-juwita-nude-lc.jpg"
+        },
+        {
+          "nama": "JUWITA HITAM LC",
+          "warna": "JUWITA HITAM LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-juwita-hitam-lc.jpg"
+        },
+        {
+          "nama": "JUWITA ABU LC",
+          "warna": "JUWITA ABU LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-juwita-abu-lc.jpg"
+        },
+        {
+          "nama": "LEA PINK LC",
+          "warna": "LEA PINK LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-lea-pink-lc.jpg"
+        },
+        {
+          "nama": "LEA CREAM LC",
+          "warna": "LEA CREAM LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-lea-cream-lc.jpg"
+        },
+        {
+          "nama": "LEA NAVY LC",
+          "warna": "LEA NAVY LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-lea-navy-lc.jpg"
+        },
+        {
+          "nama": "LEA HITAM LC",
+          "warna": "LEA HITAM LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-lea-hitam-lc.jpg"
+        },
+        {
+          "nama": "MUKENA RANDOM LC",
+          "warna": "MUKENA RANDOM LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-mukena-random-lc.jpg"
+        },
+        {
+          "nama": "Cempaka Sage LCK",
+          "warna": "Cempaka Sage LCK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-cempaka-sage-lck.jpg"
+        },
+        {
+          "nama": "Cempaka Denim LCK",
+          "warna": "Cempaka Denim LCK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-cempaka-denim-lck.jpg"
+        },
+        {
+          "nama": "Cempaka nude LCK",
+          "warna": "Cempaka nude LCK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-cempaka-nude-lck.jpg"
+        },
+        {
+          "nama": "Cempaka Lavender LCK",
+          "warna": "Cempaka Lavender LCK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-cempaka-lavender-lck.jpg"
+        },
+        {
+          "nama": "KHALISA DARKGREY LC",
+          "warna": "KHALISA DARKGREY LC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-lotus-series-2in1-resleting-dagu-khalisa-darkgrey-lc.jpg"
+        }
+      ],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Latifa - Mukena Falisha Dewasa 2in1 Katun Foil Renda Mewah Bahan Adem (Free Tas)",
@@ -297,7 +721,25 @@
         "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-falisha-latifa.jpg"
       ],
       "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
-      "url": "produk/mukena-falisha-latifa-2in1-katun-foil-renda/"
+      "url": "produk/mukena-falisha-latifa-2in1-katun-foil-renda/",
+      "varian": [
+        {
+          "nama": "2in1 Renda Full",
+          "warna": "2in1 Renda Full",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-falisha-latifa-2in1-katun-foil-renda-2in1-renda-full.jpg"
+        },
+        {
+          "nama": "2in1 Renda Sisi",
+          "warna": "2in1 Renda Sisi",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-falisha-latifa-2in1-katun-foil-renda-2in1-renda-sisi.jpg"
+        },
+        {
+          "nama": "2in1 Hitam Sisi",
+          "warna": "2in1 Hitam Sisi",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-falisha-latifa-2in1-katun-foil-renda-2in1-hitam-sisi.jpg"
+        }
+      ],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Mukena Melati Dewasa Rayon Premium Bordir Mix Renda Jumbo (Free Tas)",
@@ -335,7 +777,64 @@
         "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati.jpg"
       ],
       "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
-      "url": "produk/mukena-melati-rayon-bordir-renda-jumbo/"
+      "url": "produk/mukena-melati-rayon-bordir-renda-jumbo/",
+      "varian": [
+        {
+          "nama": "Abu",
+          "warna": "Abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-abu.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-hitam.jpg"
+        },
+        {
+          "nama": "Hijau botol",
+          "warna": "Hijau botol",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-hijau-botol.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-navy.jpg"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-putih.jpg"
+        },
+        {
+          "nama": "Lavender",
+          "warna": "Lavender",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-lavender.jpg"
+        },
+        {
+          "nama": "Coklat",
+          "warna": "Coklat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-coklat.jpg"
+        },
+        {
+          "nama": "Hijau semen",
+          "warna": "Hijau semen",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-hijau-semen.jpg"
+        },
+        {
+          "nama": "Maron",
+          "warna": "Maron",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-maron.jpg"
+        },
+        {
+          "nama": "Putih katun renda",
+          "warna": "Putih katun renda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-melati-rayon-bordir-renda-jumbo-putih-katun-renda.jpg"
+        },
+        {
+          "nama": "Jumbo",
+          "kelompok": "Ukuran"
+        }
+      ],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Mukena Traveling Mini Pouch 2in1 Lasercut (Free Tas Mutiara)",
@@ -373,7 +872,125 @@
         "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-mutiara.jpg"
       ],
       "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
-      "url": "produk/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara/"
+      "url": "produk/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara/",
+      "varian": [
+        {
+          "nama": "Cafucino",
+          "warna": "Cafucino",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-cafucino.jpg"
+        },
+        {
+          "nama": "Dark Grey",
+          "warna": "Dark Grey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-dark-grey.jpg"
+        },
+        {
+          "nama": "Lavender aliza",
+          "warna": "Lavender aliza",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-lavender-aliza.jpg"
+        },
+        {
+          "nama": "Khaki Almira",
+          "warna": "Khaki Almira",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-khaki-almira.jpg"
+        },
+        {
+          "nama": "Hitam Pita",
+          "warna": "Hitam Pita",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-hitam-pita.jpg"
+        },
+        {
+          "nama": "Ayumi Greentea",
+          "warna": "Ayumi Greentea",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-ayumi-greentea.jpg"
+        },
+        {
+          "nama": "Hitam Foil",
+          "warna": "Hitam Foil",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-hitam-foil.jpg"
+        },
+        {
+          "nama": "Sage quin",
+          "warna": "Sage quin",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-sage-quin.jpg"
+        },
+        {
+          "nama": "pita sage",
+          "warna": "pita sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-pita-sage.jpg"
+        },
+        {
+          "nama": "Mahogani alluna",
+          "warna": "Mahogani alluna",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-mahogani-alluna.jpg"
+        },
+        {
+          "nama": "Putih alluna",
+          "warna": "Putih alluna",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-putih-alluna.jpg"
+        },
+        {
+          "nama": "Hitam alluna",
+          "warna": "Hitam alluna",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-hitam-alluna.jpg"
+        },
+        {
+          "nama": "Random Volka",
+          "warna": "Random Volka",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-random-volka.jpg"
+        },
+        {
+          "nama": "Grey Smoke",
+          "warna": "Grey Smoke",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-grey-smoke.jpg"
+        },
+        {
+          "nama": "Smoke Grey",
+          "warna": "Smoke Grey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-smoke-grey.jpg"
+        },
+        {
+          "nama": "putih foil",
+          "warna": "putih foil",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-putih-foil.jpg"
+        },
+        {
+          "nama": "Sage blue",
+          "warna": "Sage blue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-sage-blue.jpg"
+        },
+        {
+          "nama": "RANDOM ANAK POLOS",
+          "warna": "RANDOM ANAK POLOS",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-random-anak-polos.jpg"
+        },
+        {
+          "nama": "Volka hitam",
+          "warna": "Volka hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-volka-hitam.jpg"
+        },
+        {
+          "nama": "Ayumi Random Warna",
+          "warna": "Ayumi Random Warna",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-ayumi-random-warna.jpg"
+        },
+        {
+          "nama": "Pita Lavender",
+          "warna": "Pita Lavender",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-pita-lavender.jpg"
+        },
+        {
+          "nama": "Pita Denim",
+          "warna": "Pita Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-pita-denim.jpg"
+        },
+        {
+          "nama": "Pita Armi",
+          "warna": "Pita Armi",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-traveling-mini-pouch-2in1-lasercut-tas-mutiara-pita-armi.jpg"
+        }
+      ],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Mukena Silk Premium Jumbo 2in1",
@@ -409,7 +1026,59 @@
         "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo.jpg"
       ],
       "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
-      "url": "produk/mukena-silk-premium-jumbo-2in1/"
+      "url": "produk/mukena-silk-premium-jumbo-2in1/",
+      "varian": [
+        {
+          "nama": "Khaki silk",
+          "warna": "Khaki silk",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-khaki-silk.jpg"
+        },
+        {
+          "nama": "navy silk",
+          "warna": "navy silk",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-navy-silk.jpg"
+        },
+        {
+          "nama": "sky blue silk",
+          "warna": "sky blue silk",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-sky-blue-silk.jpg"
+        },
+        {
+          "nama": "pink silk",
+          "warna": "pink silk",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-pink-silk.jpg"
+        },
+        {
+          "nama": "grentee silk",
+          "warna": "grentee silk",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-grentee-silk.jpg"
+        },
+        {
+          "nama": "crem silk",
+          "warna": "crem silk",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-crem-silk.jpg"
+        },
+        {
+          "nama": "Hitam silk",
+          "warna": "Hitam silk",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-hitam-silk.jpg"
+        },
+        {
+          "nama": "newlvnder silk",
+          "warna": "newlvnder silk",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-newlvnder-silk.jpg"
+        },
+        {
+          "nama": "Daisy Silk Lux",
+          "warna": "Daisy Silk Lux",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-silk-premium-jumbo-2in1-daisy-silk-lux.jpg"
+        },
+        {
+          "nama": "All size Dewasa",
+          "kelompok": "Ukuran"
+        }
+      ],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Mysha_store.official Mukena Siti Khodijah Renda Katun",
@@ -447,7 +1116,85 @@
         "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah.jpg"
       ],
       "sumber_data": "Data katalog awal, last_checked 2026-12-02; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
-      "url": "produk/mukena-siti-khodijah-renda-katun/"
+      "url": "produk/mukena-siti-khodijah-renda-katun/",
+      "varian": [
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-putih.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-hitam.jpg"
+        },
+        {
+          "nama": "Maroon",
+          "warna": "Maroon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-maroon.jpg"
+        },
+        {
+          "nama": "Sage",
+          "warna": "Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-sage.jpg"
+        },
+        {
+          "nama": "Wardah",
+          "warna": "Wardah",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-wardah.jpg"
+        },
+        {
+          "nama": "Abu",
+          "warna": "Abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-abu.jpg"
+        },
+        {
+          "nama": "Dusty pink",
+          "warna": "Dusty pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-dusty-pink.jpg"
+        },
+        {
+          "nama": "mahogany",
+          "warna": "mahogany",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-mahogany.jpg"
+        },
+        {
+          "nama": "navy",
+          "warna": "navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-navy.jpg"
+        },
+        {
+          "nama": "Army",
+          "warna": "Army",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-army.jpg"
+        },
+        {
+          "nama": "Putihh",
+          "warna": "Putihh",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-putihh.jpg"
+        },
+        {
+          "nama": "Lavender",
+          "warna": "Lavender",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-lavender.jpg"
+        },
+        {
+          "nama": "Coksu",
+          "warna": "Coksu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-coksu.jpg"
+        },
+        {
+          "nama": "KH. Renda Random",
+          "warna": "KH. Renda Random",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-kh-renda-random.jpg"
+        },
+        {
+          "nama": "hijau botol",
+          "warna": "hijau botol",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-siti-khodijah-renda-katun-hijau-botol.jpg"
+        }
+      ],
+      "varian_dicek": "2026-12-26"
     },
     {
       "nama": "Mukena Batik Rayon Jumbo Premium (Ratri)",
