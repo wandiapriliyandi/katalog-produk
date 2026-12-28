@@ -1,8 +1,10 @@
 {
   "slug": "oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan",
   "nama": "Oseng Mercon Pedas Ceker Tanpa Tulang Siap Makan",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/A00PcBECH2"
   ],
@@ -20,16 +22,28 @@
     "ceker",
     "tanpa"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan/",
   "halaman": "https://katalog-wandi.pages.dev/produk/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg",
   "link": "https://s.shopee.co.id/A00PcBECH2",
   "tautan_afiliat": "https://s.shopee.co.id/A00PcBECH2",
   "harga": "Rp49.500",
   "price_text": "Rp49.500",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "PEDAS SEDANG",
+      "warna": "PEDAS SEDANG",
+      "gambar": ""
+    },
+    {
+      "nama": "PEDAS EXTRA",
+      "warna": "PEDAS EXTRA",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg"
+    }
+  ]
 }

@@ -1,8 +1,34 @@
 {
   "slug": "aurelia-dress-zalfa-outfit-gamis-rayon-polos",
   "nama": "Aurelia Dress Zalfa Outfit Gamis Rayon Polos",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-white.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-white.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-maroon.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-milo.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-softlilac.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-black.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-caramel.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-navy.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-armyy.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-denim.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-chocolate.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-mocca.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-mint.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-salmon.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-eggplant.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-cedar.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-nude.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-heather.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-maple-sugar.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-new-denim.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-ginger.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-cerulean-blue.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-rosewood.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-pickle.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-oatmeal.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-choco-mahogany.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/7KzeRFGyZ7"
   ],
@@ -20,16 +46,143 @@
     "outfit",
     "gamis"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/aurelia-dress-zalfa-outfit-gamis-rayon-polos/",
   "halaman": "https://katalog-wandi.pages.dev/produk/aurelia-dress-zalfa-outfit-gamis-rayon-polos/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-white.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-white.jpg",
   "link": "https://s.shopee.co.id/7KzeRFGyZ7",
   "tautan_afiliat": "https://s.shopee.co.id/7KzeRFGyZ7",
   "harga": "Rp178.324",
   "price_text": "Rp178.324",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "White",
+      "warna": "White",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-white.jpg"
+    },
+    {
+      "nama": "Maroon",
+      "warna": "Maroon",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-maroon.jpg"
+    },
+    {
+      "nama": "Milo",
+      "warna": "Milo",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-milo.jpg"
+    },
+    {
+      "nama": "Softlilac",
+      "warna": "Softlilac",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-softlilac.jpg"
+    },
+    {
+      "nama": "Black",
+      "warna": "Black",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-black.jpg"
+    },
+    {
+      "nama": "Caramel",
+      "warna": "Caramel",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-caramel.jpg"
+    },
+    {
+      "nama": "Navy",
+      "warna": "Navy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-navy.jpg"
+    },
+    {
+      "nama": "Armyy",
+      "warna": "Armyy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-armyy.jpg"
+    },
+    {
+      "nama": "Denim",
+      "warna": "Denim",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-denim.jpg"
+    },
+    {
+      "nama": "Chocolate",
+      "warna": "Chocolate",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-chocolate.jpg"
+    },
+    {
+      "nama": "Mocca",
+      "warna": "Mocca",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-mocca.jpg"
+    },
+    {
+      "nama": "Mint",
+      "warna": "Mint",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-mint.jpg"
+    },
+    {
+      "nama": "Salmon",
+      "warna": "Salmon",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-salmon.jpg"
+    },
+    {
+      "nama": "Eggplant",
+      "warna": "Eggplant",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-eggplant.jpg"
+    },
+    {
+      "nama": "Cedar",
+      "warna": "Cedar",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-cedar.jpg"
+    },
+    {
+      "nama": "Nude",
+      "warna": "Nude",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-nude.jpg"
+    },
+    {
+      "nama": "Heather",
+      "warna": "Heather",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-heather.jpg"
+    },
+    {
+      "nama": "Maple Sugar",
+      "warna": "Maple Sugar",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-maple-sugar.jpg"
+    },
+    {
+      "nama": "New Denim",
+      "warna": "New Denim",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-new-denim.jpg"
+    },
+    {
+      "nama": "Ginger",
+      "warna": "Ginger",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-ginger.jpg"
+    },
+    {
+      "nama": "Cerulean Blue",
+      "warna": "Cerulean Blue",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-cerulean-blue.jpg"
+    },
+    {
+      "nama": "Rosewood",
+      "warna": "Rosewood",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-rosewood.jpg"
+    },
+    {
+      "nama": "Pickle",
+      "warna": "Pickle",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-pickle.jpg"
+    },
+    {
+      "nama": "Oatmeal",
+      "warna": "Oatmeal",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-oatmeal.jpg"
+    },
+    {
+      "nama": "Choco Mahogany",
+      "warna": "Choco Mahogany",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurelia-dress-zalfa-outfit-gamis-rayon-polos-choco-mahogany.jpg"
+    }
+  ]
 }

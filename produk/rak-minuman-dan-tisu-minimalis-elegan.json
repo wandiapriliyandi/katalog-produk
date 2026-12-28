@@ -1,8 +1,10 @@
 {
   "slug": "rak-minuman-dan-tisu-minimalis-elegan",
   "nama": "Rak Minuman dan Tisu Minimalis Elegan",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/2qXF5e8CkF"
   ],
@@ -20,16 +22,28 @@
     "tisu",
     "minimalis"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/rak-minuman-dan-tisu-minimalis-elegan/",
   "halaman": "https://katalog-wandi.pages.dev/produk/rak-minuman-dan-tisu-minimalis-elegan/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg",
   "link": "https://s.shopee.co.id/2qXF5e8CkF",
   "tautan_afiliat": "https://s.shopee.co.id/2qXF5e8CkF",
   "harga": "Rp49.399",
   "price_text": "Rp49.399",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "Hitam",
+      "warna": "Hitam",
+      "gambar": ""
+    },
+    {
+      "nama": "gold",
+      "warna": "gold",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg"
+    }
+  ]
 }

@@ -1,8 +1,11 @@
 {
   "slug": "oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga",
   "nama": "Oseng Mercon Iga Sapi Rawis Tanpa Tulang Porsi Keluarga",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-extra.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/80FLEZu521"
   ],
@@ -20,16 +23,28 @@
     "sapi",
     "rawis"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga/",
   "halaman": "https://katalog-wandi.pages.dev/produk/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg",
   "link": "https://s.shopee.co.id/80FLEZu521",
   "tautan_afiliat": "https://s.shopee.co.id/80FLEZu521",
   "harga": "Rp64.000",
   "price_text": "Rp64.000",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "PEDAS SEDANG",
+      "warna": "PEDAS SEDANG",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg"
+    },
+    {
+      "nama": "PEDAS EXTRA",
+      "warna": "PEDAS EXTRA",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-extra.jpg"
+    }
+  ]
 }

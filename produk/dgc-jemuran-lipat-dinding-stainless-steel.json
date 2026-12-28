@@ -1,8 +1,15 @@
 {
   "slug": "dgc-jemuran-lipat-dinding-stainless-steel",
   "nama": "DGC Jemuran Lipat Dinding Stainless Steel",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-4bar-120cm.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-4bar-200cm.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-5bar-180cm.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-5bar-200cm.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-x-2-160cm.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/1LiRIcyit2"
   ],
@@ -20,16 +27,53 @@
     "dinding",
     "stainless"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/dgc-jemuran-lipat-dinding-stainless-steel/",
   "halaman": "https://katalog-wandi.pages.dev/produk/dgc-jemuran-lipat-dinding-stainless-steel/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg",
   "link": "https://s.shopee.co.id/1LiRIcyit2",
   "tautan_afiliat": "https://s.shopee.co.id/1LiRIcyit2",
   "harga": "Rp110.000",
   "price_text": "Rp110.000",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "3BAR-100CM",
+      "warna": "3BAR-100CM",
+      "gambar": ""
+    },
+    {
+      "nama": "3BAR-200CM",
+      "warna": "3BAR-200CM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg"
+    },
+    {
+      "nama": "4BAR-120CM",
+      "warna": "4BAR-120CM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-4bar-120cm.jpg"
+    },
+    {
+      "nama": "4BAR-200CM",
+      "warna": "4BAR-200CM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-4bar-200cm.jpg"
+    },
+    {
+      "nama": "5BAR-180CM",
+      "warna": "5BAR-180CM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-5bar-180cm.jpg"
+    },
+    {
+      "nama": "5BAR-200CM",
+      "warna": "5BAR-200CM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-5bar-200cm.jpg"
+    },
+    {
+      "nama": "X：2--160CM",
+      "warna": "X：2--160CM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-x-2-160cm.jpg"
+    }
+  ]
 }

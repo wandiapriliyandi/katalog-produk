@@ -1,8 +1,14 @@
 {
   "slug": "estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll",
   "nama": "Estella Gamis Bordir Kombinasi Payet Mutiara Ceruty Babydoll",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-navy.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-navy.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-mahogany.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-milo.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-burgundy.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-baby-blue.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/80FLFr5xYQ"
   ],
@@ -20,16 +26,73 @@
     "kombinasi",
     "payet"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll/",
   "halaman": "https://katalog-wandi.pages.dev/produk/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-navy.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-navy.jpg",
   "link": "https://s.shopee.co.id/80FLFr5xYQ",
   "tautan_afiliat": "https://s.shopee.co.id/80FLFr5xYQ",
   "harga": "Rp363.740",
   "price_text": "Rp363.740",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "Putih BW",
+      "warna": "Putih BW",
+      "gambar": ""
+    },
+    {
+      "nama": "Hitam",
+      "warna": "Hitam",
+      "gambar": ""
+    },
+    {
+      "nama": "Navy",
+      "warna": "Navy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-navy.jpg"
+    },
+    {
+      "nama": "Mahogany",
+      "warna": "Mahogany",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-mahogany.jpg"
+    },
+    {
+      "nama": "Milo",
+      "warna": "Milo",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-milo.jpg"
+    },
+    {
+      "nama": "Burgundy",
+      "warna": "Burgundy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-burgundy.jpg"
+    },
+    {
+      "nama": "Navy Senada",
+      "warna": "Navy Senada",
+      "gambar": ""
+    },
+    {
+      "nama": "Hitam Senada",
+      "warna": "Hitam Senada",
+      "gambar": ""
+    },
+    {
+      "nama": "Lilac",
+      "warna": "Lilac",
+      "gambar": ""
+    },
+    {
+      "nama": "Emerald",
+      "warna": "Emerald",
+      "gambar": ""
+    },
+    {
+      "nama": "Baby Blue",
+      "warna": "Baby Blue",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/estella-gamis-bordir-kombinasi-payet-mutiara-ceruty-babydoll-baby-blue.jpg"
+    }
+  ]
 }

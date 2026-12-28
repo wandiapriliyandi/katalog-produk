@@ -1,8 +1,21 @@
 {
   "slug": "salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval",
   "nama": "Salima Dress Set Rok Tunik Syar'i Set Kerudung Pasmina Oval",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-hitam.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-hitam.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-khaki.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-hazel.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-mahogany.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-milo.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-broken-white.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-tone-gray.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-pastel-grey.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-denim.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-emerald.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-maroon.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-laurel.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/6fjxfDKHYr"
   ],
@@ -20,16 +33,103 @@
     "rok",
     "tunik"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval/",
   "halaman": "https://katalog-wandi.pages.dev/produk/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-hitam.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-hitam.jpg",
   "link": "https://s.shopee.co.id/6fjxfDKHYr",
   "tautan_afiliat": "https://s.shopee.co.id/6fjxfDKHYr",
   "harga": "Rp110.900-Rp149.900",
   "price_text": "Rp110.900-Rp149.900",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "Hitam",
+      "warna": "Hitam",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-hitam.jpg"
+    },
+    {
+      "nama": "Tanah",
+      "warna": "Tanah",
+      "gambar": ""
+    },
+    {
+      "nama": "Khaki",
+      "warna": "Khaki",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-khaki.jpg"
+    },
+    {
+      "nama": "Hazel",
+      "warna": "Hazel",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-hazel.jpg"
+    },
+    {
+      "nama": "Mahogany",
+      "warna": "Mahogany",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-mahogany.jpg"
+    },
+    {
+      "nama": "Burgundy",
+      "warna": "Burgundy",
+      "gambar": ""
+    },
+    {
+      "nama": "Milo",
+      "warna": "Milo",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-milo.jpg"
+    },
+    {
+      "nama": "Broken White",
+      "warna": "Broken White",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-broken-white.jpg"
+    },
+    {
+      "nama": "Nude",
+      "warna": "Nude",
+      "gambar": ""
+    },
+    {
+      "nama": "Tone Gray",
+      "warna": "Tone Gray",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-tone-gray.jpg"
+    },
+    {
+      "nama": "Pastel Grey",
+      "warna": "Pastel Grey",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-pastel-grey.jpg"
+    },
+    {
+      "nama": "Denim",
+      "warna": "Denim",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-denim.jpg"
+    },
+    {
+      "nama": "Emerald",
+      "warna": "Emerald",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-emerald.jpg"
+    },
+    {
+      "nama": "Navy",
+      "warna": "Navy",
+      "gambar": ""
+    },
+    {
+      "nama": "Maroon",
+      "warna": "Maroon",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-maroon.jpg"
+    },
+    {
+      "nama": "Truffle",
+      "warna": "Truffle",
+      "gambar": ""
+    },
+    {
+      "nama": "Laurel",
+      "warna": "Laurel",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/salima-dress-set-rok-tunik-syar-i-set-kerudung-pasmina-oval-laurel.jpg"
+    }
+  ]
 }

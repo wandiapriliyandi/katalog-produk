@@ -1,8 +1,19 @@
 {
   "slug": "handuk-keramas-karakter-cepat-kering-magic-towel-turban",
   "nama": "Handuk Keramas Karakter Cepat Kering Magic Towel Turban",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-hijau.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-biru.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-ungu.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-wine.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-kuning.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-pink.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-hijau.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-ungu.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-biru.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/3VmvswCzI2"
   ],
@@ -20,16 +31,73 @@
     "cepat",
     "kering"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/handuk-keramas-karakter-cepat-kering-magic-towel-turban/",
   "halaman": "https://katalog-wandi.pages.dev/produk/handuk-keramas-karakter-cepat-kering-magic-towel-turban/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg",
   "link": "https://s.shopee.co.id/3VmvswCzI2",
   "tautan_afiliat": "https://s.shopee.co.id/3VmvswCzI2",
   "harga": "Rp27.281",
   "price_text": "Rp27.281",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "HANDUK A KUNING",
+      "warna": "HANDUK A KUNING",
+      "gambar": ""
+    },
+    {
+      "nama": "A PINK",
+      "warna": "A PINK",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg"
+    },
+    {
+      "nama": "A HIJAU",
+      "warna": "A HIJAU",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-hijau.jpg"
+    },
+    {
+      "nama": "A BIRU",
+      "warna": "A BIRU",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-biru.jpg"
+    },
+    {
+      "nama": "A UNGU",
+      "warna": "A UNGU",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-ungu.jpg"
+    },
+    {
+      "nama": "A WINE",
+      "warna": "A WINE",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-wine.jpg"
+    },
+    {
+      "nama": "HQ KUNING",
+      "warna": "HQ KUNING",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-kuning.jpg"
+    },
+    {
+      "nama": "HQ PINK",
+      "warna": "HQ PINK",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-pink.jpg"
+    },
+    {
+      "nama": "HQ HIJAU",
+      "warna": "HQ HIJAU",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-hijau.jpg"
+    },
+    {
+      "nama": "HQ UNGU",
+      "warna": "HQ UNGU",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-ungu.jpg"
+    },
+    {
+      "nama": "HQ BIRU",
+      "warna": "HQ BIRU",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-biru.jpg"
+    }
+  ]
 }

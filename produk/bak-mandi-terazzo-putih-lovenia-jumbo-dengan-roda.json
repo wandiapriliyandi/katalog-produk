@@ -1,8 +1,12 @@
 {
   "slug": "bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda",
   "nama": "Bak Mandi Terazzo Putih Lovenia Jumbo dengan Roda",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-jumbo-max-60-putih.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8045-gayung-putih.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/5frQSPHWnR"
   ],
@@ -24,8 +28,8 @@
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda/",
   "halaman": "https://katalog-wandi.pages.dev/produk/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg",
   "link": "https://s.shopee.co.id/5frQSPHWnR",
   "tautan_afiliat": "https://s.shopee.co.id/5frQSPHWnR",
   "harga": "Rp156.750",
@@ -34,10 +38,19 @@
   "mata_uang": "IDR",
   "varian": [
     {
-      "nama": "Putih",
-      "warna": "Putih",
-      "gambar": "",
-      "harga": "Rp156.750"
+      "nama": "PC 8050 GAYUNG PUTIH",
+      "warna": "PC 8050 GAYUNG PUTIH",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg"
+    },
+    {
+      "nama": "JUMBO MAX 60 PUTIH",
+      "warna": "JUMBO MAX 60 PUTIH",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-jumbo-max-60-putih.jpg"
+    },
+    {
+      "nama": "PC 8045 GAYUNG PUTIH",
+      "warna": "PC 8045 GAYUNG PUTIH",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8045-gayung-putih.jpg"
     }
   ]
 }

@@ -1,8 +1,10 @@
 {
   "slug": "sabun-cuci-piring-1-liter-2",
   "nama": "Sabun Cuci Piring 1 Liter",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabun-cuci-piring-1-liter-2-utama.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabun-cuci-piring-1-liter-2-utama.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/9V491j9bvm"
   ],
@@ -19,12 +21,12 @@
     "piring",
     "liter"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/sabun-cuci-piring-1-liter-2/",
   "halaman": "https://katalog-wandi.pages.dev/produk/sabun-cuci-piring-1-liter-2/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabun-cuci-piring-1-liter-2-utama.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabun-cuci-piring-1-liter-2-utama.jpg",
   "link": "https://s.shopee.co.id/9V491j9bvm",
   "tautan_afiliat": "https://s.shopee.co.id/9V491j9bvm",
   "harga": "Rp11.000",

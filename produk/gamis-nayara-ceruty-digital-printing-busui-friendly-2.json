@@ -1,8 +1,13 @@
 {
   "slug": "gamis-nayara-ceruty-digital-printing-busui-friendly-2",
   "nama": "Gamis Nayara Ceruty Digital Printing Busui Friendly",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-soft-camel.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-soft-camel.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-bone.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-chamoisee.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-golden-brown.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/9V492TLtdZ"
   ],
@@ -20,16 +25,43 @@
     "digital",
     "printing"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/gamis-nayara-ceruty-digital-printing-busui-friendly-2/",
   "halaman": "https://katalog-wandi.pages.dev/produk/gamis-nayara-ceruty-digital-printing-busui-friendly-2/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-soft-camel.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-soft-camel.jpg",
   "link": "https://s.shopee.co.id/9V492TLtdZ",
   "tautan_afiliat": "https://s.shopee.co.id/9V492TLtdZ",
   "harga": "Rp140.999-Rp149.999",
   "price_text": "Rp140.999-Rp149.999",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "Soft Latte",
+      "warna": "Soft Latte",
+      "gambar": ""
+    },
+    {
+      "nama": "Soft Camel",
+      "warna": "Soft Camel",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-soft-camel.jpg"
+    },
+    {
+      "nama": "Bone",
+      "warna": "Bone",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-bone.jpg"
+    },
+    {
+      "nama": "Chamoisee",
+      "warna": "Chamoisee",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-chamoisee.jpg"
+    },
+    {
+      "nama": "Golden Brown",
+      "warna": "Golden Brown",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-golden-brown.jpg"
+    }
+  ]
 }

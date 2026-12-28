@@ -1,8 +1,13 @@
 {
   "slug": "aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu",
   "nama": "Aescrafy Cermin Frame Bulat Dinding Kamar Ruang Tamu",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-putih.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-kayu-muda.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-kayu-tua.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/115atfgyc8"
   ],
@@ -20,16 +25,38 @@
     "bulat",
     "dinding"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu/",
   "halaman": "https://katalog-wandi.pages.dev/produk/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg",
   "link": "https://s.shopee.co.id/115atfgyc8",
   "tautan_afiliat": "https://s.shopee.co.id/115atfgyc8",
   "harga": "Rp156.950",
   "price_text": "Rp156.950",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "Hitam",
+      "warna": "Hitam",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg"
+    },
+    {
+      "nama": "Putih",
+      "warna": "Putih",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-putih.jpg"
+    },
+    {
+      "nama": "Kayu Muda",
+      "warna": "Kayu Muda",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-kayu-muda.jpg"
+    },
+    {
+      "nama": "Kayu Tua",
+      "warna": "Kayu Tua",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-kayu-tua.jpg"
+    }
+  ]
 }

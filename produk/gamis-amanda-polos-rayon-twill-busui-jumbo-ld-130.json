@@ -1,8 +1,16 @@
 {
   "slug": "gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130",
   "nama": "Gamis Amanda Polos Rayon Twill Busui Jumbo LD 130",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-bronze.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-bronze.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-mahogany.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-hitam.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-yellow-butter.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-burgundy.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-mocca.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-navy.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/2qXF597wLE"
   ],
@@ -20,16 +28,73 @@
     "rayon",
     "twill"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130/",
   "halaman": "https://katalog-wandi.pages.dev/produk/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-bronze.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-bronze.jpg",
   "link": "https://s.shopee.co.id/2qXF597wLE",
   "tautan_afiliat": "https://s.shopee.co.id/2qXF597wLE",
   "harga": "Rp85.200-Rp89.900",
   "price_text": "Rp85.200-Rp89.900",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "Bronze",
+      "warna": "Bronze",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-bronze.jpg"
+    },
+    {
+      "nama": "Mahogany",
+      "warna": "Mahogany",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-mahogany.jpg"
+    },
+    {
+      "nama": "Hitam",
+      "warna": "Hitam",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-hitam.jpg"
+    },
+    {
+      "nama": "Yellow Butter",
+      "warna": "Yellow Butter",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-yellow-butter.jpg"
+    },
+    {
+      "nama": "Burgundy",
+      "warna": "Burgundy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-burgundy.jpg"
+    },
+    {
+      "nama": "Mocca",
+      "warna": "Mocca",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-mocca.jpg"
+    },
+    {
+      "nama": "Navy",
+      "warna": "Navy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-amanda-polos-rayon-twill-busui-jumbo-ld-130-navy.jpg"
+    },
+    {
+      "nama": "Milo",
+      "warna": "Milo",
+      "gambar": ""
+    },
+    {
+      "nama": "Wine",
+      "warna": "Wine",
+      "gambar": ""
+    },
+    {
+      "nama": "Plum",
+      "warna": "Plum",
+      "gambar": ""
+    },
+    {
+      "nama": "Lime",
+      "warna": "Lime",
+      "gambar": ""
+    }
+  ]
 }

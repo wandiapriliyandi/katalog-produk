@@ -1,8 +1,13 @@
 {
   "slug": "kolinda-midi-dress-katun-busui-friendly",
   "nama": "Kolinda Midi Dress Katun Busui Friendly",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-navy.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-navy.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-denim.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-abu.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-coklat.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/W9KK34SeZ"
   ],
@@ -20,16 +25,58 @@
     "katun",
     "busui"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/kolinda-midi-dress-katun-busui-friendly/",
   "halaman": "https://katalog-wandi.pages.dev/produk/kolinda-midi-dress-katun-busui-friendly/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-navy.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-navy.jpg",
   "link": "https://s.shopee.co.id/W9KK34SeZ",
   "tautan_afiliat": "https://s.shopee.co.id/W9KK34SeZ",
   "harga": "Rp48.861-Rp58.750",
   "price_text": "Rp48.861-Rp58.750",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "MARRON",
+      "warna": "MARRON",
+      "gambar": ""
+    },
+    {
+      "nama": "NAVY",
+      "warna": "NAVY",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-navy.jpg"
+    },
+    {
+      "nama": "Hitam",
+      "warna": "Hitam",
+      "gambar": ""
+    },
+    {
+      "nama": "DENIM",
+      "warna": "DENIM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-denim.jpg"
+    },
+    {
+      "nama": "COKSU",
+      "warna": "COKSU",
+      "gambar": ""
+    },
+    {
+      "nama": "MOCCA",
+      "warna": "MOCCA",
+      "gambar": ""
+    },
+    {
+      "nama": "ABU",
+      "warna": "ABU",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-abu.jpg"
+    },
+    {
+      "nama": "COKLAT",
+      "warna": "COKLAT",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolinda-midi-dress-katun-busui-friendly-coklat.jpg"
+    }
+  ]
 }

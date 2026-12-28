@@ -1,8 +1,20 @@
 {
   "slug": "aurora-boutique-maxi-inara-gamis-brukat-katun",
   "nama": "Aurora Boutique Maxi Inara Gamis Brukat Katun",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-dusty-pink.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-dusty-pink.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-coksu.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-putih.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-sage-green.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-abu-abu.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-maroon.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-navi.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-taro.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-biru-muda.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-hitam.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-terracotta.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/6fjxe7465a"
   ],
@@ -20,16 +32,73 @@
     "inara",
     "gamis"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/aurora-boutique-maxi-inara-gamis-brukat-katun/",
   "halaman": "https://katalog-wandi.pages.dev/produk/aurora-boutique-maxi-inara-gamis-brukat-katun/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-dusty-pink.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-dusty-pink.jpg",
   "link": "https://s.shopee.co.id/6fjxe7465a",
   "tautan_afiliat": "https://s.shopee.co.id/6fjxe7465a",
   "harga": "Rp299.000",
   "price_text": "Rp299.000",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "Dusty Pink",
+      "warna": "Dusty Pink",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-dusty-pink.jpg"
+    },
+    {
+      "nama": "Coksu",
+      "warna": "Coksu",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-coksu.jpg"
+    },
+    {
+      "nama": "Putih",
+      "warna": "Putih",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-putih.jpg"
+    },
+    {
+      "nama": "Sage Green",
+      "warna": "Sage Green",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-sage-green.jpg"
+    },
+    {
+      "nama": "Abu-abu",
+      "warna": "Abu-abu",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-abu-abu.jpg"
+    },
+    {
+      "nama": "Maroon",
+      "warna": "Maroon",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-maroon.jpg"
+    },
+    {
+      "nama": "Navi",
+      "warna": "Navi",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-navi.jpg"
+    },
+    {
+      "nama": "Taro",
+      "warna": "Taro",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-taro.jpg"
+    },
+    {
+      "nama": "Biru Muda",
+      "warna": "Biru Muda",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-biru-muda.jpg"
+    },
+    {
+      "nama": "Hitam",
+      "warna": "Hitam",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-hitam.jpg"
+    },
+    {
+      "nama": "Terracotta",
+      "warna": "Terracotta",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aurora-boutique-maxi-inara-gamis-brukat-katun-terracotta.jpg"
+    }
+  ]
 }

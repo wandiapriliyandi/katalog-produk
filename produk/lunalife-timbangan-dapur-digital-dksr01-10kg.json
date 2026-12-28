@@ -1,8 +1,10 @@
 {
   "slug": "lunalife-timbangan-dapur-digital-dksr01-10kg",
   "nama": "Lunalife Timbangan Dapur Digital DKSR01 10kg",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lunalife-timbangan-dapur-digital-dksr01-10kg-utama.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lunalife-timbangan-dapur-digital-dksr01-10kg-utama.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/8poSETkzA9"
   ],
@@ -20,12 +22,12 @@
     "digital",
     "dksr01"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/lunalife-timbangan-dapur-digital-dksr01-10kg/",
   "halaman": "https://katalog-wandi.pages.dev/produk/lunalife-timbangan-dapur-digital-dksr01-10kg/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lunalife-timbangan-dapur-digital-dksr01-10kg-utama.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lunalife-timbangan-dapur-digital-dksr01-10kg-utama.jpg",
   "link": "https://s.shopee.co.id/8poSETkzA9",
   "tautan_afiliat": "https://s.shopee.co.id/8poSETkzA9",
   "harga": "Rp35.857",

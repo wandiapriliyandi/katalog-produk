@@ -1,8 +1,15 @@
 {
   "slug": "technoplast-lovelo-punch-bowl-set-mangkuk-es-buah",
   "nama": "Technoplast Lovelo Punch Bowl Set Mangkuk Es Buah",
-  "gambar": "",
-  "galeri": [],
+  "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg",
+  "galeri": [
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-bowl-hijau-only-m.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-purple.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-white-crystal.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-red.jpg",
+    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-hijau.jpg"
+  ],
   "tautan": [
     "https://s.shopee.co.id/80FLERoRZ8"
   ],
@@ -20,16 +27,48 @@
     "bowl",
     "set"
   ],
-  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar URL browser gagal diunduh (HTTP Error 404: Not Found), perlu ambil ulang.",
+  "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
   "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
   "url": "produk/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah/",
   "halaman": "https://katalog-wandi.pages.dev/produk/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah/",
-  "gambar_url": "",
-  "image": "",
+  "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg",
+  "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg",
   "link": "https://s.shopee.co.id/80FLERoRZ8",
   "tautan_afiliat": "https://s.shopee.co.id/80FLERoRZ8",
   "harga": "Rp48.583",
   "price_text": "Rp48.583",
   "sumber": "Shopee",
-  "mata_uang": "IDR"
+  "mata_uang": "IDR",
+  "varian": [
+    {
+      "nama": "L Cokelat",
+      "warna": "L Cokelat",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg"
+    },
+    {
+      "nama": "Bowl Hijau Only M",
+      "warna": "Bowl Hijau Only M",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-bowl-hijau-only-m.jpg"
+    },
+    {
+      "nama": "L Purple",
+      "warna": "L Purple",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-purple.jpg"
+    },
+    {
+      "nama": "L White Crystal",
+      "warna": "L White Crystal",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-white-crystal.jpg"
+    },
+    {
+      "nama": "L RED",
+      "warna": "L RED",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-red.jpg"
+    },
+    {
+      "nama": "L Hijau",
+      "warna": "L Hijau",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-hijau.jpg"
+    }
+  ]
 }
