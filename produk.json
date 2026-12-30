@@ -6,7 +6,7 @@
   "last_checked": "2026-12-30",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 280,
+  "jumlah_produk": 289,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -14802,6 +14802,649 @@
       "varian": null,
       "ukuran": [
         "250ml x 3"
+      ]
+    },
+    {
+      "slug": "tas-kanvas-liberty-ransel-laptop",
+      "nama": "Tas Kanvas LIBERTY Ransel Laptop",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tas-kanvas-liberty-ransel-laptop.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tas-kanvas-liberty-ransel-laptop.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1BP3rmKQ2W"
+      ],
+      "harga_dari": "Rp139.000",
+      "price_status": "harga terlihat Rp139.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "GH.bag Official Store",
+      "nama_halaman_produk": "Tas Wanita Kanvas LIBERTY Ransel Laptop Gh-bag Tas Unisex Tas Sekolah Siswa Laptop Ransel Serut",
+      "deskripsi": "Tas ransel kanvas LIBERTY unisex untuk sekolah dan laptop.",
+      "tags": [
+        "tas kanvas",
+        "liberty",
+        "ransel laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/tas-kanvas-liberty-ransel-laptop/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tas-kanvas-liberty-ransel-laptop/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tas-kanvas-liberty-ransel-laptop.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tas-kanvas-liberty-ransel-laptop.jpg",
+      "link": "https://s.shopee.co.id/1BP3rmKQ2W",
+      "tautan_afiliat": "https://s.shopee.co.id/1BP3rmKQ2W",
+      "harga": "Rp139.000",
+      "price_text": "Rp139.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy"
+        },
+        {
+          "nama": "Khaki",
+          "warna": "Khaki"
+        },
+        {
+          "nama": "Brown",
+          "warna": "Brown"
+        }
+      ],
+      "ukuran": [
+        "42 x 28 x 18",
+        "14-15 inch",
+        "43x28x17cm"
+      ]
+    },
+    {
+      "slug": "glaranadi-bubuk-matcha-murni-jepang-50g",
+      "nama": "GLARANADI Bubuk Matcha Murni Jepang 50g",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7pvxo3LrJD"
+      ],
+      "harga_dari": "Rp56.900",
+      "price_status": "harga terlihat Rp56.900 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Makanan & Minuman",
+      "toko": "Glaranadi Official Shop",
+      "nama_halaman_produk": "GLARANADI Bubuk Matcha Murni Jepang 50g / Pure Japanese Green Tea Matcha Powder",
+      "deskripsi": "GLARANADI bubuk matcha murni Jepang dengan pilihan ukuran 50g sampai 250g.",
+      "tags": [
+        "glaranadi",
+        "matcha",
+        "bubuk matcha"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/glaranadi-bubuk-matcha-murni-jepang-50g/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/glaranadi-bubuk-matcha-murni-jepang-50g/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g.jpg",
+      "link": "https://s.shopee.co.id/7pvxo3LrJD",
+      "tautan_afiliat": "https://s.shopee.co.id/7pvxo3LrJD",
+      "harga": "Rp56.900",
+      "price_text": "Rp56.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pure Matcha 50g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-pure-matcha-50g.jpg"
+        },
+        {
+          "nama": "Pure Matcha 100g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-pure-matcha-100g.jpg"
+        },
+        {
+          "nama": "Pure Matcha 100g T",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-pure-matcha-100g-t.jpg"
+        },
+        {
+          "nama": "Pure Matcha 250g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-pure-matcha-250g.jpg"
+        },
+        {
+          "nama": "Matcha Latte 250g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-matcha-latte-250g.jpg"
+        },
+        {
+          "nama": "Matcha A+ 50g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-matcha-a-50g.jpg"
+        },
+        {
+          "nama": "Matcha A+ 100g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-matcha-a-100g.jpg"
+        }
+      ],
+      "ukuran": [
+        "50g",
+        "100g",
+        "250g"
+      ]
+    },
+    {
+      "slug": "gaeht-ransel-sekolah-korea-waterproof",
+      "nama": "GAEHT Ransel Sekolah Korea Waterproof",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3g6OqPep6o"
+      ],
+      "harga_dari": "Rp194.120",
+      "price_status": "harga terlihat Rp194.120 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "GAEHT Indonesia Official Store",
+      "nama_halaman_produk": "GAEHT Ransel Sekolah Korea Wanita Back To School Waterproof Tas Punggung Backpack Laptop 15.6 inch",
+      "deskripsi": "GAEHT ransel sekolah wanita gaya Korea waterproof untuk laptop 15.6 inch.",
+      "tags": [
+        "gaeht",
+        "ransel sekolah",
+        "backpack laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/gaeht-ransel-sekolah-korea-waterproof/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/gaeht-ransel-sekolah-korea-waterproof/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof.jpg",
+      "link": "https://s.shopee.co.id/3g6OqPep6o",
+      "tautan_afiliat": "https://s.shopee.co.id/3g6OqPep6o",
+      "harga": "Rp194.120",
+      "price_text": "Rp194.120",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Khaki",
+          "warna": "Khaki",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-khaki.jpg"
+        },
+        {
+          "nama": "Cokelat & Putih",
+          "warna": "Cokelat & Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-cokelat-putih.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-hitam.jpg"
+        },
+        {
+          "nama": "Pink & Putih",
+          "warna": "Pink & Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-pink-putih.jpg"
+        },
+        {
+          "nama": "Khaki & Putih",
+          "warna": "Khaki & Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-khaki-putih.jpg"
+        },
+        {
+          "nama": "Hitam & Putih",
+          "warna": "Hitam & Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-hitam-putih.jpg"
+        },
+        {
+          "nama": "Kopi & Krem - L",
+          "warna": "Kopi & Krem - L",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-kopi-krem-l.jpg"
+        },
+        {
+          "nama": "Khaki & Krem - L",
+          "warna": "Khaki & Krem - L",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-khaki-krem-l.jpg"
+        },
+        {
+          "nama": "Hitam & Cokelat - L",
+          "warna": "Hitam & Cokelat - L",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-hitam-cokelat-l.jpg"
+        }
+      ],
+      "ukuran": [
+        "15.6 inci 17x28x40",
+        "16 inci 19x29x41"
+      ]
+    },
+    {
+      "slug": "hody-zada-bag-tas-ransel-wanita",
+      "nama": "Hody ZADA BAG Tas Ransel Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ARLOYON2G"
+      ],
+      "harga_dari": "Rp213.200",
+      "price_status": "harga terlihat Rp213.200 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "Hody Official Shop",
+      "nama_halaman_produk": "Hody - Tas Ransel Wanita Backpack Tas Laptop Wanita Ransel Sekolah Backpack Terbaru - ZADA BAG",
+      "deskripsi": "Hody ZADA BAG tas ransel wanita untuk sekolah dan laptop.",
+      "tags": [
+        "hody",
+        "zada bag",
+        "tas ransel wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hody-zada-bag-tas-ransel-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hody-zada-bag-tas-ransel-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita.jpg",
+      "link": "https://s.shopee.co.id/9ARLOYON2G",
+      "tautan_afiliat": "https://s.shopee.co.id/9ARLOYON2G",
+      "harga": "Rp213.200",
+      "price_text": "Rp213.200",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "New Zada Denim",
+          "warna": "New Zada Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-new-zada-denim.jpg"
+        },
+        {
+          "nama": "Zada Mocca",
+          "warna": "Zada Mocca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zada-mocca.jpg"
+        },
+        {
+          "nama": "Zada Latte",
+          "warna": "Zada Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zada-latte.jpg"
+        },
+        {
+          "nama": "Zada Black",
+          "warna": "Zada Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zada-black.jpg"
+        },
+        {
+          "nama": "Zada Brown",
+          "warna": "Zada Brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zada-brown.jpg"
+        },
+        {
+          "nama": "Zanee Mocca",
+          "warna": "Zanee Mocca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zanee-mocca.jpg"
+        },
+        {
+          "nama": "Zanee Latte",
+          "warna": "Zanee Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zanee-latte.jpg"
+        },
+        {
+          "nama": "Zanee Brown",
+          "warna": "Zanee Brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zanee-brown.jpg"
+        },
+        {
+          "nama": "Zanee Black",
+          "warna": "Zanee Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zanee-black.jpg"
+        },
+        {
+          "nama": "New Zanee Denim",
+          "warna": "New Zanee Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-new-zanee-denim.jpg"
+        }
+      ],
+      "ukuran": [
+        "16\"",
+        "P31,5 L10 T36"
+      ]
+    },
+    {
+      "slug": "flate-tas-ransel-wanita-laptop-14-inch",
+      "nama": "FLATE Tas Ransel Wanita Laptop 14 Inch",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSnGwp6J6"
+      ],
+      "harga_dari": "Rp231.683",
+      "price_status": "harga terlihat Rp231.683 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "FLATE Official Store",
+      "nama_halaman_produk": "FLATE Tas Ransel Wanita Tas Laptop 14 Inch Anti Air Kapasitas Besar",
+      "deskripsi": "FLATE tas ransel wanita anti air kapasitas besar untuk laptop 14 inch.",
+      "tags": [
+        "flate",
+        "tas ransel wanita",
+        "tas laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/flate-tas-ransel-wanita-laptop-14-inch/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/flate-tas-ransel-wanita-laptop-14-inch/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch.jpg",
+      "link": "https://s.shopee.co.id/gSnGwp6J6",
+      "tautan_afiliat": "https://s.shopee.co.id/gSnGwp6J6",
+      "harga": "Rp231.683",
+      "price_text": "Rp231.683",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch-hitam.jpg"
+        },
+        {
+          "nama": "Cokelat",
+          "warna": "Cokelat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch-cokelat.jpg"
+        },
+        {
+          "nama": "Beige",
+          "warna": "Beige",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch-beige.jpg"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch-pink.jpg"
+        }
+      ],
+      "ukuran": [
+        "40x26x12cm",
+        "14 inci"
+      ]
+    },
+    {
+      "slug": "ori-raniko-gamis-set-khimar-jenna",
+      "nama": "ORI RANIKO Gamis Set Khimar Jenna",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907vCHOXb0"
+      ],
+      "harga_dari": "Rp325.000 - Rp340.000",
+      "price_status": "harga terlihat Rp325.000 - Rp340.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Fashion Muslim",
+      "toko": "Faisha.syari",
+      "nama_halaman_produk": "ORI RANIKO - GAMIS set Khimar Jenna ANTI UV protection | Abaya Set cargo Free cadar by Raniko Syari",
+      "deskripsi": "ORI RANIKO gamis set khimar Jenna model abaya cargo free cadar.",
+      "tags": [
+        "raniko",
+        "gamis set khimar",
+        "abaya set"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ori-raniko-gamis-set-khimar-jenna/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ori-raniko-gamis-set-khimar-jenna/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna.jpg",
+      "link": "https://s.shopee.co.id/907vCHOXb0",
+      "tautan_afiliat": "https://s.shopee.co.id/907vCHOXb0",
+      "harga": "Rp325.000 - Rp340.000",
+      "price_text": "Rp325.000 - Rp340.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Black",
+          "warna": "Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna-black.jpg"
+        },
+        {
+          "nama": "Mahogany",
+          "warna": "Mahogany",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna-mahogany.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna-navy.jpg"
+        },
+        {
+          "nama": "Taupe",
+          "warna": "Taupe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna-taupe.jpg"
+        },
+        {
+          "nama": "RAISIN",
+          "warna": "RAISIN",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna-raisin.jpg"
+        },
+        {
+          "nama": "Stone",
+          "warna": "Stone",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna-stone.jpg"
+        },
+        {
+          "nama": "Burgundy",
+          "warna": "Burgundy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna-burgundy.jpg"
+        },
+        {
+          "nama": "MILO",
+          "warna": "MILO",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ori-raniko-gamis-set-khimar-jenna-milo.jpg"
+        }
+      ],
+      "ukuran": null
+    },
+    {
+      "slug": "makaroni-cikruh-mancuy-cemilan",
+      "nama": "Makaroni Cikruh Mancuy Cemilan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6q3QcLI2CM"
+      ],
+      "harga_dari": "Rp29.000 - Rp55.100",
+      "price_status": "harga terlihat Rp29.000 - Rp55.100 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Makanan & Minuman",
+      "toko": "Mancuy",
+      "nama_halaman_produk": "Makaroni Cikruh Mancuy 1 kg dan 500 gram Renyah Gurih Pedas Cemilan",
+      "deskripsi": "Makaroni cikruh Mancuy cemilan dengan pilihan rasa pedas, original, dan balado.",
+      "tags": [
+        "makaroni cikruh",
+        "mancuy",
+        "cemilan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/makaroni-cikruh-mancuy-cemilan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/makaroni-cikruh-mancuy-cemilan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan.jpg",
+      "link": "https://s.shopee.co.id/6q3QcLI2CM",
+      "tautan_afiliat": "https://s.shopee.co.id/6q3QcLI2CM",
+      "harga": "Rp29.000 - Rp55.100",
+      "price_text": "Rp29.000 - Rp55.100",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pedas",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan-pedas.jpg"
+        },
+        {
+          "nama": "Original/Asin Gurih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan-original-asin-gurih.jpg"
+        },
+        {
+          "nama": "Balado",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan-balado.jpg"
+        }
+      ],
+      "ukuran": [
+        "500",
+        "750",
+        "1kg"
+      ]
+    },
+    {
+      "slug": "reed-diffuser-aromaterapi-premium-50-ml",
+      "nama": "Reed Diffuser Aromaterapi Premium 50 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/BWWg6KFtJ"
+      ],
+      "harga_dari": "Rp27.698",
+      "price_status": "harga terlihat Rp27.698 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Aromawangivyn Official Store",
+      "nama_halaman_produk": "Reed Diffuser Aromaterapi Premium 50 ml | Pewangi Ruangan Relaxing & Wangi Tahan Lama by Aromawangivyn",
+      "deskripsi": "Reed diffuser aromaterapi premium 50 ml pewangi ruangan Aromawangivyn.",
+      "tags": [
+        "reed diffuser",
+        "aromaterapi",
+        "pewangi ruangan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/reed-diffuser-aromaterapi-premium-50-ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/reed-diffuser-aromaterapi-premium-50-ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml.jpg",
+      "link": "https://s.shopee.co.id/BWWg6KFtJ",
+      "tautan_afiliat": "https://s.shopee.co.id/BWWg6KFtJ",
+      "harga": "Rp27.698",
+      "price_text": "Rp27.698",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Lemongrass",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-lemongrass.jpg"
+        },
+        {
+          "nama": "Ocean Fresh",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-ocean-fresh.jpg"
+        },
+        {
+          "nama": "Lavender",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-lavender.jpg"
+        },
+        {
+          "nama": "Jasmine Luxury",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-jasmine-luxury.jpg"
+        },
+        {
+          "nama": "Sakura",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-sakura.jpg"
+        },
+        {
+          "nama": "Green apple",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-green-apple.jpg"
+        },
+        {
+          "nama": "Romantic",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-romantic.jpg"
+        },
+        {
+          "nama": "Baccarat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-baccarat.jpg"
+        },
+        {
+          "nama": "Black Coffee",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-black-coffee.jpg"
+        }
+      ],
+      "ukuran": [
+        "50ml"
+      ]
+    },
+    {
+      "slug": "lang-ford-hexagon-tas-ransel-sekolah",
+      "nama": "LANG FORD Hexagon Tas Ransel Sekolah",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6Anjp8gRUO"
+      ],
+      "harga_dari": "Rp189.000",
+      "price_status": "harga terlihat Rp189.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "LANG FORD Official Store",
+      "nama_halaman_produk": "LANG FORD - Canvas Series - Hexagon Tas Ransel Sekolah Remaja Unisex",
+      "deskripsi": "LANG FORD Canvas Series Hexagon tas ransel sekolah remaja unisex.",
+      "tags": [
+        "lang ford",
+        "tas ransel sekolah",
+        "hexagon"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/lang-ford-hexagon-tas-ransel-sekolah/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/lang-ford-hexagon-tas-ransel-sekolah/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah.jpg",
+      "link": "https://s.shopee.co.id/6Anjp8gRUO",
+      "tautan_afiliat": "https://s.shopee.co.id/6Anjp8gRUO",
+      "harga": "Rp189.000",
+      "price_text": "Rp189.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Khaki",
+          "warna": "Khaki",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-khaki.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-hitam.jpg"
+        },
+        {
+          "nama": "Hijau",
+          "warna": "Hijau",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-hijau.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-navy.jpg"
+        },
+        {
+          "nama": "Cokelat Tua",
+          "warna": "Cokelat Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-cokelat-tua.jpg"
+        }
+      ],
+      "ukuran": [
+        "tinggi 42",
+        "lebar 32",
+        "panjang 12.5",
+        "45x35x15",
+        "15.6 inci"
       ]
     }
   ],
