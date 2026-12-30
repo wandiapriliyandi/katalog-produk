@@ -6,7 +6,7 @@
   "last_checked": "2026-12-30",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 268,
+  "jumlah_produk": 269,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -13541,6 +13541,208 @@
           "nama": "OMG TINT 05 Caramel",
           "warna": "OMG TINT 05 Caramel",
           "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-05-caramel.jpg"
+        }
+      ],
+      "ukuran": null
+    },
+    {
+      "slug": "hohoisyou-bulu-mata-tanpa-lem",
+      "nama": "HOHOISYOU Bulu Mata tanpa Lem",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSnhSzKvn"
+      ],
+      "harga_dari": "Rp29.900 - Rp38.900",
+      "price_status": "harga terlihat Rp29.900 - Rp38.900 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "HOHOISYOU Official Store",
+      "nama_halaman_produk": "HOHOISYOU Bulu Mata tanpa Lem - Model Variatif",
+      "deskripsi": "Bulu mata palsu HOHOISYOU tanpa lem, model variatif 33 gaya, pilihan dengan pinset.",
+      "tags": [
+        "hohoisyou",
+        "bulu mata tanpa lem",
+        "bulu mata palsu"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hohoisyou-bulu-mata-tanpa-lem/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hohoisyou-bulu-mata-tanpa-lem/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem.jpg",
+      "link": "https://s.shopee.co.id/gSnhSzKvn",
+      "tautan_afiliat": "https://s.shopee.co.id/gSnhSzKvn",
+      "harga": "Rp29.900 - Rp38.900",
+      "price_text": "Rp29.900 - Rp38.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PUPPY",
+          "warna": "PUPPY"
+        },
+        {
+          "nama": "Double Flame",
+          "warna": "Double Flame",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-double-flame.jpg"
+        },
+        {
+          "nama": "Sunflower",
+          "warna": "Sunflower",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-sunflower.jpg"
+        },
+        {
+          "nama": "Flaming Tassel",
+          "warna": "Flaming Tassel",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-flaming-tassel.jpg"
+        },
+        {
+          "nama": "Snowflake",
+          "warna": "Snowflake",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-snowflake.jpg"
+        },
+        {
+          "nama": "Fox Eye",
+          "warna": "Fox Eye",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-fox-eye.jpg"
+        },
+        {
+          "nama": "Gaya Mermaid",
+          "warna": "Gaya Mermaid",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-gaya-mermaid.jpg"
+        },
+        {
+          "nama": "3 Steps",
+          "warna": "3 Steps",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-3-steps.jpg"
+        },
+        {
+          "nama": "Model Kelinci Imut",
+          "warna": "Model Kelinci Imut",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-model-kelinci-imut.jpg"
+        },
+        {
+          "nama": "Manga Noir",
+          "warna": "Manga Noir",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-manga-noir.jpg"
+        },
+        {
+          "nama": "Maple",
+          "warna": "Maple",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-maple.jpg"
+        },
+        {
+          "nama": "Fairy",
+          "warna": "Fairy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-fairy.jpg"
+        },
+        {
+          "nama": "Dolly Cat",
+          "warna": "Dolly Cat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-dolly-cat.jpg"
+        },
+        {
+          "nama": "Rusa Mini",
+          "warna": "Rusa Mini",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-rusa-mini.jpg"
+        },
+        {
+          "nama": "Lili",
+          "warna": "Lili",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-lili.jpg"
+        },
+        {
+          "nama": "Kipas Bulu",
+          "warna": "Kipas Bulu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-kipas-bulu.jpg"
+        },
+        {
+          "nama": "medusa",
+          "warna": "medusa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-medusa.jpg"
+        },
+        {
+          "nama": "PUPPY+Pinset",
+          "warna": "PUPPY+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-puppy-pinset.jpg"
+        },
+        {
+          "nama": "DoubleFlame+Pinset",
+          "warna": "DoubleFlame+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-doubleflame-pinset.jpg"
+        },
+        {
+          "nama": "Sunflower+Pinset",
+          "warna": "Sunflower+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-sunflower-pinset.jpg"
+        },
+        {
+          "nama": "FlamingTassel+Pinset",
+          "warna": "FlamingTassel+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-flamingtassel-pinset.jpg"
+        },
+        {
+          "nama": "Snowflake+Pinset",
+          "warna": "Snowflake+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-snowflake-pinset.jpg"
+        },
+        {
+          "nama": "Fox Eye+Pinset",
+          "warna": "Fox Eye+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-fox-eye-pinset.jpg"
+        },
+        {
+          "nama": "Mermaid+Pinset",
+          "warna": "Mermaid+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-mermaid-pinset.jpg"
+        },
+        {
+          "nama": "3 Steps+Pinset",
+          "warna": "3 Steps+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-3-steps-pinset.jpg"
+        },
+        {
+          "nama": "KelinciImut+Pinset",
+          "warna": "KelinciImut+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-kelinciimut-pinset.jpg"
+        },
+        {
+          "nama": "Manga Noir+Pinset",
+          "warna": "Manga Noir+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-manga-noir-pinset.jpg"
+        },
+        {
+          "nama": "Maple+Pinset",
+          "warna": "Maple+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-maple-pinset.jpg"
+        },
+        {
+          "nama": "Fairy+Pinset",
+          "warna": "Fairy+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-fairy-pinset.jpg"
+        },
+        {
+          "nama": "Dolly Cat+Pinset",
+          "warna": "Dolly Cat+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-dolly-cat-pinset.jpg"
+        },
+        {
+          "nama": "Rusa Mini+pinset",
+          "warna": "Rusa Mini+pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-rusa-mini-pinset.jpg"
+        },
+        {
+          "nama": "Lili+pinset",
+          "warna": "Lili+pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-lili-pinset.jpg"
+        },
+        {
+          "nama": "Kipas Bulu+Pinset",
+          "warna": "Kipas Bulu+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-kipas-bulu-pinset.jpg"
         }
       ],
       "ukuran": null
