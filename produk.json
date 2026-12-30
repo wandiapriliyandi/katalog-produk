@@ -6,7 +6,7 @@
   "last_checked": "2026-12-30",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 270,
+  "jumlah_produk": 271,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -13914,6 +13914,56 @@
       ],
       "ukuran": [
         "2.9 g"
+      ]
+    },
+    {
+      "slug": "duzi-skin-nutrition-toner-100ml",
+      "nama": "DUZI Skin Nutrition Toner 100ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/20yBHx6NSr"
+      ],
+      "harga_dari": "Rp26.000 - Rp50.000",
+      "price_status": "harga terlihat Rp26.000 - Rp50.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Duzi Official Store",
+      "nama_halaman_produk": "[NEW] DUZI SKIN NUTRITION TONER – Brightening, Hydrating & Skin Barrier Care",
+      "deskripsi": "Toner DUZI Skin Nutrition brightening, hydrating, dan skin barrier care, pilihan set 1 pcs dan 2 pcs.",
+      "tags": [
+        "duzi",
+        "toner",
+        "skin barrier"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/duzi-skin-nutrition-toner-100ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/duzi-skin-nutrition-toner-100ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml.jpg",
+      "link": "https://s.shopee.co.id/20yBHx6NSr",
+      "tautan_afiliat": "https://s.shopee.co.id/20yBHx6NSr",
+      "harga": "Rp26.000 - Rp50.000",
+      "price_text": "Rp26.000 - Rp50.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Set 1 pcs",
+          "warna": "Set 1 pcs",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml-set-1-pcs.jpg"
+        },
+        {
+          "nama": "Set 2 pcs",
+          "warna": "Set 2 pcs",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml-set-2-pcs.jpg"
+        }
+      ],
+      "ukuran": [
+        "100ml"
       ]
     }
   ],
