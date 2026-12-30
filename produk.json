@@ -6,7 +6,7 @@
   "last_checked": "2026-12-30",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 290,
+  "jumlah_produk": 300,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -15533,6 +15533,576 @@
       "ukuran": [
         "LD 110",
         "LD 140"
+      ]
+    },
+    {
+      "slug": "kipas-angin-berdiri-3-speed-180-derajat",
+      "nama": "Kipas Angin Berdiri 3 Speed 180 Derajat",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kipas-angin-berdiri-3-speed-180-derajat.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kipas-angin-berdiri-3-speed-180-derajat.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1LiU3cErXX"
+      ],
+      "harga_dari": "Rp148.935",
+      "price_status": "harga terlihat Rp148.935 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Sinar officeal store",
+      "nama_halaman_produk": "KIPAS ANGIN 3 SPEED/KIPAS ANGIN BERDIRI/KIPAS BERDIRI LANTAI 180 DERAJAT/KIPAS ANGIN TIDAK BERISIK ANGIN SEJUK",
+      "deskripsi": "Kipas angin berdiri 3 speed 180 derajat untuk lantai.",
+      "tags": [
+        "kipas angin",
+        "kipas berdiri",
+        "stand fan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/kipas-angin-berdiri-3-speed-180-derajat/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kipas-angin-berdiri-3-speed-180-derajat/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kipas-angin-berdiri-3-speed-180-derajat.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kipas-angin-berdiri-3-speed-180-derajat.jpg",
+      "link": "https://s.shopee.co.id/1LiU3cErXX",
+      "tautan_afiliat": "https://s.shopee.co.id/1LiU3cErXX",
+      "harga": "Rp148.935",
+      "price_text": "Rp148.935",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "panjang 83",
+        "lebar 29",
+        "tinggi 83",
+        "32x25x34"
+      ]
+    },
+    {
+      "slug": "buzzbag-tas-sekolah-wanita-tahan-air-korea",
+      "nama": "BuzzBag Tas Sekolah Wanita Tahan Air Korea",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3Vmydhv3Wi"
+      ],
+      "harga_dari": "Rp158.000",
+      "price_status": "harga terlihat Rp158.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "Buzzbag Official Store",
+      "nama_halaman_produk": "BuzzBag - Tas Sekolah Wanita Lucu Tahan Air ins korea Tas Ransel Backpack Unisex Pria Wanita Fashion Korea Anti Air Tas Laptop Mahasiswa",
+      "deskripsi": "Tas ransel sekolah unisex gaya Korea tahan air, bisa untuk laptop mahasiswa.",
+      "tags": [
+        "buzzbag",
+        "tas sekolah",
+        "ransel wanita",
+        "tas laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/buzzbag-tas-sekolah-wanita-tahan-air-korea/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/buzzbag-tas-sekolah-wanita-tahan-air-korea/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea.jpg",
+      "link": "https://s.shopee.co.id/3Vmydhv3Wi",
+      "tautan_afiliat": "https://s.shopee.co.id/3Vmydhv3Wi",
+      "harga": "Rp158.000",
+      "price_text": "Rp158.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Khaki",
+          "warna": "Khaki",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea-khaki.jpg"
+        },
+        {
+          "nama": "coklat",
+          "warna": "coklat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea-coklat.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Ungu",
+          "warna": "Ungu"
+        },
+        {
+          "nama": "Merah Muda",
+          "warna": "Merah Muda"
+        }
+      ],
+      "ukuran": null
+    },
+    {
+      "slug": "vacuum-cleaner-wireless-portable-mini-2in1",
+      "nama": "Vacuum Cleaner Wireless Portable Mini 2in1",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1gLKSMS69y"
+      ],
+      "harga_dari": "Rp92.150",
+      "price_status": "harga terlihat Rp92.150 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "HERBALSHOP_STORE_ID",
+      "nama_halaman_produk": "ALAT VACUM CLEANER / PENYEDOT DEBU WIRELESS PORTABLE MINI - VAKUUM PENGHISAP DEBU MOBIL MEJA, RUMAH DAPAT DICAS 2IN1 VAKUM CLEANER SERBAGUNA NEW PRODUCT",
+      "deskripsi": "Penyedot debu wireless portable mini 2in1 yang dapat dicas untuk mobil, meja, dan rumah.",
+      "tags": [
+        "vacuum cleaner",
+        "penyedot debu",
+        "wireless portable"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/vacuum-cleaner-wireless-portable-mini-2in1/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/vacuum-cleaner-wireless-portable-mini-2in1/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1.jpg",
+      "link": "https://s.shopee.co.id/1gLKSMS69y",
+      "tautan_afiliat": "https://s.shopee.co.id/1gLKSMS69y",
+      "harga": "Rp92.150",
+      "price_text": "Rp92.150",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PENYEDOT DEBU",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1-penyedot-debu.jpg"
+        },
+        {
+          "nama": "VACUM WIRELES [ORI]"
+        }
+      ],
+      "ukuran": null
+    },
+    {
+      "slug": "philips-rice-cooker-1-8-liter-hd3003",
+      "nama": "Philips Rice Cooker 1.8 Liter HD3003",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philips-rice-cooker-1-8-liter-hd3003.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philips-rice-cooker-1-8-liter-hd3003.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/LpwryI11q"
+      ],
+      "harga_dari": "Rp459.000 - Rp489.000",
+      "price_status": "harga terlihat Rp459.000 - Rp489.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Sajun Official Store",
+      "nama_halaman_produk": "Philips Rice Cooker 1.8 Liter 3 In 1 Garansi Resmi HD3003",
+      "deskripsi": "Philips rice cooker 1.8 liter 3 in 1 HD3003 garansi resmi.",
+      "tags": [
+        "philips",
+        "rice cooker",
+        "penanak nasi"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/philips-rice-cooker-1-8-liter-hd3003/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/philips-rice-cooker-1-8-liter-hd3003/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philips-rice-cooker-1-8-liter-hd3003.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philips-rice-cooker-1-8-liter-hd3003.jpg",
+      "link": "https://s.shopee.co.id/LpwryI11q",
+      "tautan_afiliat": "https://s.shopee.co.id/LpwryI11q",
+      "harga": "Rp459.000 - Rp489.000",
+      "price_text": "Rp459.000 - Rp489.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Packing Biasa"
+        },
+        {
+          "nama": "Packing Kayu"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink"
+        },
+        {
+          "nama": "Biru",
+          "warna": "Biru"
+        },
+        {
+          "nama": "Grey",
+          "warna": "Grey"
+        },
+        {
+          "nama": "Putih Pattern",
+          "warna": "Putih Pattern"
+        },
+        {
+          "nama": "Inner Pot",
+          "warna": "Inner Pot"
+        }
+      ],
+      "ukuran": [
+        "1.8 Liter"
+      ]
+    },
+    {
+      "slug": "lola-rose-sabun-mandi-body-wash-800ml",
+      "nama": "LOLA ROSE Sabun Mandi Body Wash 800ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1BP3rW1RjX"
+      ],
+      "harga_dari": "Rp136.900",
+      "price_status": "harga terlihat Rp136.900 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Lola Rose Official Store",
+      "nama_halaman_produk": "LOLA ROSE Sabun Mandi Pemutih Badan Permanen Bpom Original 800ml Milk Whitening Brightening Body Wash",
+      "deskripsi": "LOLA ROSE sabun mandi body wash 800ml varian milk.",
+      "tags": [
+        "lola rose",
+        "sabun mandi",
+        "body wash"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/lola-rose-sabun-mandi-body-wash-800ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/lola-rose-sabun-mandi-body-wash-800ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml.jpg",
+      "link": "https://s.shopee.co.id/1BP3rW1RjX",
+      "tautan_afiliat": "https://s.shopee.co.id/1BP3rW1RjX",
+      "harga": "Rp136.900",
+      "price_text": "Rp136.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "1 Botol/800ml",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-1-botol-800ml.jpg"
+        },
+        {
+          "nama": "2 PCS- 1600ML Hot!",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-2-pcs-1600ml-hot.jpg"
+        },
+        {
+          "nama": "3 PCS- 2400ML",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-3-pcs-2400ml.jpg"
+        },
+        {
+          "nama": "5PCS-4000ML",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-5pcs-4000ml.jpg"
+        },
+        {
+          "nama": "Sakura Shampoo/500ML",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-sakura-shampoo-500ml.jpg"
+        }
+      ],
+      "ukuran": [
+        "Ukuran Besar",
+        "800ML"
+      ]
+    },
+    {
+      "slug": "pia-coklat-agung-bali",
+      "nama": "Pia Coklat Agung Bali",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pia-coklat-agung-bali.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pia-coklat-agung-bali.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKdImNie2C"
+      ],
+      "harga_dari": "Rp115.000",
+      "price_status": "harga terlihat Rp115.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Makanan & Minuman",
+      "toko": "PiaAgungBali",
+      "nama_halaman_produk": "Pia Coklat - Pia Bali enak lumer - Pia Agung Bali",
+      "deskripsi": "Pia coklat Pia Agung Bali isi 5 pieces per pack.",
+      "tags": [
+        "pia coklat",
+        "pia bali",
+        "pia agung"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/pia-coklat-agung-bali/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/pia-coklat-agung-bali/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pia-coklat-agung-bali.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pia-coklat-agung-bali.jpg",
+      "link": "https://s.shopee.co.id/AKdImNie2C",
+      "tautan_afiliat": "https://s.shopee.co.id/AKdImNie2C",
+      "harga": "Rp115.000",
+      "price_text": "Rp115.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "1 Pack: 5 pieces"
+      ]
+    },
+    {
+      "slug": "buzzbag-tas-sekolah-wanita-tas-laptop",
+      "nama": "BUZZBAG Tas Sekolah Wanita Tas Laptop",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1BP3rYMm57"
+      ],
+      "harga_dari": "Rp159.900 - Rp178.101",
+      "price_status": "harga terlihat Rp159.900 - Rp178.101 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "Buzzbag Official Store",
+      "nama_halaman_produk": "BUZZBAG - Tas sekolah wanita tas sekolah sma perempuan tas sekolah tas laptop",
+      "deskripsi": "BUZZBAG tas sekolah wanita yang juga muat laptop, ada pilihan tidak tahan air dan upgrade tahan air.",
+      "tags": [
+        "buzzbag",
+        "tas sekolah wanita",
+        "tas laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/buzzbag-tas-sekolah-wanita-tas-laptop/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/buzzbag-tas-sekolah-wanita-tas-laptop/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop.jpg",
+      "link": "https://s.shopee.co.id/1BP3rYMm57",
+      "tautan_afiliat": "https://s.shopee.co.id/1BP3rYMm57",
+      "harga": "Rp159.900 - Rp178.101",
+      "price_text": "Rp159.900 - Rp178.101",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Tidak tahan air",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop-tidak-tahan-air.jpg"
+        },
+        {
+          "nama": "upgrade tahan air"
+        }
+      ],
+      "ukuran": [
+        "Panjang 26",
+        "Tinggi 39",
+        "Lebar 16"
+      ]
+    },
+    {
+      "slug": "surno-tas-ransel-korea-laptop-16-inch",
+      "nama": "SURNO Tas Ransel Korea Laptop 16 Inch",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8AYoCQzIUS"
+      ],
+      "harga_dari": "Rp168.000",
+      "price_status": "harga terlihat Rp168.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "SURNO Official Store",
+      "nama_halaman_produk": "SURNO Tas Ransel Pelajar Korea Backpack laptop 16 inch Tahan Air Ransel Wanita Berkapasitas Besar Tas Kuliah",
+      "deskripsi": "SURNO tas ransel pelajar gaya Korea tahan air untuk laptop 16 inch.",
+      "tags": [
+        "surno",
+        "tas ransel",
+        "backpack laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/surno-tas-ransel-korea-laptop-16-inch/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/surno-tas-ransel-korea-laptop-16-inch/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch.jpg",
+      "link": "https://s.shopee.co.id/8AYoCQzIUS",
+      "tautan_afiliat": "https://s.shopee.co.id/8AYoCQzIUS",
+      "harga": "Rp168.000",
+      "price_text": "Rp168.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "BEIGEGREEN",
+          "warna": "BEIGEGREEN",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-beigegreen.jpg"
+        },
+        {
+          "nama": "KREMCOKELAT",
+          "warna": "KREMCOKELAT",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-kremcokelat.jpg"
+        },
+        {
+          "nama": "BLACK",
+          "warna": "BLACK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-black.jpg"
+        },
+        {
+          "nama": "PINK",
+          "warna": "PINK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-pink.jpg"
+        },
+        {
+          "nama": "B-BLACK",
+          "warna": "B-BLACK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-b-black.jpg"
+        }
+      ],
+      "ukuran": [
+        "16 inci",
+        "32*16*46cm"
+      ]
+    },
+    {
+      "slug": "handuk-mandi-dewasa-katun-70x140",
+      "nama": "Handuk Mandi Dewasa Katun 70x140",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKdImRHw8A"
+      ],
+      "harga_dari": "Rp21.500",
+      "price_status": "harga terlihat Rp21.500 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Flancar jaya",
+      "nama_halaman_produk": "Handuk Mandi Dewasa Premium Bahan Katun Lembut Ukuran Besar 70x140 Motif Elegan Pria Wanita",
+      "deskripsi": "Handuk mandi dewasa bahan katun ukuran besar 70x140 motif elegan.",
+      "tags": [
+        "handuk mandi",
+        "handuk katun",
+        "handuk dewasa"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/handuk-mandi-dewasa-katun-70x140/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/handuk-mandi-dewasa-katun-70x140/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140.jpg",
+      "link": "https://s.shopee.co.id/AKdImRHw8A",
+      "tautan_afiliat": "https://s.shopee.co.id/AKdImRHw8A",
+      "harga": "Rp21.500",
+      "price_text": "Rp21.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Coklat",
+          "warna": "Coklat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-coklat.jpg"
+        },
+        {
+          "nama": "Moca",
+          "warna": "Moca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-moca.jpg"
+        },
+        {
+          "nama": "Hijau",
+          "warna": "Hijau",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-hijau.jpg"
+        },
+        {
+          "nama": "Ungu",
+          "warna": "Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-ungu.jpg"
+        },
+        {
+          "nama": "Biru",
+          "warna": "Biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-biru.jpg"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-pink.jpg"
+        },
+        {
+          "nama": "Hijau70x140cm",
+          "warna": "Hijau70x140cm",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-hijau70x140cm.jpg"
+        },
+        {
+          "nama": "Abu Muda",
+          "warna": "Abu Muda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-abu-muda.jpg"
+        },
+        {
+          "nama": "Marun70x140cm",
+          "warna": "Marun70x140cm",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-marun70x140cm.jpg"
+        },
+        {
+          "nama": "Hijau 70x140cm",
+          "warna": "Hijau 70x140cm",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-hijau-70x140cm.jpg"
+        },
+        {
+          "nama": "Biru 70x140",
+          "warna": "Biru 70x140",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-biru-70x140.jpg"
+        },
+        {
+          "nama": "Handuk Kecil 35x75cm",
+          "warna": "Handuk Kecil 35x75cm",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-handuk-kecil-35x75cm.jpg"
+        }
+      ],
+      "ukuran": [
+        "80cm x 150cm",
+        "70x140"
+      ]
+    },
+    {
+      "slug": "shampoo-kemiri-bakar-hair-treatment-250ml",
+      "nama": "Shampoo Kemiri Bakar Hair Treatment 250ML",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shampoo-kemiri-bakar-hair-treatment-250ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shampoo-kemiri-bakar-hair-treatment-250ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ph2BazoDS"
+      ],
+      "harga_dari": "Rp64.184",
+      "price_status": "harga terlihat Rp64.184 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Kemiry Organic Official Store",
+      "nama_halaman_produk": "Shampoo Kemiri Bakar Penumbuh Rambut Rontok Shampo Anak Anti Ketombe Hair Treatment Original Penghilang Uban Asli",
+      "deskripsi": "Shampoo kemiri bakar hair treatment ukuran 250ML.",
+      "tags": [
+        "shampoo kemiri",
+        "kemiri bakar",
+        "hair treatment"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/shampoo-kemiri-bakar-hair-treatment-250ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/shampoo-kemiri-bakar-hair-treatment-250ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shampoo-kemiri-bakar-hair-treatment-250ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shampoo-kemiri-bakar-hair-treatment-250ml.jpg",
+      "link": "https://s.shopee.co.id/9ph2BazoDS",
+      "tautan_afiliat": "https://s.shopee.co.id/9ph2BazoDS",
+      "harga": "Rp64.184",
+      "price_text": "Rp64.184",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "Ukuran Besar",
+        "250ML"
       ]
     }
   ],
