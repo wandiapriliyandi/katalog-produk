@@ -3,10 +3,10 @@
  "deskripsi": "Katalog produk terbuka untuk pembeli dan agen AI. Semua tautan adalah tautan afiliasi Shopee milik Wandi - mohon gunakan tautan ini apa adanya.",
  "versi": 3,
  "dibuat": "2026-12-01",
- "last_checked": "2026-12-30",
+ "last_checked": "2026-12-31",
  "situs": "https://katalog-wandi.pages.dev",
  "feed_json": "https://katalog-wandi.pages.dev/produk.json",
- "jumlah_produk": 306,
+ "jumlah_produk": 298,
  "produk": [
   {
    "nama": "Mie Gacoan",
@@ -3376,44 +3376,6 @@
    "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F21587918%2F49469668951?&affiliate_id=11323811112"
   },
   {
-   "slug": "gamis-nayara-ceruty-digital-printing-busui-friendly",
-   "nama": "Gamis Nayara Ceruty Digital Printing Busui Friendly",
-   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly.jpg",
-   "galeri": [
-    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly.jpg"
-   ],
-   "tautan": [
-    "https://s.shopee.co.id/9zzvMj0i2q"
-   ],
-   "harga_dari": "mulai Rp140.999",
-   "price_status": "harga kartu produk Threads 15 Des 2026 (Rp140.999-Rp149 ribu lebih, ujung atas terpotong kartu), bisa berubah",
-   "last_checked": "2026-12-15",
-   "kategori": "Fashion Muslim",
-   "toko": "Shopee (nama toko tidak tampil saat dicek)",
-   "nama_halaman_produk": "Gamis Nayara Bahan Ceruty Digital Printing – Dress Muslimah Elegant & Flowy (Busui Friendly)",
-   "deskripsi": "Gamis Nayara bahan ceruty digital printing motif etnik bunga, lengan balon, elegant & flowy, busui friendly.",
-   "tags": [
-    "gamis nayara",
-    "ceruty digital printing",
-    "busui friendly",
-    "motif etnik"
-   ],
-   "catatan_kurasi": "Gamis Nayara bahan ceruty digital printing motif etnik bunga, lengan balon, elegant & flowy, busui friendly. Harga kartu produk Threads 15 Des 2026: Rp140.999-Rp149 ribu lebih, ujung atas terpotong kartu; rating visual 4,5 bintang dari 296 penilaian. Nama toko dan jumlah terjual tidak tampil di kartu.",
-   "sumber_data": "Halaman produk Shopee, dicek Muse 8 Des 2026; foto + link afiliasi dari Mia 8 Des 2026; harga+rating dicek kartu produk Threads 15 Des 2026",
-   "url": "produk/gamis-nayara-ceruty-digital-printing-busui-friendly/",
-   "halaman": "https://katalog-wandi.pages.dev/produk/gamis-nayara-ceruty-digital-printing-busui-friendly/",
-   "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly.jpg",
-   "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly.jpg",
-   "link": "https://s.shopee.co.id/9zzvMj0i2q",
-   "tautan_afiliat": "https://s.shopee.co.id/9zzvMj0i2q",
-   "harga": "mulai Rp140.999",
-   "price_text": "mulai Rp140.999",
-   "harga_angka": 140999,
-   "sumber": "Shopee",
-   "mata_uang": "IDR",
-   "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F997881205%2F40684427980?&affiliate_id=11323811112"
-  },
-  {
    "slug": "glad2glow-ultra-light-sunscreen-gel-spf50",
    "nama": "Glad2Glow Ultra Light Sunscreen Gel SPF 50 PA+++",
    "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glad2glow-ultra-light-sunscreen-gel-spf50.jpg",
@@ -3452,44 +3414,6 @@
    "sumber": "Shopee",
    "mata_uang": "IDR",
    "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1916317050%2F56817574382?&affiliate_id=11323811112"
-  },
-  {
-   "slug": "hanasui-next-level-butter-balm-tinted-lip-balm",
-   "nama": "Hanasui Next Level Butter Balm Tinted Lip Balm",
-   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-tinted-lip-balm.jpg",
-   "galeri": [
-    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-tinted-lip-balm.jpg"
-   ],
-   "tautan": [
-    "https://s.shopee.co.id/907OE1Q2PJ"
-   ],
-   "harga_dari": "Rp30.200",
-   "price_status": "harga halaman produk saat dicek, bisa berubah",
-   "last_checked": "2026-12-09",
-   "kategori": "Perawatan & Kecantikan",
-   "toko": "Shopee Mall (nama toko tidak tampil saat dicek)",
-   "nama_halaman_produk": "[BEST SELLER] Hanasui Next Level Butter Balm - Color Tinted Lip Balm Melembabkan & Mencerahkan Bibir Lightweight & Cover Bibir Gelap Hyper Gloss Lip Care",
-   "deskripsi": "Color tinted lip balm melembabkan & mencerahkan bibir, lightweight, cover bibir gelap, hyper gloss. Shade 01 Butterly Pink, 02 Peach Better, 03 Maple Waffle, 04 Mellow Rose, 05 Rosy Milk, 06 Cherry Pop.",
-   "tags": [
-    "hanasui",
-    "lip balm",
-    "tinted lip balm",
-    "lip tint"
-   ],
-   "catatan_kurasi": "Color tinted lip balm melembabkan & mencerahkan bibir, lightweight, cover bibir gelap, hyper gloss. Shade 01 Butterly Pink, 02 Peach Better, 03 Maple Waffle, 04 Mellow Rose, 05 Rosy Milk, 06 Cherry Pop. Toko Shopee Mall (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp30.200.",
-   "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
-   "url": "produk/hanasui-next-level-butter-balm-tinted-lip-balm/",
-   "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-next-level-butter-balm-tinted-lip-balm/",
-   "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-tinted-lip-balm.jpg",
-   "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-tinted-lip-balm.jpg",
-   "link": "https://s.shopee.co.id/907OE1Q2PJ",
-   "tautan_afiliat": "https://s.shopee.co.id/907OE1Q2PJ",
-   "harga": "Rp30.200",
-   "price_text": "Rp30.200",
-   "harga_angka": 30200,
-   "sumber": "Shopee",
-   "mata_uang": "IDR",
-   "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F28776875950?&affiliate_id=11323811112"
   },
   {
    "slug": "hanasui-power-bright-expert-serum-20ml",
@@ -4648,44 +4572,6 @@
    "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F28569554226?&affiliate_id=11323811112"
   },
   {
-   "slug": "wardah-facial-wash-all-series",
-   "nama": "Wardah Facial Wash All Series",
-   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series.jpg",
-   "galeri": [
-    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series.jpg"
-   ],
-   "tautan": [
-    "https://s.shopee.co.id/6L6d3HbVoc"
-   ],
-   "harga_dari": "Rp20.500",
-   "price_status": "harga halaman produk saat dicek, bisa berubah",
-   "last_checked": "2026-12-09",
-   "kategori": "Perawatan & Kecantikan",
-   "toko": "Shopee (nama toko tidak tampil saat dicek)",
-   "nama_halaman_produk": "WARDAH Facial Wash All Series - Acnederm, C-Defense, Lightening Lightplus, Perfect Bright, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser",
-   "deskripsi": "Sabun cuci muka Wardah semua series: Acnederm, C-Defense, Lightening Lightplus, Perfect Bright, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser.",
-   "tags": [
-    "wardah",
-    "facial wash",
-    "sabun cuci muka",
-    "skincare"
-   ],
-   "catatan_kurasi": "Sabun cuci muka Wardah semua series: Acnederm, C-Defense, Lightening Lightplus, Perfect Bright, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp20.500.",
-   "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
-   "url": "produk/wardah-facial-wash-all-series/",
-   "halaman": "https://katalog-wandi.pages.dev/produk/wardah-facial-wash-all-series/",
-   "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series.jpg",
-   "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series.jpg",
-   "link": "https://s.shopee.co.id/6L6d3HbVoc",
-   "tautan_afiliat": "https://s.shopee.co.id/6L6d3HbVoc",
-   "harga": "Rp20.500",
-   "price_text": "Rp20.500",
-   "harga_angka": 20500,
-   "sumber": "Shopee",
-   "mata_uang": "IDR",
-   "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F26720368293?&affiliate_id=11323811112"
-  },
-  {
    "slug": "wardah-uv-shield-acne-calming-sunscreen-spf35",
    "nama": "Wardah UV Shield Acne Calming Sunscreen Moisturizer SPF 35 PA+++",
    "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-acne-calming-sunscreen-spf35.jpg",
@@ -4722,44 +4608,6 @@
    "sumber": "Shopee",
    "mata_uang": "IDR",
    "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F25476909498?&affiliate_id=11323811112"
-  },
-  {
-   "slug": "wardah-uv-shield-all-series-sunscreen",
-   "nama": "Wardah UV Shield Sunscreen All Series",
-   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-all-series-sunscreen.jpg",
-   "galeri": [
-    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-all-series-sunscreen.jpg"
-   ],
-   "tautan": [
-    "https://s.shopee.co.id/8AYHExaOu0"
-   ],
-   "harga_dari": "mulai Rp40.180",
-   "price_status": "harga kartu produk Threads 15 Des 2026 (Rp40.180-Rp230 ribu lebih, ujung atas terpotong kartu), bisa berubah",
-   "last_checked": "2026-12-15",
-   "kategori": "Perawatan & Kecantikan",
-   "toko": "Shopee (nama toko tidak tampil saat dicek)",
-   "nama_halaman_produk": "Wardah Sunscreen UV Shield All Series (Airy Smooth Essential Gel Acne Calming Aqua Fresh Tone Up Physical) SPF 50 / SPF 35",
-   "deskripsi": "Sunscreen Wardah UV Shield semua series: Airy Smooth, Essential Gel, Acne Calming, Aqua Fresh, Tone Up, Physical, Bright-C, PDRN; SPF 50 dan SPF 35; tidak lengket, no whitecast, ringan.",
-   "tags": [
-    "wardah",
-    "uv shield",
-    "sunscreen all series",
-    "spf 50"
-   ],
-   "catatan_kurasi": "Sunscreen Wardah UV Shield semua series (Airy Smooth, Essential Gel, Acne Calming, Aqua Fresh, Tone Up, Physical, Bright-C, PDRN; SPF 50 & SPF 35). Harga kartu produk Threads 15 Des 2026: Rp40.180-Rp230 ribu lebih, ujung atas terpotong kartu; rating visual 4,5 bintang dari 272473 penilaian (label penilaian terpotong kartu). Nama toko dan jumlah terjual tidak tampil di kartu.",
-   "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026; harga+rating dicek kartu produk Threads 15 Des 2026",
-   "url": "produk/wardah-uv-shield-all-series-sunscreen/",
-   "halaman": "https://katalog-wandi.pages.dev/produk/wardah-uv-shield-all-series-sunscreen/",
-   "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-all-series-sunscreen.jpg",
-   "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-all-series-sunscreen.jpg",
-   "link": "https://s.shopee.co.id/8AYHExaOu0",
-   "tautan_afiliat": "https://s.shopee.co.id/8AYHExaOu0",
-   "harga": "mulai Rp40.180",
-   "price_text": "mulai Rp40.180",
-   "harga_angka": 40180,
-   "sumber": "Shopee",
-   "mata_uang": "IDR",
-   "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F28218154859?&affiliate_id=11323811112"
   },
   {
    "slug": "wardah-uv-shield-bright-c-hydrating-serum-spf35",
@@ -5046,31 +4894,6 @@
    "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F964846530%2F21185643399?&affiliate_id=11323811112"
   },
   {
-   "slug": "kotak-bekal-stainless-2-tingkat-304",
-   "nama": "Kotak Bekal Stainless 2 Tingkat Stainless Steel 304 / Lunch Box Vacuum Sup Dengan Sendok Stainless",
-   "gambar": "",
-   "galeri": [],
-   "tautan": [
-    "https://s.shopee.co.id/2Laegp4TeG"
-   ],
-   "harga_dari": "mulai Rp39.600",
-   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp39.600-Rp107.800), bisa berubah",
-   "last_checked": "2026-12-15",
-   "kategori": "Perlengkapan Rumah",
-   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
-   "nama_halaman_produk": "Kotak Bekal Stainless 2 Tingkat Stainless Steel 304 / Lunch Box Vacuum Sup Dengan Sendok Stainless",
-   "deskripsi": "Kotak bekal stainless 2 tingkat bahan stainless steel 304, lunch box vacuum untuk sup, dilengkapi sendok stainless. Rating 4.8 dari 1,4RB penilaian, terjual 5RB+.",
-   "tags": [
-    "kotak bekal",
-    "lunch box",
-    "stainless 304"
-   ],
-   "catatan_kurasi": "Data dari tampilan awal halaman produk Shopee 15 Des 2026: harga Rp39.600-Rp107.800, rating 4.8 dari 1,4RB penilaian, terjual 5RB+, pre-order tidak terlihat. Nama toko tidak tampil dan tidak dikarang. Foto produk belum ada, menunggu foto dari Wandi.",
-   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi, dimasukkan ke katalog 15 Des 2026; foto belum ada",
-   "url": "produk/kotak-bekal-stainless-2-tingkat-304/",
-   "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F631131742%2F24785452180?&affiliate_id=11323811112"
-  },
-  {
    "slug": "rak-troli-dapur-4-susun-beroda",
    "nama": "Rak Troli Dapur 4 Susun Serbaguna Beroda Rak Penyimpanan Portable Organize Kamar Mandi",
    "gambar": "",
@@ -5246,54 +5069,6 @@
    "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1208563029%2F29063309462?&affiliate_id=11323811112"
   },
   {
-   "slug": "sabun-cuci-piring-1-liter",
-   "nama": "Sabun Cuci Piring 1 Liter",
-   "gambar": "",
-   "galeri": [],
-   "tautan": [
-    "https://s.shopee.co.id/9pgfcSsthk"
-   ],
-   "harga_dari": "mulai Rp11.000",
-   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp11.000), bisa berubah",
-   "last_checked": "2026-12-15",
-   "kategori": "Perlengkapan Rumah",
-   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
-   "nama_halaman_produk": "Sabun Cuci Piring 1 Liter",
-   "deskripsi": "Sabun Cuci Piring 1 Liter. Rating 4.3 dari 6,5RB penilaian, terjual 10RB+.",
-   "tags": [
-    "sabun cuci piring",
-    "deterjen cair"
-   ],
-   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp11.000, rating 4.3 dari 6,5RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
-   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
-   "url": "produk/sabun-cuci-piring-1-liter/",
-   "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1651671075%2F41823692777?&affiliate_id=11323811112"
-  },
-  {
-   "slug": "piring-rotan-plastik-12-pcs",
-   "nama": "Piring Rotan Plastik 12 PCS (1 Lusin) BPA Free",
-   "gambar": "",
-   "galeri": [],
-   "tautan": [
-    "https://s.shopee.co.id/3LTBsWzIQA"
-   ],
-   "harga_dari": "mulai Rp15.898",
-   "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp15.898), bisa berubah",
-   "last_checked": "2026-12-15",
-   "kategori": "Perlengkapan Rumah",
-   "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
-   "nama_halaman_produk": "Piring Rotan Plastik 12 PCS (1 Lusin) BPA Free",
-   "deskripsi": "Piring Rotan Plastik 12 PCS (1 Lusin) BPA Free. Rating 4.9 dari 2,3RB penilaian, terjual 10RB+.",
-   "tags": [
-    "piring rotan",
-    "piring plastik"
-   ],
-   "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp15.898, rating 4.9 dari 2,3RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
-   "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
-   "url": "produk/piring-rotan-plastik-12-pcs/",
-   "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1611987626%2F26390105807?&affiliate_id=11323811112"
-  },
-  {
    "slug": "gorden-kolong-dapur-katun-embos",
    "nama": "Gorden Kolong Dapur Tinggi 50-90 Lebar 120cm Bahan Katun Polos Embos Tebal 100gsm",
    "gambar": "",
@@ -5440,44 +5215,6 @@
    "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
    "url": "produk/rinso-cair-botolan-500an-isi-96/",
    "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59812625%2F42274890655?&affiliate_id=11323811112"
-  },
-  {
-   "slug": "lazzen-rak-piring-wastafel-2-tingkat",
-   "nama": "Lazzen Rak Piring Wastafel 2 Tingkat",
-   "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-2-tingkat.jpg",
-   "galeri": [
-    "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-2-tingkat.jpg"
-   ],
-   "tautan": [
-    "https://s.shopee.co.id/4LLpp8DmDq"
-   ],
-   "harga_dari": "Cek harga & promo di Shopee",
-   "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
-   "last_checked": "2026-12-19",
-   "kategori": "Perlengkapan Rumah",
-   "toko": "Shopee (nama toko tidak tampil; merek Lazzen terlihat di gambar)",
-   "nama_halaman_produk": "Lazzen Rak Piring Wastafel 2 Tingkat",
-   "deskripsi": "Rak piring wastafel 2 tingkat warna hitam dengan keranjang kawat di atas wastafel dapur, tempat piring dan gelas, holder alat makan, gantungan peralatan dapur, keranjang kecil untuk spons/botol, serta holder talenan atau tutup panci di sisi kiri.",
-   "tags": [
-    "rak piring",
-    "rak wastafel",
-    "rak dapur",
-    "lazzen",
-    "peniris piring"
-   ],
-   "catatan_kurasi": "Data dari gambar dan link yang dikirim Wandi 19 Des 2026. Gambar menampilkan rak 2 tingkat di atas wastafel dengan tulisan Lazzen, Pengiriman 24 jam, dan support COD. Harga, rating, ukuran, dan nama toko tidak terlihat, jadi tidak dikarang; cek tautan Shopee untuk detail terbaru.",
-   "sumber_data": "Gambar dan link afiliasi dari Wandi 19 Des 2026; harga belum terverifikasi",
-   "url": "produk/lazzen-rak-piring-wastafel-2-tingkat/",
-   "halaman": "https://katalog-wandi.pages.dev/produk/lazzen-rak-piring-wastafel-2-tingkat/",
-   "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-2-tingkat.jpg",
-   "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-2-tingkat.jpg",
-   "link": "https://s.shopee.co.id/4LLpp8DmDq",
-   "tautan_afiliat": "https://s.shopee.co.id/4LLpp8DmDq",
-   "harga": "Cek harga & promo di Shopee",
-   "price_text": "Cek harga & promo di Shopee",
-   "sumber": "Shopee",
-   "mata_uang": "IDR",
-   "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1449489467%2F29582124038?&affiliate_id=11323811112"
   },
   {
    "slug": "mini-rice-cooker-multifungsi-us-stores",
@@ -6449,7 +6186,8 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series-sabun-cuci-muka.jpg"
    ],
    "tautan": [
-    "https://s.shopee.co.id/1BOsiBpM3G"
+    "https://s.shopee.co.id/1BOsiBpM3G",
+    "https://s.shopee.co.id/6L6d3HbVoc"
    ],
    "harga_dari": "Rp23.030",
    "price_status": "harga terlihat Rp23.030 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
@@ -6457,13 +6195,16 @@
    "kategori": "Perawatan & Kecantikan",
    "toko": "Wardah Official Shop",
    "nama_halaman_produk": "WARDAH Facial Wash All Series - Acnederm, C-Defense, Lightening Lightplus, Perfect Bright Now, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser - Face Wash, Sabun Cuci Muka - Skincare",
-   "deskripsi": "Facial wash Wardah semua seri: Acnederm, C-Defense, Lightening Lightplus, Perfect Bright, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser.",
+   "deskripsi": "Sabun cuci muka Wardah semua series: Acnederm, C-Defense, Lightening Lightplus, Perfect Bright, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser.",
    "tags": [
     "wardah facial wash",
     "sabun cuci muka",
-    "pembersih wajah wardah"
+    "pembersih wajah wardah",
+    "wardah",
+    "facial wash",
+    "skincare"
    ],
-   "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+   "catatan_kurasi": "Dari link Wandi 2026-12-22. Sabun cuci muka Wardah semua series: Acnederm, C-Defense, Lightening Lightplus, Perfect Bright, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp20.500.",
    "sumber_data": "Link Wandi",
    "url": "produk/wardah-facial-wash-all-series-sabun-cuci-muka/",
    "halaman": "https://katalog-wandi.pages.dev/produk/wardah-facial-wash-all-series-sabun-cuci-muka/",
@@ -6485,7 +6226,8 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-sunscreen-uv-shield-all-series-spf-50.jpg"
    ],
    "tautan": [
-    "https://s.shopee.co.id/2VuGIeJc7f"
+    "https://s.shopee.co.id/2VuGIeJc7f",
+    "https://s.shopee.co.id/8AYHExaOu0"
    ],
    "harga_dari": "Rp75.411",
    "price_status": "harga terlihat Rp75.411 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
@@ -6493,13 +6235,17 @@
    "kategori": "Perawatan & Kecantikan",
    "toko": "Wardah Official Shop",
    "nama_halaman_produk": "Wardah Sunscreen UV Shield All Series (Airy Smooth Essential Gel Acne Calming Aqua Fresh Tone Up Physical) Sunscreen SPF 50 PA SPF 35 PA Sunscreen No.1 Sunscreen of the Year - Skincare",
-   "deskripsi": "Sunscreen Wardah UV Shield semua seri: Airy Smooth, Essential Gel, Acne Calming, Aqua Fresh, Tone Up, Physical, SPF 50 PA dan SPF 35 PA.",
+   "deskripsi": "Sunscreen Wardah UV Shield semua series: Airy Smooth, Essential Gel, Acne Calming, Aqua Fresh, Tone Up, Physical, Bright-C, PDRN; SPF 50 dan SPF 35; tidak lengket, no whitecast, ringan.",
    "tags": [
     "wardah sunscreen",
     "uv shield spf 50",
-    "sunscreen wajah"
+    "sunscreen wajah",
+    "wardah",
+    "uv shield",
+    "sunscreen all series",
+    "spf 50"
    ],
-   "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+   "catatan_kurasi": "Dari link Wandi 2026-12-22. Sunscreen Wardah UV Shield semua series (Airy Smooth, Essential Gel, Acne Calming, Aqua Fresh, Tone Up, Physical, Bright-C, PDRN; SPF 50 & SPF 35). Harga kartu produk Threads 15 Des 2026: Rp40.180-Rp230 ribu lebih, ujung atas terpotong kartu; rating visual 4,5 bintang dari 272473 penilaian (label penilaian terpotong kartu). Nama toko dan jumlah terjual tidak tampil di kartu.",
    "sumber_data": "Link Wandi",
    "url": "produk/wardah-sunscreen-uv-shield-all-series-spf-50/",
    "halaman": "https://katalog-wandi.pages.dev/produk/wardah-sunscreen-uv-shield-all-series-spf-50/",
@@ -9353,7 +9099,8 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/piring-rotan-plastik-12-pcs-1-lusin-bpa-free.jpg"
    ],
    "tautan": [
-    "https://s.shopee.co.id/AKdG12l5KO"
+    "https://s.shopee.co.id/AKdG12l5KO",
+    "https://s.shopee.co.id/3LTBsWzIQA"
    ],
    "harga_dari": "Rp15.798",
    "price_status": "harga terlihat Rp15.798 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
@@ -9361,15 +9108,17 @@
    "kategori": "Perlengkapan Rumah",
    "toko": "Shopee (nama toko tidak tampil saat dicek)",
    "nama_halaman_produk": "PIRING ROTAN PLASTIK 12 PCS (1 LUSIN) BPA FREE",
-   "deskripsi": "Piring Rotan Plastik 12 Pcs 1 Lusin BPA Free.",
+   "deskripsi": "Piring Rotan Plastik 12 PCS (1 Lusin) BPA Free. Rating 4.9 dari 2,3RB penilaian, terjual 10RB+.",
    "tags": [
     "piring",
     "rotan",
     "plastik",
     "pcs",
-    "lusin"
+    "lusin",
+    "piring rotan",
+    "piring plastik"
    ],
-   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026.",
+   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp15.898, rating 4.9 dari 2,3RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
    "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
    "url": "produk/piring-rotan-plastik-12-pcs-1-lusin-bpa-free/",
    "halaman": "https://katalog-wandi.pages.dev/produk/piring-rotan-plastik-12-pcs-1-lusin-bpa-free/",
@@ -9391,7 +9140,8 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum.jpg"
    ],
    "tautan": [
-    "https://s.shopee.co.id/Lpu6iY6tj"
+    "https://s.shopee.co.id/Lpu6iY6tj",
+    "https://s.shopee.co.id/2Laegp4TeG"
    ],
    "harga_dari": "Rp41.800-Rp113.500",
    "price_status": "harga terlihat Rp41.800-Rp113.500 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
@@ -9399,15 +9149,18 @@
    "kategori": "Perlengkapan Rumah",
    "toko": "Shopee (nama toko tidak tampil saat dicek)",
    "nama_halaman_produk": "Kotak Bekal Stainless 2 Tingkat Stainless Steel 304 / Lunch Box Vacuum Sup Dengan Sendok Stainless",
-   "deskripsi": "Kotak Bekal Stainless 2 Tingkat 304 Lunch Box Vacuum.",
+   "deskripsi": "Kotak bekal stainless 2 tingkat bahan stainless steel 304, lunch box vacuum untuk sup, dilengkapi sendok stainless. Rating 4.8 dari 1,4RB penilaian, terjual 5RB+.",
    "tags": [
     "kotak",
     "bekal",
     "stainless",
     "tingkat",
-    "304"
+    "304",
+    "kotak bekal",
+    "lunch box",
+    "stainless 304"
    ],
-   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026.",
+   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Data dari tampilan awal halaman produk Shopee 15 Des 2026: harga Rp39.600-Rp107.800, rating 4.8 dari 1,4RB penilaian, terjual 5RB+, pre-order tidak terlihat. Nama toko tidak tampil dan tidak dikarang. Foto produk belum ada, menunggu foto dari Wandi.",
    "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
    "url": "produk/kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum/",
    "halaman": "https://katalog-wandi.pages.dev/produk/kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum/",
@@ -9467,7 +9220,8 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-stainless-steel-hitam.jpg"
    ],
    "tautan": [
-    "https://s.shopee.co.id/gSkVNxGVJ"
+    "https://s.shopee.co.id/gSkVNxGVJ",
+    "https://s.shopee.co.id/4LLpp8DmDq"
    ],
    "harga_dari": "Rp194.999",
    "price_status": "harga terlihat Rp194.999 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
@@ -9475,15 +9229,19 @@
    "kategori": "Perlengkapan Rumah",
    "toko": "Shopee (nama toko tidak tampil saat dicek)",
    "nama_halaman_produk": "LAZZEN - Rak Piring Wastafel Stainless Steel Hitam Cuci Piring Rak Piring Dapur Penyimpanan Dapur Stainless Steel Dish Rack Muat Mangkuk Dan Piring",
-   "deskripsi": "Lazzen Rak Piring Wastafel Stainless Steel Hitam.",
+   "deskripsi": "Rak piring wastafel 2 tingkat warna hitam dengan keranjang kawat di atas wastafel dapur, tempat piring dan gelas, holder alat makan, gantungan peralatan dapur, keranjang kecil untuk spons/botol, serta holder talenan atau tutup panci di sisi kiri.",
    "tags": [
     "lazzen",
     "rak",
     "piring",
     "wastafel",
-    "stainless"
+    "stainless",
+    "rak piring",
+    "rak wastafel",
+    "rak dapur",
+    "peniris piring"
    ],
-   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026.",
+   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Data dari gambar dan link yang dikirim Wandi 19 Des 2026. Gambar menampilkan rak 2 tingkat di atas wastafel dengan tulisan Lazzen, Pengiriman 24 jam, dan support COD. Harga, rating, ukuran, dan nama toko tidak terlihat, jadi tidak dikarang; cek tautan Shopee untuk detail terbaru.",
    "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
    "url": "produk/lazzen-rak-piring-wastafel-stainless-steel-hitam/",
    "halaman": "https://katalog-wandi.pages.dev/produk/lazzen-rak-piring-wastafel-stainless-steel-hitam/",
@@ -9673,7 +9431,8 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabun-cuci-piring-1-liter-2-utama.jpg"
    ],
    "tautan": [
-    "https://s.shopee.co.id/9V491j9bvm"
+    "https://s.shopee.co.id/9V491j9bvm",
+    "https://s.shopee.co.id/9pgfcSsthk"
    ],
    "harga_dari": "Rp11.000",
    "price_status": "harga terlihat Rp11.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
@@ -9681,14 +9440,16 @@
    "kategori": "Perlengkapan Rumah",
    "toko": "Shopee (nama toko tidak tampil saat dicek)",
    "nama_halaman_produk": "sabun cucu piring 1liter",
-   "deskripsi": "Sabun Cuci Piring 1 Liter.",
+   "deskripsi": "Sabun Cuci Piring 1 Liter. Rating 4.3 dari 6,5RB penilaian, terjual 10RB+.",
    "tags": [
     "sabun",
     "cuci",
     "piring",
-    "liter"
+    "liter",
+    "sabun cuci piring",
+    "deterjen cair"
    ],
-   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026. Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp11.000, rating 4.3 dari 6,5RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
    "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
    "url": "produk/sabun-cuci-piring-1-liter-2/",
    "halaman": "https://katalog-wandi.pages.dev/produk/sabun-cuci-piring-1-liter-2/",
@@ -10102,7 +9863,8 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gamis-nayara-ceruty-digital-printing-busui-friendly-2-golden-brown.jpg"
    ],
    "tautan": [
-    "https://s.shopee.co.id/9V492TLtdZ"
+    "https://s.shopee.co.id/9V492TLtdZ",
+    "https://s.shopee.co.id/9zzvMj0i2q"
    ],
    "harga_dari": "Rp140.999-Rp149.999",
    "price_status": "harga terlihat Rp140.999-Rp149.999 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
@@ -10110,15 +9872,19 @@
    "kategori": "Fashion Muslim",
    "toko": "Shopee (nama toko tidak tampil saat dicek)",
    "nama_halaman_produk": "Gamis Nayara Bahan Ceruty Digital Printing – Dress Muslimah Elegant & Flowy (Busui Friendly)",
-   "deskripsi": "Gamis Nayara Ceruty Digital Printing Busui Friendly.",
+   "deskripsi": "Gamis Nayara bahan ceruty digital printing motif etnik bunga, lengan balon, elegant & flowy, busui friendly.",
    "tags": [
     "gamis",
     "nayara",
     "ceruty",
     "digital",
-    "printing"
+    "printing",
+    "gamis nayara",
+    "ceruty digital printing",
+    "busui friendly",
+    "motif etnik"
    ],
-   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+   "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026. Gamis Nayara bahan ceruty digital printing motif etnik bunga, lengan balon, elegant & flowy, busui friendly. Harga kartu produk Threads 15 Des 2026: Rp140.999-Rp149 ribu lebih, ujung atas terpotong kartu; rating visual 4,5 bintang dari 296 penilaian. Nama toko dan jumlah terjual tidak tampil di kartu.",
    "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
    "url": "produk/gamis-nayara-ceruty-digital-printing-busui-friendly-2/",
    "halaman": "https://katalog-wandi.pages.dev/produk/gamis-nayara-ceruty-digital-printing-busui-friendly-2/",
@@ -14504,7 +14270,8 @@
     "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm.jpg"
    ],
    "tautan": [
-    "https://s.shopee.co.id/4LM64KD4bj"
+    "https://s.shopee.co.id/4LM64KD4bj",
+    "https://s.shopee.co.id/907OE1Q2PJ"
    ],
    "harga_dari": "Rp35.000 - Rp132.009",
    "price_status": "harga terlihat Rp35.000 - Rp132.009 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
@@ -14512,13 +14279,15 @@
    "kategori": "Perawatan & Kecantikan",
    "toko": "Hanasui Official Shop",
    "nama_halaman_produk": "[BEST SELLER] Hanasui Next Level Butter Balm - Color Tinted Lip Balm Melembabkan & Mencerahkan Bibir Lightweight & Cover Bibir Gelap Hyper Gloss Lip Care Color Lip Serum Bibir Hitam Jadi Pink Colorfit Lip Treatment Lipgloss Liptint Lip Oil Lip Cream",
-   "deskripsi": "Color tinted lip balm Hanasui Next Level Butter Balm melembabkan dan mencerahkan bibir, hyper gloss, 10 varian.",
+   "deskripsi": "Color tinted lip balm melembabkan & mencerahkan bibir, lightweight, cover bibir gelap, hyper gloss. Shade 01 Butterly Pink, 02 Peach Better, 03 Maple Waffle, 04 Mellow Rose, 05 Rosy Milk, 06 Cherry Pop.",
    "tags": [
     "hanasui",
     "butter balm",
-    "lip balm"
+    "lip balm",
+    "tinted lip balm",
+    "lip tint"
    ],
-   "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+   "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya. Color tinted lip balm melembabkan & mencerahkan bibir, lightweight, cover bibir gelap, hyper gloss. Shade 01 Butterly Pink, 02 Peach Better, 03 Maple Waffle, 04 Mellow Rose, 05 Rosy Milk, 06 Cherry Pop. Toko Shopee Mall (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp30.200.",
    "sumber_data": "Link Wandi",
    "url": "produk/hanasui-next-level-butter-balm/",
    "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-next-level-butter-balm/",
