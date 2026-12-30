@@ -6,7 +6,7 @@
   "last_checked": "2026-12-30",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 267,
+  "jumlah_produk": 268,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -13359,6 +13359,191 @@
       "ukuran": [
         "5ml"
       ]
+    },
+    {
+      "slug": "omg-oh-my-glam-mattelast-lip-cream",
+      "nama": "OMG Oh My Glam Mattelast Lip Cream",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7fcY2IuOX9"
+      ],
+      "harga_dari": "Rp19.155",
+      "price_status": "harga terlihat Rp19.155 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "MoonLight Baby Shop",
+      "nama_halaman_produk": "OMG Oh My Glam Mattelast Lip Cream - Warna Intens, Ombre Approved Lebih Melembabkan",
+      "deskripsi": "Lip cream matte OMG Oh My Glam Mattelast warna intens, ombre approved, lebih melembabkan, 30 varian.",
+      "tags": [
+        "omg",
+        "mattelast",
+        "lip cream"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/omg-oh-my-glam-mattelast-lip-cream/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/omg-oh-my-glam-mattelast-lip-cream/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream.jpg",
+      "link": "https://s.shopee.co.id/7fcY2IuOX9",
+      "tautan_afiliat": "https://s.shopee.co.id/7fcY2IuOX9",
+      "harga": "Rp19.155",
+      "price_text": "Rp19.155",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "OMG 01 Dreamy",
+          "warna": "OMG 01 Dreamy"
+        },
+        {
+          "nama": "OMG 04 Sunset",
+          "warna": "OMG 04 Sunset"
+        },
+        {
+          "nama": "OMG 10 Shell",
+          "warna": "OMG 10 Shell"
+        },
+        {
+          "nama": "OMG 11 Bumble",
+          "warna": "OMG 11 Bumble",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-11-bumble.jpg"
+        },
+        {
+          "nama": "OMG 12 Scarlet",
+          "warna": "OMG 12 Scarlet",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-12-scarlet.jpg"
+        },
+        {
+          "nama": "OMG 13 Latte",
+          "warna": "OMG 13 Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-13-latte.jpg"
+        },
+        {
+          "nama": "OMG 14 Cappucino",
+          "warna": "OMG 14 Cappucino",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-14-cappucino.jpg"
+        },
+        {
+          "nama": "OMG 15 Espresso",
+          "warna": "OMG 15 Espresso",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-15-espresso.jpg"
+        },
+        {
+          "nama": "OMG 18 Luxe",
+          "warna": "OMG 18 Luxe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-18-luxe.jpg"
+        },
+        {
+          "nama": "OMG 19 Spiced",
+          "warna": "OMG 19 Spiced",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-19-spiced.jpg"
+        },
+        {
+          "nama": "OMG 20 Blossom",
+          "warna": "OMG 20 Blossom",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-20-blossom.jpg"
+        },
+        {
+          "nama": "OMG 21 Passion",
+          "warna": "OMG 21 Passion",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-21-passion.jpg"
+        },
+        {
+          "nama": "OMG 22 Crushed",
+          "warna": "OMG 22 Crushed",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-22-crushed.jpg"
+        },
+        {
+          "nama": "OMG 23 Rose",
+          "warna": "OMG 23 Rose",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-23-rose.jpg"
+        },
+        {
+          "nama": "OMG 24 Berry",
+          "warna": "OMG 24 Berry",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-24-berry.jpg"
+        },
+        {
+          "nama": "OMG 25 Ruby",
+          "warna": "OMG 25 Ruby",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-25-ruby.jpg"
+        },
+        {
+          "nama": "OMG 26 EXTRA",
+          "warna": "OMG 26 EXTRA",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-26-extra.jpg"
+        },
+        {
+          "nama": "OMG 27 Strike",
+          "warna": "OMG 27 Strike",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-27-strike.jpg"
+        },
+        {
+          "nama": "OMG 28 Cromboloni",
+          "warna": "OMG 28 Cromboloni",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-28-cromboloni.jpg"
+        },
+        {
+          "nama": "OMG 29 Berry Pancake",
+          "warna": "OMG 29 Berry Pancake",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-29-berry-pancake.jpg"
+        },
+        {
+          "nama": "OMG 30 Cookie Bomb",
+          "warna": "OMG 30 Cookie Bomb",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-30-cookie-bomb.jpg"
+        },
+        {
+          "nama": "OMG 31 Iconic",
+          "warna": "OMG 31 Iconic",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-31-iconic.jpg"
+        },
+        {
+          "nama": "OMG 32 Charming",
+          "warna": "OMG 32 Charming",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-32-charming.jpg"
+        },
+        {
+          "nama": "OMG 33 Fearless",
+          "warna": "OMG 33 Fearless",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-33-fearless.jpg"
+        },
+        {
+          "nama": "OMG 34 Sassy",
+          "warna": "OMG 34 Sassy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-34-sassy.jpg"
+        },
+        {
+          "nama": "OMG TINT 01 Crepe",
+          "warna": "OMG TINT 01 Crepe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-01-crepe.jpg"
+        },
+        {
+          "nama": "OMG TINT 02 Sienna",
+          "warna": "OMG TINT 02 Sienna",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-02-sienna.jpg"
+        },
+        {
+          "nama": "OMG TINT 03 Spring",
+          "warna": "OMG TINT 03 Spring",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-03-spring.jpg"
+        },
+        {
+          "nama": "OMG TINT 04 Burgundy",
+          "warna": "OMG TINT 04 Burgundy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-04-burgundy.jpg"
+        },
+        {
+          "nama": "OMG TINT 05 Caramel",
+          "warna": "OMG TINT 05 Caramel",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-05-caramel.jpg"
+        }
+      ],
+      "ukuran": null
     }
   ],
   "diperbarui": "2026-12-28"
