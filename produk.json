@@ -6,7 +6,7 @@
   "last_checked": "2026-12-30",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 300,
+  "jumlah_produk": 306,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -16103,6 +16103,404 @@
       "ukuran": [
         "Ukuran Besar",
         "250ML"
+      ]
+    },
+    {
+      "slug": "credifox-tas-daypack-25-liter-explorer",
+      "nama": "CREDIFOX Tas Daypack 25 Liter Explorer",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKdImpYIRM"
+      ],
+      "harga_dari": "Rp193.400",
+      "price_status": "harga terlihat Rp193.400 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "Credifox Official Store",
+      "nama_halaman_produk": "CREDIFOX Tas daypack kapasitas 25liter seri explorer - tas ransel outdoor - tas backpack - tas hiking",
+      "deskripsi": "CREDIFOX tas daypack kapasitas 25 liter seri explorer untuk outdoor dan hiking.",
+      "tags": [
+        "credifox",
+        "daypack",
+        "tas ransel outdoor"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/credifox-tas-daypack-25-liter-explorer/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/credifox-tas-daypack-25-liter-explorer/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer.jpg",
+      "link": "https://s.shopee.co.id/AKdImpYIRM",
+      "tautan_afiliat": "https://s.shopee.co.id/AKdImpYIRM",
+      "harga": "Rp193.400",
+      "price_text": "Rp193.400",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "HITAM PULLER ORANYE",
+          "warna": "HITAM PULLER ORANYE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer-hitam-puller-oranye.jpg"
+        },
+        {
+          "nama": "NAVY",
+          "warna": "NAVY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer-navy.jpg"
+        },
+        {
+          "nama": "ARMY",
+          "warna": "ARMY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer-army.jpg"
+        }
+      ],
+      "ukuran": [
+        "25liter",
+        "40x17x15"
+      ]
+    },
+    {
+      "slug": "mawa-dah-syar-i-set-khimar-cringkle-airflow",
+      "nama": "Mawa'dah Syar'i Set Khimar Cringkle Airflow",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mawa-dah-syar-i-set-khimar-cringkle-airflow.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mawa-dah-syar-i-set-khimar-cringkle-airflow.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/30qi3MqwSf"
+      ],
+      "harga_dari": "Rp92.665 - Rp142.560",
+      "price_status": "harga terlihat Rp92.665 - Rp142.560 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Fashion Muslim",
+      "toko": "LARISSS...ID",
+      "nama_halaman_produk": "LARIS ID~Mawa'dah Syar'i Set Khimar Terbaru Cringkle Airflow Premium - Ukuran M - L – XL - XXL",
+      "deskripsi": "Mawa'dah Syar'i set khimar bahan cringkle airflow premium ukuran M sampai XXL.",
+      "tags": [
+        "mawadah syari",
+        "set khimar",
+        "cringkle airflow"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/mawa-dah-syar-i-set-khimar-cringkle-airflow/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mawa-dah-syar-i-set-khimar-cringkle-airflow/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mawa-dah-syar-i-set-khimar-cringkle-airflow.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mawa-dah-syar-i-set-khimar-cringkle-airflow.jpg",
+      "link": "https://s.shopee.co.id/30qi3MqwSf",
+      "tautan_afiliat": "https://s.shopee.co.id/30qi3MqwSf",
+      "harga": "Rp92.665 - Rp142.560",
+      "price_text": "Rp92.665 - Rp142.560",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mawa-dah-syar-i-set-khimar-cringkle-airflow-hitam.jpg"
+        }
+      ],
+      "ukuran": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "slug": "bagsmart-laptop-backpack-15-6-inch-wanita",
+      "nama": "BAGSMART Laptop Backpack 15.6 Inch Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bagsmart-laptop-backpack-15-6-inch-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bagsmart-laptop-backpack-15-6-inch-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5qAtQbbMPq"
+      ],
+      "harga_dari": "Rp354.000",
+      "price_status": "harga terlihat Rp354.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "BAGSMART Official Store",
+      "nama_halaman_produk": "BAGSMART Laptop Backpack 15.6Inch for Women Travel Backpack Kuliah Travel Ransel Quilted Water",
+      "deskripsi": "BAGSMART backpack laptop 15.6 inch wanita model quilted untuk kuliah dan travel.",
+      "tags": [
+        "bagsmart",
+        "backpack laptop",
+        "tas ransel wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/bagsmart-laptop-backpack-15-6-inch-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/bagsmart-laptop-backpack-15-6-inch-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bagsmart-laptop-backpack-15-6-inch-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bagsmart-laptop-backpack-15-6-inch-wanita.jpg",
+      "link": "https://s.shopee.co.id/5qAtQbbMPq",
+      "tautan_afiliat": "https://s.shopee.co.id/5qAtQbbMPq",
+      "harga": "Rp354.000",
+      "price_text": "Rp354.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pink-15.6 inch",
+          "warna": "Pink-15.6 inch"
+        },
+        {
+          "nama": "Floral-15.6 inch",
+          "warna": "Floral-15.6 inch"
+        },
+        {
+          "nama": "Camel-15.6 inch",
+          "warna": "Camel-15.6 inch"
+        },
+        {
+          "nama": "Black-15.6 inch",
+          "warna": "Black-15.6 inch"
+        },
+        {
+          "nama": "Brown-15.6 inch",
+          "warna": "Brown-15.6 inch"
+        },
+        {
+          "nama": "Beige-15.6 inch",
+          "warna": "Beige-15.6 inch"
+        },
+        {
+          "nama": "Grayish Green-15.6",
+          "warna": "Grayish Green-15.6"
+        },
+        {
+          "nama": "Clay Powder-15.6",
+          "warna": "Clay Powder-15.6"
+        },
+        {
+          "nama": "New Daily-15.6 inch",
+          "warna": "New Daily-15.6 inch"
+        },
+        {
+          "nama": "Purple-15.6 inch",
+          "warna": "Purple-15.6 inch"
+        },
+        {
+          "nama": "Mini-Pink",
+          "warna": "Mini-Pink"
+        },
+        {
+          "nama": "Mini-Black",
+          "warna": "Mini-Black"
+        },
+        {
+          "nama": "Mini-Brown",
+          "warna": "Mini-Brown"
+        },
+        {
+          "nama": "Mini-Camel",
+          "warna": "Mini-Camel"
+        },
+        {
+          "nama": "Mini-Coffee Brown",
+          "warna": "Mini-Coffee Brown"
+        },
+        {
+          "nama": "Mini-Haze Green",
+          "warna": "Mini-Haze Green"
+        },
+        {
+          "nama": "Mini-Dark Pink",
+          "warna": "Mini-Dark Pink"
+        },
+        {
+          "nama": "Mini-Beige",
+          "warna": "Mini-Beige"
+        },
+        {
+          "nama": "Mini-Light Blue",
+          "warna": "Mini-Light Blue"
+        },
+        {
+          "nama": "Mini-Qinghui Blue",
+          "warna": "Mini-Qinghui Blue"
+        },
+        {
+          "nama": "Mini-Rose Red",
+          "warna": "Mini-Rose Red"
+        },
+        {
+          "nama": "Mini-Light Purple",
+          "warna": "Mini-Light Purple"
+        },
+        {
+          "nama": "Light Blue-15.6 inch",
+          "warna": "Light Blue-15.6 inch"
+        },
+        {
+          "nama": "Burnt Brown Ash-15.6",
+          "warna": "Burnt Brown Ash-15.6"
+        },
+        {
+          "nama": "Mini-Deep Red",
+          "warna": "Mini-Deep Red"
+        },
+        {
+          "nama": "Black-Mini(Pain Pack",
+          "warna": "Black-Mini(Pain Pack"
+        },
+        {
+          "nama": "Pink-Mini(Pain Pack)",
+          "warna": "Pink-Mini(Pain Pack)"
+        },
+        {
+          "nama": "Brown(fit 14\")-M",
+          "warna": "Brown(fit 14\")-M"
+        }
+      ],
+      "ukuran": [
+        "Mini 21x11x29",
+        "30x20x44"
+      ]
+    },
+    {
+      "slug": "yeexi-kipas-angin-berdiri-16-inch",
+      "nama": "YEEXi Kipas Angin Berdiri 16 Inch",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yeexi-kipas-angin-berdiri-16-inch.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yeexi-kipas-angin-berdiri-16-inch.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6AnjpGtmJ3"
+      ],
+      "harga_dari": "Rp80.079",
+      "price_status": "harga terlihat Rp80.079 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "YEEXI.",
+      "nama_halaman_produk": "YEEXi Kipas 16 inch Kipas Angin Berdiri Advance Stand Fan Volume udara yang besar",
+      "deskripsi": "YEEXi kipas angin berdiri 16 inch model stand fan.",
+      "tags": [
+        "yeexi",
+        "kipas angin berdiri",
+        "stand fan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/yeexi-kipas-angin-berdiri-16-inch/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/yeexi-kipas-angin-berdiri-16-inch/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yeexi-kipas-angin-berdiri-16-inch.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yeexi-kipas-angin-berdiri-16-inch.jpg",
+      "link": "https://s.shopee.co.id/6AnjpGtmJ3",
+      "tautan_afiliat": "https://s.shopee.co.id/6AnjpGtmJ3",
+      "harga": "Rp80.079",
+      "price_text": "Rp80.079",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "16 inch",
+        "12''",
+        "6''",
+        "tinggi dapat ditarik 15cm"
+      ]
+    },
+    {
+      "slug": "yumi-kipas-angin-berdiri-3-tingkat-kecepatan",
+      "nama": "YUMI Kipas Angin Berdiri 3 Tingkat Kecepatan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8VBebaTJUw"
+      ],
+      "harga_dari": "Rp200.000",
+      "price_status": "harga terlihat Rp200.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "YumiHomeAppliances",
+      "nama_halaman_produk": "[YUMI] Kipas Angin Berdiri / Kipas Angin Fan Elektrik Rotation Stand Fan Premium 3 Tingkat Kecepatan",
+      "deskripsi": "YUMI kipas angin berdiri elektrik rotation stand fan 3 tingkat kecepatan.",
+      "tags": [
+        "yumi",
+        "kipas angin berdiri",
+        "stand fan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/yumi-kipas-angin-berdiri-3-tingkat-kecepatan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/yumi-kipas-angin-berdiri-3-tingkat-kecepatan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan.jpg",
+      "link": "https://s.shopee.co.id/8VBebaTJUw",
+      "tautan_afiliat": "https://s.shopee.co.id/8VBebaTJUw",
+      "harga": "Rp200.000",
+      "price_text": "Rp200.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan-putih.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan-hitam.jpg"
+        }
+      ],
+      "ukuran": [
+        "89cmx29cmx26,5cm"
+      ]
+    },
+    {
+      "slug": "wall-fan-shishu-remote-16-inch",
+      "nama": "WALL FAN SHISHU Remote 16 Inch",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wall-fan-shishu-remote-16-inch.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wall-fan-shishu-remote-16-inch.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ARLOpUygO"
+      ],
+      "harga_dari": "Rp215.000 - Rp245.000",
+      "price_status": "harga terlihat Rp215.000 - Rp245.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Rumahbelanja_online",
+      "nama_halaman_produk": "WALL FAN SHISHU REMOTE 16 INCH KIPAS ANGIN DINDING REMOT TERBARU",
+      "deskripsi": "SHISHU wall fan kipas angin dinding remote 16 inch.",
+      "tags": [
+        "shishu",
+        "wall fan",
+        "kipas dinding remote"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wall-fan-shishu-remote-16-inch/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wall-fan-shishu-remote-16-inch/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wall-fan-shishu-remote-16-inch.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wall-fan-shishu-remote-16-inch.jpg",
+      "link": "https://s.shopee.co.id/9ARLOpUygO",
+      "tautan_afiliat": "https://s.shopee.co.id/9ARLOpUygO",
+      "harga": "Rp215.000 - Rp245.000",
+      "price_text": "Rp215.000 - Rp245.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "TANPA BUBBLE"
+        },
+        {
+          "nama": "BUBBLE"
+        },
+        {
+          "nama": "BUBBLE 5 LAPIS"
+        }
+      ],
+      "ukuran": [
+        "16 INCH"
       ]
     }
   ],
