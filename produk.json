@@ -6,7 +6,7 @@
   "last_checked": "2026-12-30",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 272,
+  "jumlah_produk": 273,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -14155,6 +14155,70 @@
       ],
       "ukuran": [
         "2.9 g"
+      ]
+    },
+    {
+      "slug": "cetakan-jelly-mie-noodle-jelly-mold",
+      "nama": "Cetakan Jelly Mie Noodle Jelly Mold",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetakan-jelly-mie-noodle-jelly-mold.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetakan-jelly-mie-noodle-jelly-mold.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8poVQYrJqg"
+      ],
+      "harga_dari": "Rp11.285",
+      "price_status": "harga terlihat Rp11.285 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Kawaii Official Store",
+      "nama_halaman_produk": "Cetakan Jelly Mie Noodle Jelly Mold Cetakan Pembuat Jelly Mie Agar Bentuk Mie Tokoroten Alat Pemotong Puding Mie Jelly",
+      "deskripsi": "Cetakan jelly bentuk mie tokoroten untuk agar dan puding mie, pilihan warna biru, pink, hijau, ungu, dan random.",
+      "tags": [
+        "cetakan jelly",
+        "jelly mie",
+        "tokoroten"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/cetakan-jelly-mie-noodle-jelly-mold/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/cetakan-jelly-mie-noodle-jelly-mold/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetakan-jelly-mie-noodle-jelly-mold.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetakan-jelly-mie-noodle-jelly-mold.jpg",
+      "link": "https://s.shopee.co.id/8poVQYrJqg",
+      "tautan_afiliat": "https://s.shopee.co.id/8poVQYrJqg",
+      "harga": "Rp11.285",
+      "price_text": "Rp11.285",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Color: Biru",
+          "warna": "Color: Biru"
+        },
+        {
+          "nama": "Color: Pink",
+          "warna": "Color: Pink"
+        },
+        {
+          "nama": "Color: Hijau",
+          "warna": "Color: Hijau"
+        },
+        {
+          "nama": "Color: Ungu",
+          "warna": "Color: Ungu"
+        },
+        {
+          "nama": "Color: Warna Random",
+          "warna": "Color: Warna Random"
+        },
+        {
+          "nama": "Cetakan: MIE Jelly",
+          "warna": "Cetakan: MIE Jelly"
+        }
+      ],
+      "ukuran": [
+        "15x4x2.5cm"
       ]
     }
   ],
