@@ -6,7 +6,7 @@
   "last_checked": "2026-12-30",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 269,
+  "jumlah_produk": 270,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -13746,6 +13746,175 @@
         }
       ],
       "ukuran": null
+    },
+    {
+      "slug": "omg-mattelast-lip-cream-2-9-g-merah-jingga",
+      "nama": "OMG Mattelast Lip Cream 2.9 g Merah Jingga",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907vcnJJDR"
+      ],
+      "harga_dari": "Rp29.300 - Rp31.800",
+      "price_status": "harga terlihat Rp29.300 - Rp31.800 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Merah Jingga Official Store",
+      "nama_halaman_produk": "OMG OH MY GLAM Mattelast Lip Cream 2.9 g - Lip Cream Matte | Merah Jingga Official",
+      "deskripsi": "Lip cream matte OMG Oh My Glam Mattelast 2.9 g, 26 varian warna.",
+      "tags": [
+        "omg",
+        "mattelast",
+        "lip cream"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/omg-mattelast-lip-cream-2-9-g-merah-jingga/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/omg-mattelast-lip-cream-2-9-g-merah-jingga/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga.jpg",
+      "link": "https://s.shopee.co.id/907vcnJJDR",
+      "tautan_afiliat": "https://s.shopee.co.id/907vcnJJDR",
+      "harga": "Rp29.300 - Rp31.800",
+      "price_text": "Rp29.300 - Rp31.800",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "01 Dreamy",
+          "warna": "01 Dreamy"
+        },
+        {
+          "nama": "04 Sunset",
+          "warna": "04 Sunset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-04-sunset.jpg"
+        },
+        {
+          "nama": "10 Shell",
+          "warna": "10 Shell",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-10-shell.jpg"
+        },
+        {
+          "nama": "11 Bumble",
+          "warna": "11 Bumble",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-11-bumble.jpg"
+        },
+        {
+          "nama": "12 Scarlet",
+          "warna": "12 Scarlet",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-12-scarlet.jpg"
+        },
+        {
+          "nama": "13. Latte",
+          "warna": "13. Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-13-latte.jpg"
+        },
+        {
+          "nama": "14. Cappucino",
+          "warna": "14. Cappucino",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-14-cappucino.jpg"
+        },
+        {
+          "nama": "15. Espresso",
+          "warna": "15. Espresso",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-15-espresso.jpg"
+        },
+        {
+          "nama": "18. Luxe",
+          "warna": "18. Luxe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-18-luxe.jpg"
+        },
+        {
+          "nama": "19. Spiced",
+          "warna": "19. Spiced",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-19-spiced.jpg"
+        },
+        {
+          "nama": "20 Blossom",
+          "warna": "20 Blossom",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-20-blossom.jpg"
+        },
+        {
+          "nama": "21. Passion",
+          "warna": "21. Passion",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-21-passion.jpg"
+        },
+        {
+          "nama": "22. Crushed",
+          "warna": "22. Crushed",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-22-crushed.jpg"
+        },
+        {
+          "nama": "23. Rose",
+          "warna": "23. Rose",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-23-rose.jpg"
+        },
+        {
+          "nama": "24. Berry",
+          "warna": "24. Berry",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-24-berry.jpg"
+        },
+        {
+          "nama": "25. Ruby",
+          "warna": "25. Ruby",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-25-ruby.jpg"
+        },
+        {
+          "nama": "26. Extra",
+          "warna": "26. Extra",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-26-extra.jpg"
+        },
+        {
+          "nama": "27. Strike",
+          "warna": "27. Strike",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-27-strike.jpg"
+        },
+        {
+          "nama": "03 Flame",
+          "warna": "03 Flame",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-03-flame.jpg"
+        },
+        {
+          "nama": "28 Cromboloni",
+          "warna": "28 Cromboloni",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-28-cromboloni.jpg"
+        },
+        {
+          "nama": "29 Barry pancake",
+          "warna": "29 Barry pancake",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-29-barry-pancake.jpg"
+        },
+        {
+          "nama": "30 Cookie bomb",
+          "warna": "30 Cookie bomb",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-30-cookie-bomb.jpg"
+        },
+        {
+          "nama": "OMG 31 Iconic",
+          "warna": "OMG 31 Iconic",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-omg-31-iconic.jpg"
+        },
+        {
+          "nama": "OMG 32 Charming",
+          "warna": "OMG 32 Charming",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-omg-32-charming.jpg"
+        },
+        {
+          "nama": "OMG 33 Fearless",
+          "warna": "OMG 33 Fearless",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-omg-33-fearless.jpg"
+        },
+        {
+          "nama": "OMG 34 Sassy",
+          "warna": "OMG 34 Sassy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-omg-34-sassy.jpg"
+        }
+      ],
+      "ukuran": [
+        "2.9 g"
+      ]
     }
   ],
   "diperbarui": "2026-12-28"
