@@ -6,7 +6,7 @@
   "last_checked": "2026-12-31",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 340,
+  "jumlah_produk": 345,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -20108,6 +20108,268 @@
       "ukuran": [
         "36",
         "37-40",
+        "41"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "wardah-serum-spray-instant-glowing-first-spray",
+      "nama": "Wardah Serum Spray Instant Glowing First Spray",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-spray-instant-glowing-first-spray.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-spray-instant-glowing-first-spray.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/A00VOWwqHk"
+      ],
+      "harga_dari": "Rp126.420",
+      "price_status": "harga terlihat Rp126.420 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Serum Spray - Instant Glowing First Spray Serum - Spray On Serum - Kulit lebih glowing dan kenyal, Pendukung Make Up Setting spray serum glow bomb pemutih wajah, Radiance Booster, Multifungsi Skincare Pilihan Aaliyah Massaid",
+      "deskripsi": "Serum spray Wardah instant glowing kulit glowing kenyal pendukung make up setting spray.",
+      "tags": [
+        "wardah serum spray"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-serum-spray-instant-glowing-first-spray/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-serum-spray-instant-glowing-first-spray/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-spray-instant-glowing-first-spray.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-spray-instant-glowing-first-spray.jpg",
+      "link": "https://s.shopee.co.id/A00VOWwqHk",
+      "tautan_afiliat": "https://s.shopee.co.id/A00VOWwqHk",
+      "harga": "Rp126.420",
+      "price_text": "Rp126.420",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": null
+    },
+    {
+      "slug": "wardah-serum-clinical-series-pdrn-retinal-microneedle",
+      "nama": "Wardah Serum Clinical Series PDRN Retinal Microneedle",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-clinical-series-pdrn-retinal-microneedle.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-clinical-series-pdrn-retinal-microneedle.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5frWEarQTw"
+      ],
+      "harga_dari": "Rp165.000 - Rp468.280",
+      "price_status": "harga terlihat Rp165.000 - Rp468.280 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Serum Clinical Series - PDRN, Retinal, & Microneedle Serum Mencerahkan Wajah, Brightening, Hydrating, Anti Aging, Glowing, Melembabkan, Smooth, Serum 30ML Skincare Untuk Semua Jenis Kulit, Repair Skin Barrier & Smooth Texture, Day & Night Skincare",
+      "deskripsi": "Serum clinical Wardah PDRN retinal microneedle mencerahkan hydrating anti aging 30 ml.",
+      "tags": [
+        "wardah serum"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-serum-clinical-series-pdrn-retinal-microneedle/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-serum-clinical-series-pdrn-retinal-microneedle/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-clinical-series-pdrn-retinal-microneedle.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-clinical-series-pdrn-retinal-microneedle.jpg",
+      "link": "https://s.shopee.co.id/5frWEarQTw",
+      "tautan_afiliat": "https://s.shopee.co.id/5frWEarQTw",
+      "harga": "Rp165.000 - Rp468.280",
+      "price_text": "Rp165.000 - Rp468.280",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PDRN",
+          "warna": "PDRN"
+        },
+        {
+          "nama": "Retinal",
+          "warna": "Retinal"
+        },
+        {
+          "nama": "Microneedle",
+          "warna": "Microneedle"
+        }
+      ],
+      "ukuran": [
+        "30 ml"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "kahf-sunscreen-all-series-bright-fresh-acne-calming",
+      "nama": "Kahf Sunscreen All Series Bright Fresh Acne Calming",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-sunscreen-all-series-bright-fresh-acne-calming.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-sunscreen-all-series-bright-fresh-acne-calming.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/20yDrxKlaQ"
+      ],
+      "harga_dari": "Rp44.550",
+      "price_status": "harga terlihat Rp44.550 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Kahf Official Shop",
+      "nama_halaman_produk": "Kahf Sunscreen All Series Bright Fresh & Acne Calming Sunscreen Serum SPF 50 PA++++ 40ml 25ml SPF SPF 35 PA++++ 30ml - Sunscreen Wajah Sunblock Badan Cerah Anti Belang, Bebas Jerawat, Ringan, No White Cast untuk Kulit Kusam & Berjerawat",
+      "deskripsi": "Sunscreen pria Kahf all series bright fresh acne calming SPF 50 PA++++ ringan no white cast.",
+      "tags": [
+        "kahf sunscreen",
+        "perawatan pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/kahf-sunscreen-all-series-bright-fresh-acne-calming/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kahf-sunscreen-all-series-bright-fresh-acne-calming/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-sunscreen-all-series-bright-fresh-acne-calming.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-sunscreen-all-series-bright-fresh-acne-calming.jpg",
+      "link": "https://s.shopee.co.id/20yDrxKlaQ",
+      "tautan_afiliat": "https://s.shopee.co.id/20yDrxKlaQ",
+      "harga": "Rp44.550",
+      "price_text": "Rp44.550",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Bright Fresh",
+          "warna": "Bright Fresh"
+        },
+        {
+          "nama": "Acne Calming",
+          "warna": "Acne Calming"
+        }
+      ],
+      "ukuran": [
+        "25 ml",
+        "30 ml",
+        "40 ml"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "marlyn-sepatu-sandal-flat-wanita-yuki",
+      "nama": "MARLYN Sepatu Sandal Flat Wanita Yuki",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/marlyn-sepatu-sandal-flat-wanita-yuki.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/marlyn-sepatu-sandal-flat-wanita-yuki.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6AnmpdLxg8"
+      ],
+      "harga_dari": "Rp93.500",
+      "price_status": "harga terlihat Rp93.500 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Sepatu Wanita",
+      "toko": "Marlynshoes",
+      "nama_halaman_produk": "MARLYN Sepatu Sandal Flat Wanita Yuki",
+      "deskripsi": "Sepatu sandal flat wanita MARLYN Yuki 4 warna ukuran 36-42.",
+      "tags": [
+        "sandal flat wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/marlyn-sepatu-sandal-flat-wanita-yuki/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/marlyn-sepatu-sandal-flat-wanita-yuki/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/marlyn-sepatu-sandal-flat-wanita-yuki.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/marlyn-sepatu-sandal-flat-wanita-yuki.jpg",
+      "link": "https://s.shopee.co.id/6AnmpdLxg8",
+      "tautan_afiliat": "https://s.shopee.co.id/6AnmpdLxg8",
+      "harga": "Rp93.500",
+      "price_text": "Rp93.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Brown",
+          "warna": "Brown"
+        },
+        {
+          "nama": "Burgundy",
+          "warna": "Burgundy"
+        },
+        {
+          "nama": "Biskuit",
+          "warna": "Biskuit"
+        }
+      ],
+      "ukuran": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "luxus-hyunbin-sepatu-wanita-sneakers-lx2024",
+      "nama": "Luxus Hyunbin Sepatu Wanita Sneakers LX2024",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-hyunbin-sepatu-wanita-sneakers-lx2024.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-hyunbin-sepatu-wanita-sneakers-lx2024.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9AROPA92Ml"
+      ],
+      "harga_dari": "Rp164.999",
+      "price_status": "harga terlihat Rp164.999 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Sepatu Wanita",
+      "toko": "Luxus Official Store",
+      "nama_halaman_produk": "Luxus Hyunbin Sepatu Wanita Sepatu Sneakers Sporty Casual - LX2024",
+      "deskripsi": "Sneakers wanita Luxus Hyunbin sporty casual LX2024 5 warna ukuran 36-41.",
+      "tags": [
+        "sneakers wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/luxus-hyunbin-sepatu-wanita-sneakers-lx2024/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/luxus-hyunbin-sepatu-wanita-sneakers-lx2024/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-hyunbin-sepatu-wanita-sneakers-lx2024.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-hyunbin-sepatu-wanita-sneakers-lx2024.jpg",
+      "link": "https://s.shopee.co.id/9AROPA92Ml",
+      "tautan_afiliat": "https://s.shopee.co.id/9AROPA92Ml",
+      "harga": "Rp164.999",
+      "price_text": "Rp164.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Black",
+          "warna": "Black"
+        },
+        {
+          "nama": "Green",
+          "warna": "Green"
+        },
+        {
+          "nama": "Gray",
+          "warna": "Gray"
+        },
+        {
+          "nama": "Khaki",
+          "warna": "Khaki"
+        },
+        {
+          "nama": "White",
+          "warna": "White"
+        }
+      ],
+      "ukuran": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
         "41"
       ],
       "link_olahan": null
