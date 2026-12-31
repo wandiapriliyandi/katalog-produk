@@ -6,7 +6,7 @@
   "last_checked": "2026-12-31",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 349,
+  "jumlah_produk": 350,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -20582,6 +20582,45 @@
       "ukuran": [
         "30 ml",
         "50 ml"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "ddrops-anak-vitamin-d3-cair-600-iu-k2-60-tetes",
+      "nama": "Ddrops Anak Vitamin D3 Cair 600 IU K2 60 Tetes",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ddrops-anak-vitamin-d3-cair-600-iu-k2-60-tetes.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ddrops-anak-vitamin-d3-cair-600-iu-k2-60-tetes.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8fV7Y5GYi7"
+      ],
+      "harga_dari": "Rp394.000",
+      "price_status": "harga terlihat Rp394.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "DDROPS VITAMIN OFFICIAL",
+      "nama_halaman_produk": "Ddrops Anak Vitamin D3 Cair 600IU + Tetes K2 untuk Kesehatan Tulang (60 Tetes/1.7 ml)",
+      "deskripsi": "Vitamin D3 cair anak Ddrops 600 IU plus K2 tetes untuk kesehatan tulang 60 tetes 1.7 ml.",
+      "tags": [
+        "vitamin d3",
+        "ddrops"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ddrops-anak-vitamin-d3-cair-600-iu-k2-60-tetes/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ddrops-anak-vitamin-d3-cair-600-iu-k2-60-tetes/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ddrops-anak-vitamin-d3-cair-600-iu-k2-60-tetes.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ddrops-anak-vitamin-d3-cair-600-iu-k2-60-tetes.jpg",
+      "link": "https://s.shopee.co.id/8fV7Y5GYi7",
+      "tautan_afiliat": "https://s.shopee.co.id/8fV7Y5GYi7",
+      "harga": "Rp394.000",
+      "price_text": "Rp394.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "60 tetes / 1.7 ml"
       ],
       "link_olahan": null
     }
