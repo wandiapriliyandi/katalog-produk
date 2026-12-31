@@ -6,7 +6,7 @@
   "last_checked": "2026-12-31",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 327,
+  "jumlah_produk": 332,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -19197,6 +19197,311 @@
       ],
       "ukuran": [
         "1-5 tahun"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "mainan-meja-sepak-bola-anak-mini-football-board",
+      "nama": "Mainan Meja Sepak Bola Anak Mini Football Board",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mainan-meja-sepak-bola-anak-mini-football-board.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mainan-meja-sepak-bola-anak-mini-football-board.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907xwdcu7u"
+      ],
+      "harga_dari": "Rp129.000",
+      "price_status": "harga terlihat Rp129.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "Lifestyle Market Harga Murah",
+      "nama_halaman_produk": "Mainan Meja Sepak Bola Anak, Mini Football Board Game, Permainan Interaktif Pesta Keluarga, Mainan Otak Outdoor Parenting Dewasa (Termasuk 4 Pengontrol &4 Bola)",
+      "deskripsi": "Meja sepak bola mini anak permainan interaktif keluarga termasuk 4 pengontrol dan 4 bola.",
+      "tags": [
+        "meja sepak bola"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/mainan-meja-sepak-bola-anak-mini-football-board/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mainan-meja-sepak-bola-anak-mini-football-board/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mainan-meja-sepak-bola-anak-mini-football-board.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mainan-meja-sepak-bola-anak-mini-football-board.jpg",
+      "link": "https://s.shopee.co.id/907xwdcu7u",
+      "tautan_afiliat": "https://s.shopee.co.id/907xwdcu7u",
+      "harga": "Rp129.000",
+      "price_text": "Rp129.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "BIG (ME-011)",
+          "warna": "BIG (ME-011)"
+        }
+      ],
+      "ukuran": [
+        "57x28x11.5 cm"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "johnson-s-active-kids-shiny-drops-shampoo-200ml",
+      "nama": "Johnson's Active Kids Shiny Drops Shampoo 200ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/johnson-s-active-kids-shiny-drops-shampoo-200ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/johnson-s-active-kids-shiny-drops-shampoo-200ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/60UMN8I1Uj"
+      ],
+      "harga_dari": "Rp28.300",
+      "price_status": "harga terlihat Rp28.300 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "Kenvue Official Shop",
+      "nama_halaman_produk": "JOHNSON'S Active Kids Shiny Drops Shampoo - Shampo Anak-anak 200ml",
+      "deskripsi": "Shampo anak Johnson's Active Kids Shiny Drops 200ml.",
+      "tags": [
+        "shampo anak",
+        "johnsons"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/johnson-s-active-kids-shiny-drops-shampoo-200ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/johnson-s-active-kids-shiny-drops-shampoo-200ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/johnson-s-active-kids-shiny-drops-shampoo-200ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/johnson-s-active-kids-shiny-drops-shampoo-200ml.jpg",
+      "link": "https://s.shopee.co.id/60UMN8I1Uj",
+      "tautan_afiliat": "https://s.shopee.co.id/60UMN8I1Uj",
+      "harga": "Rp28.300",
+      "price_text": "Rp28.300",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "200 ml"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "momoda-baby-sabuk-pengaman-boncengan-anak-motor",
+      "nama": "Momoda Baby Sabuk Pengaman Boncengan Anak Motor",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8KsH9R8bC6"
+      ],
+      "harga_dari": "Rp119.116",
+      "price_status": "harga terlihat Rp119.116 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "momodababy.id",
+      "nama_halaman_produk": "Momoda Baby Sabuk pengaman anak untuk sepeda motor/Boncengan anak motor matic/Sabuk Boncengan Anak Sabuk Bonceng Pinggang Pengaman Motor Anak Safety Belt Sabuk Pengaman / Sabuk Bonceng Anak Apro 2-9 Tahun Sabuk Boncengan",
+      "deskripsi": "Sabuk pengaman boncengan anak motor Momoda Baby usia 2-9 tahun, 8 varian warna.",
+      "tags": [
+        "sabuk boncengan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/momoda-baby-sabuk-pengaman-boncengan-anak-motor/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/momoda-baby-sabuk-pengaman-boncengan-anak-motor/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor.jpg",
+      "link": "https://s.shopee.co.id/8KsH9R8bC6",
+      "tautan_afiliat": "https://s.shopee.co.id/8KsH9R8bC6",
+      "harga": "Rp119.116",
+      "price_text": "Rp119.116",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Biru (No Armrest)",
+          "warna": "Biru (No Armrest)",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor-biru-no-armrest.jpg"
+        },
+        {
+          "nama": "Hijau (No Armrest)",
+          "warna": "Hijau (No Armrest)"
+        },
+        {
+          "nama": "Gray (No Armrest)",
+          "warna": "Gray (No Armrest)",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor-gray-no-armrest.jpg"
+        },
+        {
+          "nama": "Pink (No Armrest)",
+          "warna": "Pink (No Armrest)",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor-pink-no-armrest.jpg"
+        },
+        {
+          "nama": "Biru (With Armrest)",
+          "warna": "Biru (With Armrest)",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor-biru-with-armrest.jpg"
+        },
+        {
+          "nama": "Hijau (With Armrest)",
+          "warna": "Hijau (With Armrest)",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor-hijau-with-armrest.jpg"
+        },
+        {
+          "nama": "Gray (With Armrest)",
+          "warna": "Gray (With Armrest)",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor-gray-with-armrest.jpg"
+        },
+        {
+          "nama": "Pink (With Armrest)",
+          "warna": "Pink (With Armrest)",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/momoda-baby-sabuk-pengaman-boncengan-anak-motor-pink-with-armrest.jpg"
+        }
+      ],
+      "ukuran": [
+        "2-9 tahun",
+        "50 x 50 cm"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "funtoy-rumah-boneka-diy-3d-princess-kastil",
+      "nama": "FUNTOY Rumah Boneka DIY 3D Princess Kastil",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/W9Pp38O1K"
+      ],
+      "harga_dari": "Rp109.000 - Rp222.000",
+      "price_status": "harga terlihat Rp109.000 - Rp222.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "FUNTOY",
+      "nama_halaman_produk": "FUNTOY Mainan Anak DIY 3D Princess Kastil Villa Rumah Boneka dengan Lampu Hadiah Ulang Tahun untuk Anak Perempuan",
+      "deskripsi": "Rumah boneka DIY 3D princess kastil villa FUNTOY dengan lampu, 6 varian biru pink 4 7 14 ruangan.",
+      "tags": [
+        "rumah boneka"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/funtoy-rumah-boneka-diy-3d-princess-kastil/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/funtoy-rumah-boneka-diy-3d-princess-kastil/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil.jpg",
+      "link": "https://s.shopee.co.id/W9Pp38O1K",
+      "tautan_afiliat": "https://s.shopee.co.id/W9Pp38O1K",
+      "harga": "Rp109.000 - Rp222.000",
+      "price_text": "Rp109.000 - Rp222.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Blue4rooms+2doll+led",
+          "warna": "Blue4rooms+2doll+led",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil-blue4rooms-2doll-led.jpg"
+        },
+        {
+          "nama": "pink4rooms+2doll+led",
+          "warna": "pink4rooms+2doll+led",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil-pink4rooms-2doll-led.jpg"
+        },
+        {
+          "nama": "Blue7rooms+2doll+led",
+          "warna": "Blue7rooms+2doll+led",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil-blue7rooms-2doll-led.jpg"
+        },
+        {
+          "nama": "pink7rooms+2doll+led",
+          "warna": "pink7rooms+2doll+led",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil-pink7rooms-2doll-led.jpg"
+        },
+        {
+          "nama": "Blue14room+2doll+led",
+          "warna": "Blue14room+2doll+led",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil-blue14room-2doll-led.jpg"
+        },
+        {
+          "nama": "pink14room+2doll+led",
+          "warna": "pink14room+2doll+led",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/funtoy-rumah-boneka-diy-3d-princess-kastil-pink14room-2doll-led.jpg"
+        }
+      ],
+      "ukuran": [
+        "46x30x35 cm",
+        "50x46x48 cm",
+        "66x57x61 cm"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "tifale-granite-casserole-pot-non-stick-die-cast",
+      "nama": "Tifale Granite Casserole Pot Non Stick Die Cast",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9AROOcAfkC"
+      ],
+      "harga_dari": "Rp235.000 - Rp580.000",
+      "price_status": "harga terlihat Rp235.000 - Rp580.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Tifale Official Store",
+      "nama_halaman_produk": "Tifale Granite Die Cast Aluminium Non Stick Casserole Pot Bowl Deep Fry Pan Cookware Tool (20cm/24cm/28cm)",
+      "deskripsi": "Panci casserole granite die cast aluminium anti lengket Tifale ukuran 20 24 28 32 cm, 6 warna.",
+      "tags": [
+        "panci granite",
+        "tifale"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/tifale-granite-casserole-pot-non-stick-die-cast/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tifale-granite-casserole-pot-non-stick-die-cast/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast.jpg",
+      "link": "https://s.shopee.co.id/9AROOcAfkC",
+      "tautan_afiliat": "https://s.shopee.co.id/9AROOcAfkC",
+      "harga": "Rp235.000 - Rp580.000",
+      "price_text": "Rp235.000 - Rp580.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Abu-Abu",
+          "warna": "Abu-Abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-abu-abu.jpg"
+        },
+        {
+          "nama": "Orange",
+          "warna": "Orange",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-orange.jpg"
+        },
+        {
+          "nama": "Merah",
+          "warna": "Merah",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-merah.jpg"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-pink.jpg"
+        },
+        {
+          "nama": "Ungu",
+          "warna": "Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-ungu.jpg"
+        },
+        {
+          "nama": "RANDOM",
+          "warna": "RANDOM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-random.jpg"
+        }
+      ],
+      "ukuran": [
+        "20cm",
+        "24cm",
+        "28cm",
+        "32cm"
       ],
       "link_olahan": null
     }
