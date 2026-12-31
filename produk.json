@@ -6,7 +6,7 @@
   "last_checked": "2026-12-31",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 318,
+  "jumlah_produk": 327,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -18334,6 +18334,869 @@
         "M (3-5th)",
         "L (6-7th)",
         "XL (8-9th)"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "mukena-ibu-anak-couple-hirima-motif-bunga",
+      "nama": "Mukena Ibu Anak Couple Hirima Motif Bunga",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7AgJl4t3tx"
+      ],
+      "harga_dari": "Rp65.000 - Rp100.000",
+      "price_status": "harga terlihat Rp65.000 - Rp100.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Fashion Muslim",
+      "toko": "muslima_fashion",
+      "nama_halaman_produk": "Mukena Ibu Anak bisa Couple Hirima Motif Bunga Mukena Dewasa Anak Perempuan Adem Nyaman",
+      "deskripsi": "Mukena couple ibu anak Hirima motif bunga adem nyaman, 20 varian.",
+      "tags": [
+        "mukena anak",
+        "mukena couple"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/mukena-ibu-anak-couple-hirima-motif-bunga/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mukena-ibu-anak-couple-hirima-motif-bunga/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga.jpg",
+      "link": "https://s.shopee.co.id/7AgJl4t3tx",
+      "tautan_afiliat": "https://s.shopee.co.id/7AgJl4t3tx",
+      "harga": "Rp65.000 - Rp100.000",
+      "price_text": "Rp65.000 - Rp100.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Sajidah ungu",
+          "warna": "Sajidah ungu"
+        },
+        {
+          "nama": "Sajidah creamolive",
+          "warna": "Sajidah creamolive",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-creamolive.jpg"
+        },
+        {
+          "nama": "Sajidah peach",
+          "warna": "Sajidah peach",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-peach.jpg"
+        },
+        {
+          "nama": "Sajidah biru-abu",
+          "warna": "Sajidah biru-abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-biru-abu.jpg"
+        },
+        {
+          "nama": "Sajidah milo",
+          "warna": "Sajidah milo",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-milo.jpg"
+        },
+        {
+          "nama": "Sajidah tosca",
+          "warna": "Sajidah tosca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-tosca.jpg"
+        },
+        {
+          "nama": "Sajidah burgundy",
+          "warna": "Sajidah burgundy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-burgundy.jpg"
+        },
+        {
+          "nama": "Sajidah birunavy",
+          "warna": "Sajidah birunavy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-birunavy.jpg"
+        },
+        {
+          "nama": "Sajidah olive",
+          "warna": "Sajidah olive",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-olive.jpg"
+        },
+        {
+          "nama": "Sajidah pink",
+          "warna": "Sajidah pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-pink.jpg"
+        },
+        {
+          "nama": "sajidah soft oren",
+          "warna": "sajidah soft oren",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-sajidah-soft-oren.jpg"
+        },
+        {
+          "nama": "Bellis green",
+          "warna": "Bellis green",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-bellis-green.jpg"
+        },
+        {
+          "nama": "Bellis grey",
+          "warna": "Bellis grey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-bellis-grey.jpg"
+        },
+        {
+          "nama": "Bellis gold",
+          "warna": "Bellis gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-bellis-gold.jpg"
+        },
+        {
+          "nama": "Bellis peach",
+          "warna": "Bellis peach",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-bellis-peach.jpg"
+        },
+        {
+          "nama": "Bellis bronze",
+          "warna": "Bellis bronze",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-bellis-bronze.jpg"
+        },
+        {
+          "nama": "Tabita olive",
+          "warna": "Tabita olive",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-tabita-olive.jpg"
+        },
+        {
+          "nama": "Tabita abu",
+          "warna": "Tabita abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-tabita-abu.jpg"
+        },
+        {
+          "nama": "Tabita biru",
+          "warna": "Tabita biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-tabita-biru.jpg"
+        },
+        {
+          "nama": "Tabita ungu",
+          "warna": "Tabita ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mukena-ibu-anak-couple-hirima-motif-bunga-tabita-ungu.jpg"
+        }
+      ],
+      "ukuran": [
+        "Anak (2-4 Tahun)",
+        "Anak (5-8 Tahun)",
+        "Anak (9-12 Tahun)",
+        "Anak Tanggung (13+)",
+        "Dewasa"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "najwa-safiya-gamis-couple-ibu-anak-marbela",
+      "nama": "Najwa SAFIYA Gamis Couple Ibu Anak Marbela",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/najwa-safiya-gamis-couple-ibu-anak-marbela.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/najwa-safiya-gamis-couple-ibu-anak-marbela.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907xwSFiDW"
+      ],
+      "harga_dari": "Rp62.890 - Rp120.890",
+      "price_status": "harga terlihat Rp62.890 - Rp120.890 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Fashion Bayi & Anak",
+      "toko": "NajwaFashionMuslim",
+      "nama_halaman_produk": "Najwa - SAFIYA Gamis Couple Ibu dan Anak Perempuan Marbela Printing Motif Flower Terbaru / Fashion Gamis Couple Ibu dan Anak Perempuan Gamis Edisi Lebaran 2027",
+      "deskripsi": "Gamis couple ibu anak Najwa Safiya marbela printing motif flower, 4 warna.",
+      "tags": [
+        "gamis couple",
+        "gamis anak"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/najwa-safiya-gamis-couple-ibu-anak-marbela/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/najwa-safiya-gamis-couple-ibu-anak-marbela/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/najwa-safiya-gamis-couple-ibu-anak-marbela.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/najwa-safiya-gamis-couple-ibu-anak-marbela.jpg",
+      "link": "https://s.shopee.co.id/907xwSFiDW",
+      "tautan_afiliat": "https://s.shopee.co.id/907xwSFiDW",
+      "harga": "Rp62.890 - Rp120.890",
+      "price_text": "Rp62.890 - Rp120.890",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "LILAC",
+          "warna": "LILAC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/najwa-safiya-gamis-couple-ibu-anak-marbela-lilac.jpg"
+        },
+        {
+          "nama": "BURGUNDY",
+          "warna": "BURGUNDY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/najwa-safiya-gamis-couple-ibu-anak-marbela-burgundy.jpg"
+        },
+        {
+          "nama": "MILO",
+          "warna": "MILO",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/najwa-safiya-gamis-couple-ibu-anak-marbela-milo.jpg"
+        },
+        {
+          "nama": "NAVY",
+          "warna": "NAVY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/najwa-safiya-gamis-couple-ibu-anak-marbela-navy.jpg"
+        }
+      ],
+      "ukuran": [
+        "Ibu L",
+        "Ibu XL",
+        "Ibu XXL",
+        "Anak S",
+        "Anak M",
+        "Anak L",
+        "Anak XL",
+        "Anak XXL",
+        "Anak XXXL"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "tablet-android-anak-antiradiasi-anatab-sparkle",
+      "nama": "Tablet Android Anak Antiradiasi Anatab Sparkle",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tablet-android-anak-antiradiasi-anatab-sparkle.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tablet-android-anak-antiradiasi-anatab-sparkle.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2Lb40IqpWP"
+      ],
+      "harga_dari": "Rp901.130",
+      "price_status": "harga terlihat Rp901.130 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "hyperspark",
+      "nama_halaman_produk": "Anatab/Sparkle/Tablet Antiradiasi anak/S12/Tablet Android anak/Tablet Study anak",
+      "deskripsi": "Tablet Android anak antiradiasi Anatab Sparkle untuk belajar, 13 varian ukuran dan warna.",
+      "tags": [
+        "tablet anak"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/tablet-android-anak-antiradiasi-anatab-sparkle/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tablet-android-anak-antiradiasi-anatab-sparkle/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tablet-android-anak-antiradiasi-anatab-sparkle.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tablet-android-anak-antiradiasi-anatab-sparkle.jpg",
+      "link": "https://s.shopee.co.id/2Lb40IqpWP",
+      "tautan_afiliat": "https://s.shopee.co.id/2Lb40IqpWP",
+      "harga": "Rp901.130",
+      "price_text": "Rp901.130",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "7inci-S21 Pink",
+          "warna": "7inci-S21 Pink"
+        },
+        {
+          "nama": "7inci-S21 Purple",
+          "warna": "7inci-S21 Purple"
+        },
+        {
+          "nama": "8inci-S13 Pink",
+          "warna": "8inci-S13 Pink"
+        },
+        {
+          "nama": "8inci-S13 Blue",
+          "warna": "8inci-S13 Blue"
+        },
+        {
+          "nama": "7inci-S19 Pink",
+          "warna": "7inci-S19 Pink"
+        },
+        {
+          "nama": "7inci-S19 Blue",
+          "warna": "7inci-S19 Blue"
+        },
+        {
+          "nama": "7inci-S18 Pink",
+          "warna": "7inci-S18 Pink"
+        },
+        {
+          "nama": "7inci-S18 Blue",
+          "warna": "7inci-S18 Blue"
+        },
+        {
+          "nama": "7inci-S20 Pink",
+          "warna": "7inci-S20 Pink"
+        },
+        {
+          "nama": "7inci-S20 Blue",
+          "warna": "7inci-S20 Blue"
+        },
+        {
+          "nama": "7inci-S17 pink",
+          "warna": "7inci-S17 pink"
+        },
+        {
+          "nama": "7inci-S121 Pink",
+          "warna": "7inci-S121 Pink"
+        },
+        {
+          "nama": "10inci-S16 Pink",
+          "warna": "10inci-S16 Pink"
+        }
+      ],
+      "ukuran": [
+        "7 inci",
+        "8 inci",
+        "10 inci"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "babytoys-balok-susun-anak-bricks-280-pcs",
+      "nama": "BabyToys Balok Susun Anak Bricks 280 Pcs",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/babytoys-balok-susun-anak-bricks-280-pcs.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/babytoys-balok-susun-anak-bricks-280-pcs.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ph4w5tQ39"
+      ],
+      "harga_dari": "Rp97.706",
+      "price_status": "harga terlihat Rp97.706 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Hobi & Koleksi",
+      "toko": "BabyToys Official Store",
+      "nama_halaman_produk": "BabyToys Mainan Balok Susun Anak Block Edukasi Bricks Isi 280 Pcs Blok Toys DIY Laki Laki Perempuan",
+      "deskripsi": "Mainan balok susun anak BabyToys bricks edukasi isi 280 pcs DIY.",
+      "tags": [
+        "balok susun",
+        "bricks"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/babytoys-balok-susun-anak-bricks-280-pcs/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/babytoys-balok-susun-anak-bricks-280-pcs/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/babytoys-balok-susun-anak-bricks-280-pcs.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/babytoys-balok-susun-anak-bricks-280-pcs.jpg",
+      "link": "https://s.shopee.co.id/9ph4w5tQ39",
+      "tautan_afiliat": "https://s.shopee.co.id/9ph4w5tQ39",
+      "harga": "Rp97.706",
+      "price_text": "Rp97.706",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": null
+    },
+    {
+      "slug": "wetech-kolam-renang-anak-jumbo-3-ring",
+      "nama": "WETECH Kolam Renang Anak Jumbo 3 Ring",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5VY5m8mPhp"
+      ],
+      "harga_dari": "Rp103.550",
+      "price_status": "harga terlihat Rp103.550 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "Wetech Official Shop",
+      "nama_halaman_produk": "WETECH Kolam Renang Anak Jumbo 3 Meter 3-Ring Kolam Renang Anak Pompa Portable Kolam Berenang Anak",
+      "deskripsi": "Kolam renang anak jumbo WETECH 3 ring ukuran 120 sampai 305 cm pilihan pompa portable, 17 varian.",
+      "tags": [
+        "kolam anak"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wetech-kolam-renang-anak-jumbo-3-ring/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wetech-kolam-renang-anak-jumbo-3-ring/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring.jpg",
+      "link": "https://s.shopee.co.id/5VY5m8mPhp",
+      "tautan_afiliat": "https://s.shopee.co.id/5VY5m8mPhp",
+      "harga": "Rp103.550",
+      "price_text": "Rp103.550",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pompa only",
+          "warna": "Pompa only",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-pompa-only.jpg"
+        },
+        {
+          "nama": "120 CM Ungu",
+          "warna": "120 CM Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-120-cm-ungu.jpg"
+        },
+        {
+          "nama": "150 CM Ungu",
+          "warna": "150 CM Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-150-cm-ungu.jpg"
+        },
+        {
+          "nama": "180CM Ungu",
+          "warna": "180CM Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-180cm-ungu.jpg"
+        },
+        {
+          "nama": "210CM Ungu",
+          "warna": "210CM Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-210cm-ungu.jpg"
+        },
+        {
+          "nama": "120 CM + Pompa Ungu",
+          "warna": "120 CM + Pompa Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-120-cm-pompa-ungu.jpg"
+        },
+        {
+          "nama": "150 CM + Pompa Ungu",
+          "warna": "150 CM + Pompa Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-150-cm-pompa-ungu.jpg"
+        },
+        {
+          "nama": "180CM + Pompa Ungu",
+          "warna": "180CM + Pompa Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-180cm-pompa-ungu.jpg"
+        },
+        {
+          "nama": "210CM + Pompa Ungu",
+          "warna": "210CM + Pompa Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-210cm-pompa-ungu.jpg"
+        },
+        {
+          "nama": "305x183x56 Ungu",
+          "warna": "305x183x56 Ungu"
+        },
+        {
+          "nama": "305x183x56 +Pompa Ungu",
+          "warna": "305x183x56 +Pompa Ungu"
+        },
+        {
+          "nama": "305x183x56 Biru",
+          "warna": "305x183x56 Biru"
+        },
+        {
+          "nama": "305x183x56 +Pompa Biru",
+          "warna": "305x183x56 +Pompa Biru"
+        },
+        {
+          "nama": "120CM Pink",
+          "warna": "120CM Pink"
+        },
+        {
+          "nama": "120CM +Pompa Pink",
+          "warna": "120CM +Pompa Pink"
+        },
+        {
+          "nama": "180CM Pink",
+          "warna": "180CM Pink"
+        },
+        {
+          "nama": "180CM +Pompa Pink",
+          "warna": "180CM +Pompa Pink"
+        }
+      ],
+      "ukuran": [
+        "120x85x35cm",
+        "150x105x55cm",
+        "180x140x56cm",
+        "210x140x56cm",
+        "305x183x56cm"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "kolam-renang-anak-jumbo-petak-karet-tebal",
+      "nama": "Kolam Renang Anak Jumbo Petak Karet Tebal",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1qenPPVvVS"
+      ],
+      "harga_dari": "Rp194.940",
+      "price_status": "harga terlihat Rp194.940 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "DreamHouse",
+      "nama_halaman_produk": "Kolam renang anak jumbo 1.5m+Pompa petak karet bahan tebal 1.8M kolamrenang anak besar murah Inflatable Swimming Pool For Kids ukuranbesar tinggi /balon renang anak/mainan kolam renang anak balon renang anak kolam karet",
+      "deskripsi": "Kolam renang anak jumbo petak karet bahan tebal ukuran 1.2 sampai 2.1 meter pilihan pompa, 25 varian.",
+      "tags": [
+        "kolam anak"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/kolam-renang-anak-jumbo-petak-karet-tebal/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kolam-renang-anak-jumbo-petak-karet-tebal/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal.jpg",
+      "link": "https://s.shopee.co.id/1qenPPVvVS",
+      "tautan_afiliat": "https://s.shopee.co.id/1qenPPVvVS",
+      "harga": "Rp194.940",
+      "price_text": "Rp194.940",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pompa listrik+10pcs",
+          "warna": "Pompa listrik+10pcs"
+        },
+        {
+          "nama": "120cm NO Pompa",
+          "warna": "120cm NO Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-120cm-no-pompa.jpg"
+        },
+        {
+          "nama": "1.2m-pink NO Pompa",
+          "warna": "1.2m-pink NO Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-2m-pink-no-pompa.jpg"
+        },
+        {
+          "nama": "1.2m+Pompa",
+          "warna": "1.2m+Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-2m-pompa.jpg"
+        },
+        {
+          "nama": "1.2m-pink+Pompa",
+          "warna": "1.2m-pink+Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-2m-pink-pompa.jpg"
+        },
+        {
+          "nama": "1.2m-pink+listrik P",
+          "warna": "1.2m-pink+listrik P",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-2m-pink-listrik-p.jpg"
+        },
+        {
+          "nama": "1.2m+pompa listrik",
+          "warna": "1.2m+pompa listrik",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-2m-pompa-listrik.jpg"
+        },
+        {
+          "nama": "150cm NO Pompa",
+          "warna": "150cm NO Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-150cm-no-pompa.jpg"
+        },
+        {
+          "nama": "1.5m-pink NO Pompa",
+          "warna": "1.5m-pink NO Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-5m-pink-no-pompa.jpg"
+        },
+        {
+          "nama": "Hijau 1.5M",
+          "warna": "Hijau 1.5M",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-hijau-1-5m.jpg"
+        },
+        {
+          "nama": "1.5m+Pompa",
+          "warna": "1.5m+Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-5m-pompa.jpg"
+        },
+        {
+          "nama": "1.5m-pink+Pompa",
+          "warna": "1.5m-pink+Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-5m-pink-pompa.jpg"
+        },
+        {
+          "nama": "1.5m-pink+listrik P",
+          "warna": "1.5m-pink+listrik P",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-5m-pink-listrik-p.jpg"
+        },
+        {
+          "nama": "1.5m+pompa listrik",
+          "warna": "1.5m+pompa listrik",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-5m-pompa-listrik.jpg"
+        },
+        {
+          "nama": "180cm NO Pompa",
+          "warna": "180cm NO Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-180cm-no-pompa.jpg"
+        },
+        {
+          "nama": "1.8m-pink NO Pompa",
+          "warna": "1.8m-pink NO Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-8m-pink-no-pompa.jpg"
+        },
+        {
+          "nama": "1.8m+Pompa",
+          "warna": "1.8m+Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-8m-pompa.jpg"
+        },
+        {
+          "nama": "1.8m-pink+Pompa",
+          "warna": "1.8m-pink+Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-8m-pink-pompa.jpg"
+        },
+        {
+          "nama": "1.8m+pompa listrik",
+          "warna": "1.8m+pompa listrik",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-8m-pompa-listrik.jpg"
+        },
+        {
+          "nama": "1.8m-pink+listrik P",
+          "warna": "1.8m-pink+listrik P",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-8m-pink-listrik-p.jpg"
+        },
+        {
+          "nama": "Hijau 1.8M",
+          "warna": "Hijau 1.8M",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-hijau-1-8m.jpg"
+        },
+        {
+          "nama": "1.8M NO Pompa",
+          "warna": "1.8M NO Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-1-8m-no-pompa.jpg"
+        },
+        {
+          "nama": "180cm+Pompa",
+          "warna": "180cm+Pompa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-180cm-pompa.jpg"
+        },
+        {
+          "nama": "180cm+pompa listrik",
+          "warna": "180cm+pompa listrik",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-180cm-pompa-listrik.jpg"
+        },
+        {
+          "nama": "Hijau 2.1M",
+          "warna": "Hijau 2.1M",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kolam-renang-anak-jumbo-petak-karet-tebal-hijau-2-1m.jpg"
+        }
+      ],
+      "ukuran": [
+        "120*85*35cm",
+        "150*105*55cm"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "sepeda-roda-tiga-anak-royal-lampu-musik-dorongan",
+      "nama": "Sepeda Roda Tiga Anak Royal Lampu Musik Dorongan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepeda-roda-tiga-anak-royal-lampu-musik-dorongan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepeda-roda-tiga-anak-royal-lampu-musik-dorongan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5LEfZrMsCi"
+      ],
+      "harga_dari": "Rp275.000",
+      "price_status": "harga terlihat Rp275.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "jaya toys solo",
+      "nama_halaman_produk": "SEPEDA RODA TIGA ANAK ROYAL TYPE RY-2182 SEPEDA RODA 3 + LAMPU + MUSIK INTERAKTIF + DORONGAN STIUR",
+      "deskripsi": "Sepeda roda tiga anak Royal lampu musik interaktif dan dorongan setir, 24 varian tipe dan warna.",
+      "tags": [
+        "sepeda anak"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/sepeda-roda-tiga-anak-royal-lampu-musik-dorongan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sepeda-roda-tiga-anak-royal-lampu-musik-dorongan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepeda-roda-tiga-anak-royal-lampu-musik-dorongan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepeda-roda-tiga-anak-royal-lampu-musik-dorongan.jpg",
+      "link": "https://s.shopee.co.id/5LEfZrMsCi",
+      "tautan_afiliat": "https://s.shopee.co.id/5LEfZrMsCi",
+      "harga": "Rp275.000",
+      "price_text": "Rp275.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "2182 BLUE",
+          "warna": "2182 BLUE"
+        },
+        {
+          "nama": "2182 RED",
+          "warna": "2182 RED"
+        },
+        {
+          "nama": "2182 TOSCA",
+          "warna": "2182 TOSCA"
+        },
+        {
+          "nama": "2582 BLUE",
+          "warna": "2582 BLUE"
+        },
+        {
+          "nama": "2582 RED",
+          "warna": "2582 RED"
+        },
+        {
+          "nama": "2582 TOSCA",
+          "warna": "2582 TOSCA"
+        },
+        {
+          "nama": "2082 BLUE",
+          "warna": "2082 BLUE"
+        },
+        {
+          "nama": "2082 RED",
+          "warna": "2082 RED"
+        },
+        {
+          "nama": "2082 TOSCA",
+          "warna": "2082 TOSCA"
+        },
+        {
+          "nama": "208 BLUE",
+          "warna": "208 BLUE"
+        },
+        {
+          "nama": "208 RED",
+          "warna": "208 RED"
+        },
+        {
+          "nama": "208 TOSCA",
+          "warna": "208 TOSCA"
+        },
+        {
+          "nama": "258 BLUE",
+          "warna": "258 BLUE"
+        },
+        {
+          "nama": "258 RED",
+          "warna": "258 RED"
+        },
+        {
+          "nama": "258 TOSCA",
+          "warna": "258 TOSCA"
+        },
+        {
+          "nama": "1082 BLUE",
+          "warna": "1082 BLUE"
+        },
+        {
+          "nama": "1082 RED",
+          "warna": "1082 RED"
+        },
+        {
+          "nama": "1082 TOSCA",
+          "warna": "1082 TOSCA"
+        },
+        {
+          "nama": "3082 BLUE",
+          "warna": "3082 BLUE"
+        },
+        {
+          "nama": "3082 RED",
+          "warna": "3082 RED"
+        },
+        {
+          "nama": "3082 TOSCA",
+          "warna": "3082 TOSCA"
+        },
+        {
+          "nama": "6082 BLUE",
+          "warna": "6082 BLUE"
+        },
+        {
+          "nama": "6082 RED",
+          "warna": "6082 RED"
+        },
+        {
+          "nama": "6082 TOSCA",
+          "warna": "6082 TOSCA"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": null
+    },
+    {
+      "slug": "mainan-edukasi-papan-balok-warna-geometri",
+      "nama": "Mainan Edukasi Papan Balok Warna Geometri",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mainan-edukasi-papan-balok-warna-geometri.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mainan-edukasi-papan-balok-warna-geometri.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6AnmZP5tJC"
+      ],
+      "harga_dari": "Rp54.999",
+      "price_status": "harga terlihat Rp54.999 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "Omocha Toys",
+      "nama_halaman_produk": "Mainan Edukasi Anak Papan Balok Warna Geometri Bertingkat / Mainan Shape Sorter Susun Balok Warna",
+      "deskripsi": "Mainan edukasi papan balok warna geometri bertingkat shape sorter susun balok warna.",
+      "tags": [
+        "mainan edukasi",
+        "shape sorter"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/mainan-edukasi-papan-balok-warna-geometri/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mainan-edukasi-papan-balok-warna-geometri/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mainan-edukasi-papan-balok-warna-geometri.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mainan-edukasi-papan-balok-warna-geometri.jpg",
+      "link": "https://s.shopee.co.id/6AnmZP5tJC",
+      "tautan_afiliat": "https://s.shopee.co.id/6AnmZP5tJC",
+      "harga": "Rp54.999",
+      "price_text": "Rp54.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "18x18x6 cm"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "stroller-bike-royal-ry-8578-canopy-musik-lampu",
+      "nama": "Stroller Bike Royal RY-8578 Canopy Musik Lampu",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/stroller-bike-royal-ry-8578-canopy-musik-lampu.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/stroller-bike-royal-ry-8578-canopy-musik-lampu.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/80FQkmbXxS"
+      ],
+      "harga_dari": "Rp430.000",
+      "price_status": "harga terlihat Rp430.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "Royaltoys.Official",
+      "nama_halaman_produk": "STROLLER BIKE ROYAL RY - 8578 CANOPY SEPEDA DORONG ANAK TERBARU DILENGKAPI DENGAN MUSIK DAN LAMPU",
+      "deskripsi": "Sepeda dorong anak stroller bike Royal canopy dengan musik dan lampu, 6 varian.",
+      "tags": [
+        "sepeda anak",
+        "stroller bike"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/stroller-bike-royal-ry-8578-canopy-musik-lampu/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/stroller-bike-royal-ry-8578-canopy-musik-lampu/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/stroller-bike-royal-ry-8578-canopy-musik-lampu.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/stroller-bike-royal-ry-8578-canopy-musik-lampu.jpg",
+      "link": "https://s.shopee.co.id/80FQkmbXxS",
+      "tautan_afiliat": "https://s.shopee.co.id/80FQkmbXxS",
+      "harga": "Rp430.000",
+      "price_text": "Rp430.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "8578C BLUE",
+          "warna": "8578C BLUE"
+        },
+        {
+          "nama": "8578C TOSCA",
+          "warna": "8578C TOSCA"
+        },
+        {
+          "nama": "8578C RED",
+          "warna": "8578C RED"
+        },
+        {
+          "nama": "8378C BLUE",
+          "warna": "8378C BLUE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/stroller-bike-royal-ry-8578-canopy-musik-lampu-8378c-blue.jpg"
+        },
+        {
+          "nama": "8378C RED",
+          "warna": "8378C RED"
+        },
+        {
+          "nama": "8378C TOSCA",
+          "warna": "8378C TOSCA",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/stroller-bike-royal-ry-8578-canopy-musik-lampu-8378c-tosca.jpg"
+        }
+      ],
+      "ukuran": [
+        "1-5 tahun"
       ],
       "link_olahan": null
     }
