@@ -6,7 +6,7 @@
   "last_checked": "2026-12-31",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 345,
+  "jumlah_produk": 349,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -20371,6 +20371,217 @@
         "39",
         "40",
         "41"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "hanasui-ceramide-probiotics-moisturizer-gel-100ml",
+      "nama": "Hanasui Ceramide Probiotics Moisturizer Gel 100ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-ceramide-probiotics-moisturizer-gel-100ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-ceramide-probiotics-moisturizer-gel-100ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9V4EnnGACF"
+      ],
+      "harga_dari": "Rp49.779 - Rp168.498",
+      "price_status": "harga terlihat Rp49.779 - Rp168.498 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "[BIG SIZE SAVE 40%] HANASUI Ceramide Probiotics Moisturizer Gel 100ml BIG SIZE - Memperbaiki & Memperkuat Skin Barrier Lembap Terhidrasi Hemat Mencerahkan & Mengurangi Flek Hitam Menenangkan Kulit Kemerahan Benerin Skin Barrier Dalam 14 Hari",
+      "deskripsi": "Moisturizer gel Hanasui ceramide probiotics big size 100 ml perbaiki skin barrier.",
+      "tags": [
+        "hanasui moisturizer"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-ceramide-probiotics-moisturizer-gel-100ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-ceramide-probiotics-moisturizer-gel-100ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-ceramide-probiotics-moisturizer-gel-100ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-ceramide-probiotics-moisturizer-gel-100ml.jpg",
+      "link": "https://s.shopee.co.id/9V4EnnGACF",
+      "tautan_afiliat": "https://s.shopee.co.id/9V4EnnGACF",
+      "harga": "Rp49.779 - Rp168.498",
+      "price_text": "Rp49.779 - Rp168.498",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "100 ml"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "sandal-pria-lembut-ringan-santai-dewasa-2026",
+      "nama": "Sandal Pria Lembut Ringan Santai Dewasa 2026",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sandal-pria-lembut-ringan-santai-dewasa-2026.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sandal-pria-lembut-ringan-santai-dewasa-2026.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AAJvb39ehc"
+      ],
+      "harga_dari": "Rp36.520",
+      "price_status": "harga terlihat Rp36.520 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Sepatu Pria",
+      "toko": "Kumada",
+      "nama_halaman_produk": "2026 Sandal pria model terbaru yang lembut dan ringan sandal santai dewasa, gaya keren untuk pria COD",
+      "deskripsi": "Sandal pria lembut ringan santai dewasa gaya keren 6 warna ukuran 40-45.",
+      "tags": [
+        "sandal pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/sandal-pria-lembut-ringan-santai-dewasa-2026/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sandal-pria-lembut-ringan-santai-dewasa-2026/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sandal-pria-lembut-ringan-santai-dewasa-2026.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sandal-pria-lembut-ringan-santai-dewasa-2026.jpg",
+      "link": "https://s.shopee.co.id/AAJvb39ehc",
+      "tautan_afiliat": "https://s.shopee.co.id/AAJvb39ehc",
+      "harga": "Rp36.520",
+      "price_text": "Rp36.520",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "530-Hitam",
+          "warna": "530-Hitam"
+        },
+        {
+          "nama": "Khaki",
+          "warna": "Khaki"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih"
+        },
+        {
+          "nama": "530B-Hitam+Gold",
+          "warna": "530B-Hitam+Gold"
+        },
+        {
+          "nama": "530B-Putih+Gold",
+          "warna": "530B-Putih+Gold"
+        },
+        {
+          "nama": "530-Kopi",
+          "warna": "530-Kopi"
+        }
+      ],
+      "ukuran": [
+        "40~41",
+        "42",
+        "43",
+        "44-45"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "luxus-jiwoo-sepatu-wanita-sneakers-lx2038",
+      "nama": "Luxus Jiwoo Sepatu Wanita Sneakers LX2038",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-jiwoo-sepatu-wanita-sneakers-lx2038.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-jiwoo-sepatu-wanita-sneakers-lx2038.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AUwlzkx5uu"
+      ],
+      "harga_dari": "Rp234.999 - Rp489.999",
+      "price_status": "harga terlihat Rp234.999 - Rp489.999 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Sepatu Wanita",
+      "toko": "Luxus Official Store",
+      "nama_halaman_produk": "Luxus Jiwoo Sepatu Wanita Sepatu Sneakers Sporty Casual - LX2038",
+      "deskripsi": "Sneakers wanita Luxus Jiwoo sporty casual LX2038 3 warna ukuran 36-40.",
+      "tags": [
+        "sneakers wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/luxus-jiwoo-sepatu-wanita-sneakers-lx2038/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/luxus-jiwoo-sepatu-wanita-sneakers-lx2038/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-jiwoo-sepatu-wanita-sneakers-lx2038.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-jiwoo-sepatu-wanita-sneakers-lx2038.jpg",
+      "link": "https://s.shopee.co.id/AUwlzkx5uu",
+      "tautan_afiliat": "https://s.shopee.co.id/AUwlzkx5uu",
+      "harga": "Rp234.999 - Rp489.999",
+      "price_text": "Rp234.999 - Rp489.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Khaki",
+          "warna": "Khaki"
+        },
+        {
+          "nama": "WHITE",
+          "warna": "WHITE"
+        },
+        {
+          "nama": "BLACK",
+          "warna": "BLACK"
+        }
+      ],
+      "ukuran": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "some-by-mi-yuja-niacin-anti-blemish-serum",
+      "nama": "Some By Mi Yuja Niacin Anti Blemish Serum",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/some-by-mi-yuja-niacin-anti-blemish-serum.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/some-by-mi-yuja-niacin-anti-blemish-serum.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8VBhc6Ld1n"
+      ],
+      "harga_dari": "Rp118.437",
+      "price_status": "harga terlihat Rp118.437 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Some By Mi Official Shop",
+      "nama_halaman_produk": "SOME BY MI YUJA NIACIN ANTI BLEMISH SERUM",
+      "deskripsi": "Serum Some By Mi Yuja Niacin anti blemish varian 50 ml 30 ml clearance.",
+      "tags": [
+        "some by mi serum"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/some-by-mi-yuja-niacin-anti-blemish-serum/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/some-by-mi-yuja-niacin-anti-blemish-serum/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/some-by-mi-yuja-niacin-anti-blemish-serum.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/some-by-mi-yuja-niacin-anti-blemish-serum.jpg",
+      "link": "https://s.shopee.co.id/8VBhc6Ld1n",
+      "tautan_afiliat": "https://s.shopee.co.id/8VBhc6Ld1n",
+      "harga": "Rp118.437",
+      "price_text": "Rp118.437",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Yuja Serum 50ML",
+          "warna": "Yuja Serum 50ML"
+        },
+        {
+          "nama": "Yuja Serum 30ML",
+          "warna": "Yuja Serum 30ML"
+        },
+        {
+          "nama": "Clearance 50ML",
+          "warna": "Clearance 50ML"
+        }
+      ],
+      "ukuran": [
+        "30 ml",
+        "50 ml"
       ],
       "link_olahan": null
     }
