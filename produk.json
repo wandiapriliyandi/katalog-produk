@@ -6,7 +6,7 @@
   "last_checked": "2026-12-31",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 332,
+  "jumlah_produk": 336,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -19502,6 +19502,244 @@
         "24cm",
         "28cm",
         "32cm"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "kasur-busa-erland-in-box-luxury-anti-kempes",
+      "nama": "Kasur Busa Erland in Box Luxury Anti Kempes",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kasur-busa-erland-in-box-luxury-anti-kempes.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kasur-busa-erland-in-box-luxury-anti-kempes.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ph5BrgzqN"
+      ],
+      "harga_dari": "Rp424.300 - Rp1.946.000",
+      "price_status": "harga terlihat Rp424.300 - Rp1.946.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Felisha Furniture",
+      "nama_halaman_produk": "Kasur Busa The Erland in Box Luxury Edition Anti Kempes Garansi 15 Tahun Empuk Premium",
+      "deskripsi": "Kasur busa Erland in box luxury edition anti kempes garansi 15 tahun empuk premium.",
+      "tags": [
+        "kasur busa"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/kasur-busa-erland-in-box-luxury-anti-kempes/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kasur-busa-erland-in-box-luxury-anti-kempes/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kasur-busa-erland-in-box-luxury-anti-kempes.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kasur-busa-erland-in-box-luxury-anti-kempes.jpg",
+      "link": "https://s.shopee.co.id/9ph5BrgzqN",
+      "tautan_afiliat": "https://s.shopee.co.id/9ph5BrgzqN",
+      "harga": "Rp424.300 - Rp1.946.000",
+      "price_text": "Rp424.300 - Rp1.946.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Tebal 10 cm",
+          "warna": "Tebal 10 cm"
+        },
+        {
+          "nama": "Tebal 15 cm",
+          "warna": "Tebal 15 cm"
+        },
+        {
+          "nama": "Tebal 20 cm",
+          "warna": "Tebal 20 cm"
+        },
+        {
+          "nama": "Tebal 25 cm",
+          "warna": "Tebal 25 cm"
+        }
+      ],
+      "ukuran": [
+        "Kids",
+        "Single",
+        "Super Single",
+        "Double",
+        "Queen",
+        "King",
+        "Super King"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "talenan-kayu-premium-swietenia-korea-square",
+      "nama": "Talenan Kayu Premium Swietenia Korea Square",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/talenan-kayu-premium-swietenia-korea-square.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/talenan-kayu-premium-swietenia-korea-square.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AAJvaUweDf"
+      ],
+      "harga_dari": "Rp9.471",
+      "price_status": "harga terlihat Rp9.471 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "sanmakayupremium",
+      "nama_halaman_produk": "Talenan Kayu Premium Swietenia Korea Kitchen Tools Square Aesthetic Bahan Food Grade Dekorasi Studio",
+      "deskripsi": "Talenan kayu premium swietenia Korea square aesthetic bahan food grade.",
+      "tags": [
+        "talenan kayu"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/talenan-kayu-premium-swietenia-korea-square/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/talenan-kayu-premium-swietenia-korea-square/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/talenan-kayu-premium-swietenia-korea-square.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/talenan-kayu-premium-swietenia-korea-square.jpg",
+      "link": "https://s.shopee.co.id/AAJvaUweDf",
+      "tautan_afiliat": "https://s.shopee.co.id/AAJvaUweDf",
+      "harga": "Rp9.471",
+      "price_text": "Rp9.471",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Talenan 20x20",
+          "warna": "Talenan 20x20"
+        },
+        {
+          "nama": "Talenan 15x25",
+          "warna": "Talenan 15x25"
+        },
+        {
+          "nama": "Talenan 20x30",
+          "warna": "Talenan 20x30"
+        }
+      ],
+      "ukuran": [
+        "20x20 cm",
+        "15x25 cm",
+        "20x30 cm"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "quail-hijab-mahiska-one-set-sport-jumbo",
+      "nama": "Quail Hijab Mahiska One Set Sport Jumbo",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/quail-hijab-mahiska-one-set-sport-jumbo.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/quail-hijab-mahiska-one-set-sport-jumbo.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSqH4VFVb"
+      ],
+      "harga_dari": "Rp260.864 - Rp288.999",
+      "price_status": "harga terlihat Rp260.864 - Rp288.999 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "Quail Official Shop",
+      "nama_halaman_produk": "Quail Hijab - Mahiska One Set Sport | Baju Olah Raga Satu Stel Jumbo (jilbab + atasan + bawahan)",
+      "deskripsi": "One set sport muslimah jumbo Quail Hijab Mahiska jilbab atasan bawahan 6 warna.",
+      "tags": [
+        "one set sport"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/quail-hijab-mahiska-one-set-sport-jumbo/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/quail-hijab-mahiska-one-set-sport-jumbo/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/quail-hijab-mahiska-one-set-sport-jumbo.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/quail-hijab-mahiska-one-set-sport-jumbo.jpg",
+      "link": "https://s.shopee.co.id/gSqH4VFVb",
+      "tautan_afiliat": "https://s.shopee.co.id/gSqH4VFVb",
+      "harga": "Rp260.864 - Rp288.999",
+      "price_text": "Rp260.864 - Rp288.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Denim",
+          "warna": "Denim"
+        },
+        {
+          "nama": "Maroon",
+          "warna": "Maroon"
+        },
+        {
+          "nama": "Black",
+          "warna": "Black"
+        },
+        {
+          "nama": "Mocca",
+          "warna": "Mocca"
+        },
+        {
+          "nama": "Caramel",
+          "warna": "Caramel"
+        },
+        {
+          "nama": "Mahogany",
+          "warna": "Mahogany"
+        }
+      ],
+      "ukuran": [
+        "M",
+        "XL"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "sepatu-anak-sneakers-sekolah-sd-smp-q-27",
+      "nama": "Sepatu Anak Sneakers Sekolah SD SMP Q-27",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepatu-anak-sneakers-sekolah-sd-smp-q-27.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepatu-anak-sneakers-sekolah-sd-smp-q-27.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4LM8dqzRTV"
+      ],
+      "harga_dari": "Rp123.958",
+      "price_status": "harga terlihat Rp123.958 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Fashion Bayi & Anak",
+      "toko": "Qonitaa shoes",
+      "nama_halaman_produk": "Sepatu Anak Sneakers Original Ukuran 25 - 35 Sepatu Sekolah SD SMP Nyaman Ringan Anti Slip Q - 27",
+      "deskripsi": "Sneakers anak sekolah SD SMP nyaman ringan anti slip ukuran 26-35 warna hijau cream navy.",
+      "tags": [
+        "sepatu anak"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/sepatu-anak-sneakers-sekolah-sd-smp-q-27/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sepatu-anak-sneakers-sekolah-sd-smp-q-27/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepatu-anak-sneakers-sekolah-sd-smp-q-27.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepatu-anak-sneakers-sekolah-sd-smp-q-27.jpg",
+      "link": "https://s.shopee.co.id/4LM8dqzRTV",
+      "tautan_afiliat": "https://s.shopee.co.id/4LM8dqzRTV",
+      "harga": "Rp123.958",
+      "price_text": "Rp123.958",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hijau",
+          "warna": "Hijau"
+        },
+        {
+          "nama": "Cream",
+          "warna": "Cream"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy"
+        }
+      ],
+      "ukuran": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35"
       ],
       "link_olahan": null
     }
