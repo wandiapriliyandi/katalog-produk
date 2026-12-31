@@ -6,7 +6,7 @@
   "last_checked": "2026-12-31",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 350,
+  "jumlah_produk": 351,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -20621,6 +20621,77 @@
       "varian": null,
       "ukuran": [
         "60 tetes / 1.7 ml"
+      ],
+      "link_olahan": null
+    },
+    {
+      "slug": "magic-stroller-bayi-dorong-roda-4-multi-fungsi",
+      "nama": "Magic Stroller Bayi Dorong Roda 4 Multi Fungsi",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-stroller-bayi-dorong-roda-4-multi-fungsi.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-stroller-bayi-dorong-roda-4-multi-fungsi.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AAJvKjURxh"
+      ],
+      "harga_dari": "Rp291.939",
+      "price_status": "harga terlihat Rp291.939 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Ibu & Bayi",
+      "toko": "88 Family",
+      "nama_halaman_produk": "Magic Stroller Bayi Murah Stroller Anak Kreta Bayi Dorong Roda 4 Baby Multi Fungsi",
+      "deskripsi": "Magic stroller bayi dorong roda 4 multi fungsi usia 6 bulan sampai 6 tahun, 8 varian.",
+      "tags": [
+        "stroller bayi"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/magic-stroller-bayi-dorong-roda-4-multi-fungsi/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/magic-stroller-bayi-dorong-roda-4-multi-fungsi/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-stroller-bayi-dorong-roda-4-multi-fungsi.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-stroller-bayi-dorong-roda-4-multi-fungsi.jpg",
+      "link": "https://s.shopee.co.id/AAJvKjURxh",
+      "tautan_afiliat": "https://s.shopee.co.id/AAJvKjURxh",
+      "harga": "Rp291.939",
+      "price_text": "Rp291.939",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "HITAM ALAS ABU",
+          "warna": "HITAM ALAS ABU"
+        },
+        {
+          "nama": "HITAM KANOPI ABU",
+          "warna": "HITAM KANOPI ABU"
+        },
+        {
+          "nama": "KERANGKA SAJA HITAM",
+          "warna": "KERANGKA SAJA HITAM"
+        },
+        {
+          "nama": "COKLAT ALAS COKLAT",
+          "warna": "COKLAT ALAS COKLAT"
+        },
+        {
+          "nama": "COKLAT ALAS KANOPI",
+          "warna": "COKLAT ALAS KANOPI"
+        },
+        {
+          "nama": "PINK ALAS DAN KANOPI",
+          "warna": "PINK ALAS DAN KANOPI"
+        },
+        {
+          "nama": "PINK POLOS",
+          "warna": "PINK POLOS"
+        },
+        {
+          "nama": "KANOPI HITAM AJA",
+          "warna": "KANOPI HITAM AJA"
+        }
+      ],
+      "ukuran": [
+        "6 bulan - 6 tahun"
       ],
       "link_olahan": null
     }
