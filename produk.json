@@ -6,7 +6,7 @@
   "last_checked": "2027-01-01",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 379,
+  "jumlah_produk": 383,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -23121,6 +23121,216 @@
       ],
       "ukuran": null,
       "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1253156064%2F24733524199?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "dgm-celana-cargo-panjang-pria-premium-040",
+      "nama": "DGM Celana Cargo Panjang Pria Premium 040",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-celana-cargo-panjang-pria-premium-040.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-celana-cargo-panjang-pria-premium-040.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1DB8cuUah"
+      ],
+      "harga_dari": "Rp194.000",
+      "price_status": "harga terlihat Rp194.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "DGM Fashion Official Shop",
+      "nama_halaman_produk": "DGM Celana Cargo Panjang Pria Premium 040",
+      "deskripsi": "DGM Celana Cargo Panjang Pria Premium 040.",
+      "tags": [
+        "celana",
+        "cargo",
+        "panjang",
+        "pria",
+        "premium"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/dgm-celana-cargo-panjang-pria-premium-040/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dgm-celana-cargo-panjang-pria-premium-040/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-celana-cargo-panjang-pria-premium-040.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-celana-cargo-panjang-pria-premium-040.jpg",
+      "link": "https://s.shopee.co.id/1DB8cuUah",
+      "tautan_afiliat": "https://s.shopee.co.id/1DB8cuUah",
+      "harga": "Rp194.000",
+      "price_text": "Rp194.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F3898130%2F857568625?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "ackermann-celana-chino-panjang-pria-premium-strech-cream",
+      "nama": "ACKERMANN - CELANA CHINO PANJANG PRIA PREMIUM STRECH CREAM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-chino-panjang-pria-premium-strech-cream.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-chino-panjang-pria-premium-strech-cream.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907zrAhTMK"
+      ],
+      "harga_dari": "Rp149.200",
+      "price_status": "harga terlihat Rp149.200 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "Ackermann Official Store",
+      "nama_halaman_produk": "ACKERMANN - CELANA CHINO PANJANG PRIA PREMIUM STRECH CREAM",
+      "deskripsi": "ACKERMANN - CELANA CHINO PANJANG PRIA PREMIUM STRECH CREAM.",
+      "tags": [
+        "ackermann",
+        "celana",
+        "chino",
+        "panjang",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ackermann-celana-chino-panjang-pria-premium-strech-cream/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ackermann-celana-chino-panjang-pria-premium-strech-cream/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-chino-panjang-pria-premium-strech-cream.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-chino-panjang-pria-premium-strech-cream.jpg",
+      "link": "https://s.shopee.co.id/907zrAhTMK",
+      "tautan_afiliat": "https://s.shopee.co.id/907zrAhTMK",
+      "harga": "Rp149.200",
+      "price_text": "Rp149.200",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Krem",
+          "warna": "Krem"
+        },
+        {
+          "nama": "Mokka",
+          "warna": "Mokka"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Abu-abu",
+          "warna": "Abu-abu"
+        }
+      ],
+      "ukuran": [
+        "27-44"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F870590641%2F42721517502?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "ackermann-celana-cargo-pria-panjang-slimfit-long-cargo-pants-grey",
+      "nama": "Ackermann - Celana Cargo Pria Panjang Slimfit / Long Cargo Pants Grey ",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-cargo-pria-panjang-slimfit-long-cargo-pants-grey.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-cargo-pria-panjang-slimfit-long-cargo-pants-grey.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7AgLfqMqFf"
+      ],
+      "harga_dari": "Rp174.000",
+      "price_status": "harga terlihat Rp174.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "Ackermann Official Store",
+      "nama_halaman_produk": "Ackermann - Celana Cargo Pria Panjang Slimfit / Long Cargo Pants Grey Premium",
+      "deskripsi": "Ackermann - Celana Cargo Pria Panjang Slimfit / Long Cargo Pants Grey Premium.",
+      "tags": [
+        "ackermann",
+        "celana",
+        "cargo",
+        "pria",
+        "panjang"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ackermann-celana-cargo-pria-panjang-slimfit-long-cargo-pants-grey/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ackermann-celana-cargo-pria-panjang-slimfit-long-cargo-pants-grey/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-cargo-pria-panjang-slimfit-long-cargo-pants-grey.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-cargo-pria-panjang-slimfit-long-cargo-pants-grey.jpg",
+      "link": "https://s.shopee.co.id/7AgLfqMqFf",
+      "tautan_afiliat": "https://s.shopee.co.id/7AgLfqMqFf",
+      "harga": "Rp174.000",
+      "price_text": "Rp174.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Army",
+          "warna": "Army"
+        },
+        {
+          "nama": "Moka",
+          "warna": "Moka"
+        },
+        {
+          "nama": "Abu-abu",
+          "warna": "Abu-abu"
+        }
+      ],
+      "ukuran": [
+        "27-38"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F870590641%2F27008566012?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "celana-jeans-panjang-pria-reguler-standar-denim-big-size-jumbo-27-44-b",
+      "nama": "Celana Jeans Panjang Pria Reguler Standar Denim Big Size Jumbo 27-44 B",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/celana-jeans-panjang-pria-reguler-standar-denim-big-size-jumbo-27-44-b.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/celana-jeans-panjang-pria-reguler-standar-denim-big-size-jumbo-27-44-b.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1gLP7kqrXW"
+      ],
+      "harga_dari": "Rp123.250",
+      "price_status": "harga terlihat Rp123.250 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "Mocasato Official Store",
+      "nama_halaman_produk": "Celana Jeans Panjang Pria Reguler Standar Denim Big Size Jumbo 27-44 Black",
+      "deskripsi": "Celana Jeans Panjang Pria Reguler Standar Denim Big Size Jumbo 27-44 Black.",
+      "tags": [
+        "celana",
+        "jeans",
+        "panjang",
+        "pria",
+        "reguler"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/celana-jeans-panjang-pria-reguler-standar-denim-big-size-jumbo-27-44-b/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/celana-jeans-panjang-pria-reguler-standar-denim-big-size-jumbo-27-44-b/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/celana-jeans-panjang-pria-reguler-standar-denim-big-size-jumbo-27-44-b.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/celana-jeans-panjang-pria-reguler-standar-denim-big-size-jumbo-27-44-b.jpg",
+      "link": "https://s.shopee.co.id/1gLP7kqrXW",
+      "tautan_afiliat": "https://s.shopee.co.id/1gLP7kqrXW",
+      "harga": "Rp123.250",
+      "price_text": "Rp123.250",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "BLACK",
+          "warna": "BLACK"
+        }
+      ],
+      "ukuran": [
+        "27-44"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1253156064%2F24433532523?&affiliate_id=11323811112"
     }
   ],
   "diperbarui": "2026-12-28"
