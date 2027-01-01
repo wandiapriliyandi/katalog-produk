@@ -6,7 +6,7 @@
   "last_checked": "2027-01-01",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 383,
+  "jumlah_produk": 386,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -23331,6 +23331,175 @@
         "27-44"
       ],
       "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1253156064%2F24433532523?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "suyx-celana-kargo-panjang-pria-karet-premium-long-cargo-pants-loose-hi",
+      "nama": "SUYX Celana Kargo Panjang pria karet Premium Long Cargo Pants Loose Hi",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/suyx-celana-kargo-panjang-pria-karet-premium-long-cargo-pants-loose-hi.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/suyx-celana-kargo-panjang-pria-karet-premium-long-cargo-pants-loose-hi.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7AgLfsQdiW"
+      ],
+      "harga_dari": "Rp162.724",
+      "price_status": "harga terlihat Rp162.724 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "Suyx Authorized Store",
+      "nama_halaman_produk": "SUYX Celana Kargo Panjang pria karet Premium Long Cargo Pants Loose Hitam Celana Cargo Pria",
+      "deskripsi": "SUYX Celana Kargo Panjang pria karet Premium Long Cargo Pants Loose Hitam Celana Cargo Pria.",
+      "tags": [
+        "suyx",
+        "celana",
+        "kargo",
+        "panjang",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/suyx-celana-kargo-panjang-pria-karet-premium-long-cargo-pants-loose-hi/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/suyx-celana-kargo-panjang-pria-karet-premium-long-cargo-pants-loose-hi/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/suyx-celana-kargo-panjang-pria-karet-premium-long-cargo-pants-loose-hi.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/suyx-celana-kargo-panjang-pria-karet-premium-long-cargo-pants-loose-hi.jpg",
+      "link": "https://s.shopee.co.id/7AgLfsQdiW",
+      "tautan_afiliat": "https://s.shopee.co.id/7AgLfsQdiW",
+      "harga": "Rp162.724",
+      "price_text": "Rp162.724",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "G99 Hitam",
+          "warna": "G99 Hitam"
+        },
+        {
+          "nama": "G95 Green",
+          "warna": "G95 Green"
+        },
+        {
+          "nama": "G95 Khaki",
+          "warna": "G95 Khaki"
+        }
+      ],
+      "ukuran": [
+        "S-4XL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1634837299%2F51350569459?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "amee-fashion-celana-formal-pria-regular-fit-high-twis-anti-kusut-untuk",
+      "nama": "Amee Fashion Celana Formal Pria Regular Fit High Twis Anti Kusut untuk",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/amee-fashion-celana-formal-pria-regular-fit-high-twis-anti-kusut-untuk.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/amee-fashion-celana-formal-pria-regular-fit-high-twis-anti-kusut-untuk.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/BWbL1Mm14"
+      ],
+      "harga_dari": "Rp128.054",
+      "price_status": "harga terlihat Rp128.054 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "Amee Fashion",
+      "nama_halaman_produk": "Amee Fashion Celana Formal Pria Regular Fit High Twis Anti Kusut untuk Kerja dan Acara Resmi",
+      "deskripsi": "Amee Fashion Celana Formal Pria Regular Fit High Twis Anti Kusut untuk Kerja dan Acara Resmi.",
+      "tags": [
+        "amee",
+        "fashion",
+        "celana",
+        "formal",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/amee-fashion-celana-formal-pria-regular-fit-high-twis-anti-kusut-untuk/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/amee-fashion-celana-formal-pria-regular-fit-high-twis-anti-kusut-untuk/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/amee-fashion-celana-formal-pria-regular-fit-high-twis-anti-kusut-untuk.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/amee-fashion-celana-formal-pria-regular-fit-high-twis-anti-kusut-untuk.jpg",
+      "link": "https://s.shopee.co.id/BWbL1Mm14",
+      "tautan_afiliat": "https://s.shopee.co.id/BWbL1Mm14",
+      "harga": "Rp128.054",
+      "price_text": "Rp128.054",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy"
+        },
+        {
+          "nama": "Abu",
+          "warna": "Abu"
+        },
+        {
+          "nama": "Khaki",
+          "warna": "Khaki"
+        },
+        {
+          "nama": "Cokelat Tua",
+          "warna": "Cokelat Tua"
+        }
+      ],
+      "ukuran": [
+        "27-44"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1030317761%2F28968517158?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "roofwell-combat-olive-celana-cargo-panjang-celana-ripstop-carg",
+      "nama": "Roofwell - Combat Olive | Celana Cargo Panjang | Celana Ripstop | Carg",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/roofwell-combat-olive-celana-cargo-panjang-celana-ripstop-carg.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/roofwell-combat-olive-celana-cargo-panjang-celana-ripstop-carg.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5qAy5RMEm5"
+      ],
+      "harga_dari": "Rp184.600",
+      "price_status": "harga terlihat Rp184.600 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "ROOFWELL",
+      "nama_halaman_produk": "Roofwell - Combat Olive | Celana Cargo Panjang | Celana Ripstop | Cargo Pants | Celana Gunung",
+      "deskripsi": "Roofwell - Combat Olive | Celana Cargo Panjang | Celana Ripstop | Cargo Pants | Celana Gunung.",
+      "tags": [
+        "roofwell",
+        "combat",
+        "olive",
+        "celana",
+        "cargo"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/roofwell-combat-olive-celana-cargo-panjang-celana-ripstop-carg/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/roofwell-combat-olive-celana-cargo-panjang-celana-ripstop-carg/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/roofwell-combat-olive-celana-cargo-panjang-celana-ripstop-carg.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/roofwell-combat-olive-celana-cargo-panjang-celana-ripstop-carg.jpg",
+      "link": "https://s.shopee.co.id/5qAy5RMEm5",
+      "tautan_afiliat": "https://s.shopee.co.id/5qAy5RMEm5",
+      "harga": "Rp184.600",
+      "price_text": "Rp184.600",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "OLIVE",
+          "warna": "OLIVE"
+        },
+        {
+          "nama": "CREAM",
+          "warna": "CREAM"
+        }
+      ],
+      "ukuran": [
+        "28-36"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F297435973%2F6049303733?&affiliate_id=11323811112"
     }
   ],
   "diperbarui": "2026-12-28"
