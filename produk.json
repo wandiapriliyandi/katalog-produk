@@ -6,7 +6,7 @@
   "last_checked": "2027-01-01",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 360,
+  "jumlah_produk": 369,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -21447,6 +21447,812 @@
         "5XL"
       ],
       "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1461352507%2F28536497195?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta",
+      "nama": "Paket 3 Pcs Kaos Polo Waffle Shirt Knit Pria Lengan Pendek Dengan Deta",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6VQesEileR"
+      ],
+      "harga_dari": "Rp154.000",
+      "price_status": "harga terlihat Rp154.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "RAWCLOTHING.ID",
+      "nama_halaman_produk": "Paket 3 Pcs Kaos Polo Waffle Shirt Knit Pria Lengan Pendek Dengan Detail Resleting Warna Solid Baju Kerah Pria Dewasa",
+      "deskripsi": "Paket 3 Pcs Kaos Polo Waffle Shirt Knit Pria Lengan Pendek Dengan Detail Resleting Warna Solid Baju Kerah Pria Dewasa.",
+      "tags": [
+        "paket",
+        "kaos",
+        "polo",
+        "waffle",
+        "shirt"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta.jpg",
+      "link": "https://s.shopee.co.id/6VQesEileR",
+      "tautan_afiliat": "https://s.shopee.co.id/6VQesEileR",
+      "harga": "Rp154.000",
+      "price_text": "Rp154.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam Putih Cream",
+          "warna": "Hitam Putih Cream",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-hitam-putih-cream.jpg"
+        },
+        {
+          "nama": "Hitam Sage Sky Blue",
+          "warna": "Hitam Sage Sky Blue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-hitam-sage-sky-blue.jpg"
+        },
+        {
+          "nama": "Hitam Sage Cream",
+          "warna": "Hitam Sage Cream",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-hitam-sage-cream.jpg"
+        },
+        {
+          "nama": "Marun Putih Cream",
+          "warna": "Marun Putih Cream",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-marun-putih-cream.jpg"
+        },
+        {
+          "nama": "Marun Putih Sage",
+          "warna": "Marun Putih Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-marun-putih-sage.jpg"
+        },
+        {
+          "nama": "Marun Cream Sage",
+          "warna": "Marun Cream Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-marun-cream-sage.jpg"
+        },
+        {
+          "nama": "Putih Cream Sage",
+          "warna": "Putih Cream Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-putih-cream-sage.jpg"
+        },
+        {
+          "nama": "Putih Cream Sky Blue",
+          "warna": "Putih Cream Sky Blue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-putih-cream-sky-blue.jpg"
+        },
+        {
+          "nama": "Putih Hitam Sky Blue",
+          "warna": "Putih Hitam Sky Blue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-putih-hitam-sky-blue.jpg"
+        },
+        {
+          "nama": "Putih Marun Hitam",
+          "warna": "Putih Marun Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-putih-marun-hitam.jpg"
+        },
+        {
+          "nama": "Putih Hitam Putih",
+          "warna": "Putih Hitam Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-putih-hitam-putih.jpg"
+        },
+        {
+          "nama": "Hitam Semua",
+          "warna": "Hitam Semua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/paket-3-pcs-kaos-polo-waffle-shirt-knit-pria-lengan-pendek-dengan-deta-hitam-semua.jpg"
+        }
+      ],
+      "ukuran": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F278465684%2F25245591837?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka",
+      "nama": "Kaos Pria Viral 2026 / T-shirt Pria Putih Motif Kuda Emas Premium / Ka",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907zqq2wqQ"
+      ],
+      "harga_dari": "Rp45.000",
+      "price_status": "harga terlihat Rp45.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "T - Anak Kekinian",
+      "nama_halaman_produk": "Kaos Pria Viral 2026 / T-shirt Pria Putih Motif Kuda Emas Premium / Kaos Oversize Korean Style / Baju Pria Murah Berkualitas",
+      "deskripsi": "Kaos Pria Viral 2026 / T-shirt Pria Putih Motif Kuda Emas Premium / Kaos Oversize Korean Style / Baju Pria Murah Berkualitas.",
+      "tags": [
+        "kaos",
+        "pria",
+        "viral",
+        "2026",
+        "shirt"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka.jpg",
+      "link": "https://s.shopee.co.id/907zqq2wqQ",
+      "tautan_afiliat": "https://s.shopee.co.id/907zqq2wqQ",
+      "harga": "Rp45.000",
+      "price_text": "Rp45.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam A",
+          "warna": "Hitam A",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka-hitam-a.jpg"
+        },
+        {
+          "nama": "Putih A",
+          "warna": "Putih A",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka-putih-a.jpg"
+        },
+        {
+          "nama": "Hitam B",
+          "warna": "Hitam B",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka-hitam-b.jpg"
+        },
+        {
+          "nama": "Putih B",
+          "warna": "Putih B",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kaos-pria-viral-2026-t-shirt-pria-putih-motif-kuda-emas-premium-ka-putih-b.jpg"
+        }
+      ],
+      "ukuran": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1550491029%2F41878522329?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m",
+      "nama": "Tangiowild kemeja polos pria lengan panjang Baju Pria Polos Premium M ",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2Lb5ubEvn8",
+        "https://s.shopee.co.id/AUwndgmuNO"
+      ],
+      "harga_dari": "Rp115.410-Rp123.066",
+      "price_status": "harga terlihat Rp115.410-Rp123.066 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "TANGIOWILD Official Store",
+      "nama_halaman_produk": "Tangiowild kemeja polos pria lengan panjang Baju Pria Polos Premium M L XL XXL XXXL",
+      "deskripsi": "Tangiowild kemeja polos pria lengan panjang Baju Pria Polos Premium M L XL XXL XXXL.",
+      "tags": [
+        "tangiowild",
+        "kemeja",
+        "polos",
+        "pria",
+        "lengan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m.jpg",
+      "link": "https://s.shopee.co.id/2Lb5ubEvn8",
+      "tautan_afiliat": "https://s.shopee.co.id/2Lb5ubEvn8",
+      "harga": "Rp115.410-Rp123.066",
+      "price_text": "Rp115.410-Rp123.066",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-putih.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-hitam.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-navy.jpg"
+        },
+        {
+          "nama": "Maroon",
+          "warna": "Maroon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-maroon.jpg"
+        },
+        {
+          "nama": "Terakota",
+          "warna": "Terakota",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-terakota.jpg"
+        },
+        {
+          "nama": "Soft blue",
+          "warna": "Soft blue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-soft-blue.jpg"
+        },
+        {
+          "nama": "coksu",
+          "warna": "coksu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-coksu.jpg"
+        },
+        {
+          "nama": "Coklat",
+          "warna": "Coklat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-coklat.jpg"
+        },
+        {
+          "nama": "Lsalem",
+          "warna": "Lsalem",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-lsalem.jpg"
+        },
+        {
+          "nama": "Sage",
+          "warna": "Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-sage.jpg"
+        },
+        {
+          "nama": "Drak grey",
+          "warna": "Drak grey",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-drak-grey.jpg"
+        },
+        {
+          "nama": "Hijau botol",
+          "warna": "Hijau botol",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-hijau-botol.jpg"
+        },
+        {
+          "nama": "Hijau army",
+          "warna": "Hijau army",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-hijau-army.jpg"
+        },
+        {
+          "nama": "Blue denim",
+          "warna": "Blue denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tangiowild-kemeja-polos-pria-lengan-panjang-baju-pria-polos-premium-m-blue-denim.jpg"
+        }
+      ],
+      "ukuran": [
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1581634004%2F44076249925?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "maxisupply-3pcs-tshirt-polos-basic-tangan-pendek-30s-cream-baju-po",
+      "nama": "Maxisupply 3pcs Tshirt Polos Basic Tangan Pendek 30S (Cream) / Baju Po",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maxisupply-3pcs-tshirt-polos-basic-tangan-pendek-30s-cream-baju-po.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maxisupply-3pcs-tshirt-polos-basic-tangan-pendek-30s-cream-baju-po.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9fNge8Ucji"
+      ],
+      "harga_dari": "Rp232.000",
+      "price_status": "harga terlihat Rp232.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "Maxisupply Official Shop",
+      "nama_halaman_produk": "Maxisupply 3pcs Tshirt Polos Basic Tangan Pendek 30S (Cream) / Baju Polos Pria Wanita",
+      "deskripsi": "Maxisupply 3pcs Tshirt Polos Basic Tangan Pendek 30S (Cream) / Baju Polos Pria Wanita.",
+      "tags": [
+        "maxisupply",
+        "3pcs",
+        "tshirt",
+        "polos",
+        "basic"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/maxisupply-3pcs-tshirt-polos-basic-tangan-pendek-30s-cream-baju-po/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/maxisupply-3pcs-tshirt-polos-basic-tangan-pendek-30s-cream-baju-po/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maxisupply-3pcs-tshirt-polos-basic-tangan-pendek-30s-cream-baju-po.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maxisupply-3pcs-tshirt-polos-basic-tangan-pendek-30s-cream-baju-po.jpg",
+      "link": "https://s.shopee.co.id/9fNge8Ucji",
+      "tautan_afiliat": "https://s.shopee.co.id/9fNge8Ucji",
+      "harga": "Rp232.000",
+      "price_text": "Rp232.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "NOBOX",
+          "warna": "NOBOX",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maxisupply-3pcs-tshirt-polos-basic-tangan-pendek-30s-cream-baju-po-nobox.jpg"
+        },
+        {
+          "nama": "BOX",
+          "warna": "BOX",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maxisupply-3pcs-tshirt-polos-basic-tangan-pendek-30s-cream-baju-po-box.jpg"
+        }
+      ],
+      "ukuran": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F40879365%2F19534591232?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "dgm-kemeja-koko-pria-lengan-panjang-pria-premium-baju-koko-pria-011-a",
+      "nama": "DGM Kemeja Koko Pria Lengan Panjang Pria premium baju koko pria 011 A",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-kemeja-koko-pria-lengan-panjang-pria-premium-baju-koko-pria-011-a.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-kemeja-koko-pria-lengan-panjang-pria-premium-baju-koko-pria-011-a.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/80FSf5J6SO"
+      ],
+      "harga_dari": "Rp194.000",
+      "price_status": "harga terlihat Rp194.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Fashion Muslim",
+      "toko": "DGM Fashion Official Shop",
+      "nama_halaman_produk": "DGM Kemeja Koko Pria Lengan Panjang Pria premium baju koko pria 011 A",
+      "deskripsi": "DGM Kemeja Koko Pria Lengan Panjang Pria premium baju koko pria 011 A.",
+      "tags": [
+        "kemeja",
+        "koko",
+        "pria",
+        "lengan",
+        "panjang"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/dgm-kemeja-koko-pria-lengan-panjang-pria-premium-baju-koko-pria-011-a/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dgm-kemeja-koko-pria-lengan-panjang-pria-premium-baju-koko-pria-011-a/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-kemeja-koko-pria-lengan-panjang-pria-premium-baju-koko-pria-011-a.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-kemeja-koko-pria-lengan-panjang-pria-premium-baju-koko-pria-011-a.jpg",
+      "link": "https://s.shopee.co.id/80FSf5J6SO",
+      "tautan_afiliat": "https://s.shopee.co.id/80FSf5J6SO",
+      "harga": "Rp194.000",
+      "price_text": "Rp194.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "3323 Jaffar",
+          "warna": "3323 Jaffar",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-kemeja-koko-pria-lengan-panjang-pria-premium-baju-koko-pria-011-a-3323-jaffar.jpg"
+        },
+        {
+          "nama": "3383 Jaffar",
+          "warna": "3383 Jaffar"
+        },
+        {
+          "nama": "3378 Jaffar",
+          "warna": "3378 Jaffar"
+        },
+        {
+          "nama": "3379 Jaffar",
+          "warna": "3379 Jaffar"
+        },
+        {
+          "nama": "3710 Raihan",
+          "warna": "3710 Raihan"
+        },
+        {
+          "nama": "3658 Umar",
+          "warna": "3658 Umar"
+        },
+        {
+          "nama": "3376 Jaffar",
+          "warna": "3376 Jaffar"
+        },
+        {
+          "nama": "3374 Jaffar",
+          "warna": "3374 Jaffar"
+        },
+        {
+          "nama": "3382 Jaffar",
+          "warna": "3382 Jaffar"
+        },
+        {
+          "nama": "3360 Jaffar",
+          "warna": "3360 Jaffar"
+        },
+        {
+          "nama": "3380 Jaffar",
+          "warna": "3380 Jaffar"
+        },
+        {
+          "nama": "3371 Jaffar",
+          "warna": "3371 Jaffar"
+        },
+        {
+          "nama": "3369 Jaffar",
+          "warna": "3369 Jaffar"
+        },
+        {
+          "nama": "3198 Zayyan",
+          "warna": "3198 Zayyan"
+        },
+        {
+          "nama": "3381 Jaffar",
+          "warna": "3381 Jaffar"
+        },
+        {
+          "nama": "3385 Jaffar",
+          "warna": "3385 Jaffar"
+        },
+        {
+          "nama": "3375 Jaffar",
+          "warna": "3375 Jaffar"
+        },
+        {
+          "nama": "3182 Jaffar",
+          "warna": "3182 Jaffar"
+        },
+        {
+          "nama": "3188 Jaffar",
+          "warna": "3188 Jaffar"
+        },
+        {
+          "nama": "3282 Jaffar",
+          "warna": "3282 Jaffar"
+        }
+      ],
+      "ukuran": [
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F3898130%2F5131768035?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "dgm-fashion-batik-pria-batik-pria-lengan-panjang-baju-batik-pria-kemej",
+      "nama": "DGM Fashion Batik Pria batik pria lengan panjang baju batik pria kemej",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-fashion-batik-pria-batik-pria-lengan-panjang-baju-batik-pria-kemej.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-fashion-batik-pria-batik-pria-lengan-panjang-baju-batik-pria-kemej.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/W9RjKBmqb"
+      ],
+      "harga_dari": "Rp131.568",
+      "price_status": "harga terlihat Rp131.568 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "DGM Fashion Official Shop",
+      "nama_halaman_produk": "DGM Fashion Batik Pria batik pria lengan panjang baju batik pria kemeja batik pria 002 B",
+      "deskripsi": "DGM Fashion Batik Pria batik pria lengan panjang baju batik pria kemeja batik pria 002 B.",
+      "tags": [
+        "fashion",
+        "batik",
+        "pria",
+        "batik",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/dgm-fashion-batik-pria-batik-pria-lengan-panjang-baju-batik-pria-kemej/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dgm-fashion-batik-pria-batik-pria-lengan-panjang-baju-batik-pria-kemej/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-fashion-batik-pria-batik-pria-lengan-panjang-baju-batik-pria-kemej.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-fashion-batik-pria-batik-pria-lengan-panjang-baju-batik-pria-kemej.jpg",
+      "link": "https://s.shopee.co.id/W9RjKBmqb",
+      "tautan_afiliat": "https://s.shopee.co.id/W9RjKBmqb",
+      "harga": "Rp131.568",
+      "price_text": "Rp131.568",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "DIAMOND HITAM 5818",
+          "warna": "DIAMOND HITAM 5818",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-fashion-batik-pria-batik-pria-lengan-panjang-baju-batik-pria-kemej-diamond-hitam-5818.jpg"
+        },
+        {
+          "nama": "DIAMOND BIRU 5819",
+          "warna": "DIAMOND BIRU 5819"
+        },
+        {
+          "nama": "DIAMOND MAROON 5820",
+          "warna": "DIAMOND MAROON 5820"
+        },
+        {
+          "nama": "DIAMOND BIRU 5821",
+          "warna": "DIAMOND BIRU 5821"
+        },
+        {
+          "nama": "DIAMOND MERAH 5822",
+          "warna": "DIAMOND MERAH 5822"
+        },
+        {
+          "nama": "DIAMOND TOSCA 5823",
+          "warna": "DIAMOND TOSCA 5823"
+        },
+        {
+          "nama": "DIAMOND COKLAT 5824",
+          "warna": "DIAMOND COKLAT 5824"
+        },
+        {
+          "nama": "DIAMOND HIJAU 5825",
+          "warna": "DIAMOND HIJAU 5825"
+        },
+        {
+          "nama": "DIAMOND UNGU 5826",
+          "warna": "DIAMOND UNGU 5826"
+        },
+        {
+          "nama": "DIAMOND ABU 5827",
+          "warna": "DIAMOND ABU 5827"
+        },
+        {
+          "nama": "DIAMOND NAVY 5828",
+          "warna": "DIAMOND NAVY 5828"
+        },
+        {
+          "nama": "DIAMOND KREM 5829",
+          "warna": "DIAMOND KREM 5829"
+        },
+        {
+          "nama": "DIAMOND PINK 5830",
+          "warna": "DIAMOND PINK 5830"
+        },
+        {
+          "nama": "DIAMOND KUNING 5831",
+          "warna": "DIAMOND KUNING 5831"
+        },
+        {
+          "nama": "DIAMOND ORANGE 5832",
+          "warna": "DIAMOND ORANGE 5832"
+        },
+        {
+          "nama": "DIAMOND PUTIH 5833",
+          "warna": "DIAMOND PUTIH 5833"
+        },
+        {
+          "nama": "DIAMOND HITAM 5834",
+          "warna": "DIAMOND HITAM 5834"
+        },
+        {
+          "nama": "DIAMOND BIRU 5835",
+          "warna": "DIAMOND BIRU 5835"
+        },
+        {
+          "nama": "DIAMOND MAROON 5836",
+          "warna": "DIAMOND MAROON 5836"
+        },
+        {
+          "nama": "DIAMOND TOSCA 5837",
+          "warna": "DIAMOND TOSCA 5837"
+        }
+      ],
+      "ukuran": [
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "XXXL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F3898130%2F1101021920?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p",
+      "nama": "Smith Berlin Kaos Polo Pria Lengan Pendek Pablo Slim Fit Katun Pique P",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/qmI7xdoQB"
+      ],
+      "harga_dari": "Rp130.518",
+      "price_status": "harga terlihat Rp130.518 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "Smith Berlin",
+      "nama_halaman_produk": "Smith Berlin Kaos Polo Pria Lengan Pendek Pablo Slim Fit Katun Pique Premium Kaos Kerah Anti Gerah",
+      "deskripsi": "Smith Berlin Kaos Polo Pria Lengan Pendek Pablo Slim Fit Katun Pique Premium Kaos Kerah Anti Gerah.",
+      "tags": [
+        "smith",
+        "berlin",
+        "kaos",
+        "polo",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p.jpg",
+      "link": "https://s.shopee.co.id/qmI7xdoQB",
+      "tautan_afiliat": "https://s.shopee.co.id/qmI7xdoQB",
+      "harga": "Rp130.518",
+      "price_text": "Rp130.518",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "White",
+          "warna": "White",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p-white.jpg"
+        },
+        {
+          "nama": "Black",
+          "warna": "Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p-black.jpg"
+        },
+        {
+          "nama": "Paskal RedBlack Icon",
+          "warna": "Paskal RedBlack Icon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p-paskal-redblack-icon.jpg"
+        },
+        {
+          "nama": "Paskal RedWhite Icon",
+          "warna": "Paskal RedWhite Icon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p-paskal-redwhite-icon.jpg"
+        },
+        {
+          "nama": "Paskal Brown Dasi",
+          "warna": "Paskal Brown Dasi",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p-paskal-brown-dasi.jpg"
+        },
+        {
+          "nama": "Paskal Brown Icon",
+          "warna": "Paskal Brown Icon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smith-berlin-kaos-polo-pria-lengan-pendek-pablo-slim-fit-katun-pique-p-paskal-brown-icon.jpg"
+        }
+      ],
+      "ukuran": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F29664716%2F13722756096?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run",
+      "nama": "BRENVIX Paket 3Pcs Kaos Olahraga Dry Fit Pria Wanita Lengan Pendek Run",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4qIQtJpjt4"
+      ],
+      "harga_dari": "Rp136.900-Rp172.900",
+      "price_status": "harga terlihat Rp136.900-Rp172.900 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "BRENVIX Official Store",
+      "nama_halaman_produk": "BRENVIX Paket 3Pcs Kaos Olahraga Dry Fit Pria Wanita Lengan Pendek Running Gym Fitness Size Jumbo S-5XL",
+      "deskripsi": "BRENVIX Paket 3Pcs Kaos Olahraga Dry Fit Pria Wanita Lengan Pendek Running Gym Fitness Size Jumbo S-5XL.",
+      "tags": [
+        "brenvix",
+        "paket",
+        "3pcs",
+        "kaos",
+        "olahraga"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run.jpg",
+      "link": "https://s.shopee.co.id/4qIQtJpjt4",
+      "tautan_afiliat": "https://s.shopee.co.id/4qIQtJpjt4",
+      "harga": "Rp136.900-Rp172.900",
+      "price_text": "Rp136.900-Rp172.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pilih Warna",
+          "warna": "Pilih Warna",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run-pilih-warna.jpg"
+        },
+        {
+          "nama": "Random",
+          "warna": "Random",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run-random.jpg"
+        }
+      ],
+      "ukuran": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1679748558%2F42427737375?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca",
+      "nama": "Kemeja Pria Lengan Panjang Kotak Kotak Oversize Kekinian Baju Cowok Ca",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8KsJ3lBkZC"
+      ],
+      "harga_dari": "Rp152.800",
+      "price_status": "harga terlihat Rp152.800 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Pakaian Pria",
+      "toko": "KUTAS PRIA Official Store",
+      "nama_halaman_produk": "Kemeja Pria Lengan Panjang Kotak Kotak Oversize Kekinian Baju Cowok Casual Fashion Pria Premium",
+      "deskripsi": "Kemeja Pria Lengan Panjang Kotak Kotak Oversize Kekinian Baju Cowok Casual Fashion Pria Premium.",
+      "tags": [
+        "kemeja",
+        "pria",
+        "lengan",
+        "panjang",
+        "kotak"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca.jpg",
+      "link": "https://s.shopee.co.id/8KsJ3lBkZC",
+      "tautan_afiliat": "https://s.shopee.co.id/8KsJ3lBkZC",
+      "harga": "Rp152.800",
+      "price_text": "Rp152.800",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hijau",
+          "warna": "Hijau",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca-hijau.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca-hitam.jpg"
+        },
+        {
+          "nama": "Kuning",
+          "warna": "Kuning",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca-kuning.jpg"
+        },
+        {
+          "nama": "Aprikot-Kainkorduroi",
+          "warna": "Aprikot-Kainkorduroi",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca-aprikot-kainkorduroi.jpg"
+        },
+        {
+          "nama": "Abu-abu-Kainkorduroi",
+          "warna": "Abu-abu-Kainkorduroi",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kemeja-pria-lengan-panjang-kotak-kotak-oversize-kekinian-baju-cowok-ca-abu-abu-kainkorduroi.jpg"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1085783731%2F47207980146?&affiliate_id=11323811112"
     }
   ],
   "diperbarui": "2026-12-28"
