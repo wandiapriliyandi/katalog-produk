@@ -6,7 +6,7 @@
   "last_checked": "2027-01-01",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 386,
+  "jumlah_produk": 388,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -23500,6 +23500,85 @@
         "28-36"
       ],
       "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F297435973%2F6049303733?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "koke-eau-de-parfume-choco-coffee",
+      "nama": "KOKE Eau De Parfume \"CHOCO COFFEE\"",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/koke-eau-de-parfume-choco-coffee.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/koke-eau-de-parfume-choco-coffee.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSrw6bnXJ"
+      ],
+      "harga_dari": "Rp100.000",
+      "price_status": "harga terlihat Rp100.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Kopi Kreatif",
+      "nama_halaman_produk": "KOKE Eau De Parfume \"CHOCO COFFEE\"",
+      "deskripsi": "KOKE Eau De Parfume \"CHOCO COFFEE\".",
+      "tags": [
+        "koke",
+        "parfume",
+        "choco",
+        "coffee"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/koke-eau-de-parfume-choco-coffee/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/koke-eau-de-parfume-choco-coffee/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/koke-eau-de-parfume-choco-coffee.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/koke-eau-de-parfume-choco-coffee.jpg",
+      "link": "https://s.shopee.co.id/gSrw6bnXJ",
+      "tautan_afiliat": "https://s.shopee.co.id/gSrw6bnXJ",
+      "harga": "Rp100.000",
+      "price_text": "Rp100.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F62815286%2F4537362094?&affiliate_id=11323811112"
+    },
+    {
+      "slug": "islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan",
+      "nama": "ISLAN Fragrance | Vanilla Breeze - 50ml | Parfum Extrait de Parfum Wan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AUwneFC10r"
+      ],
+      "harga_dari": "Rp379.000",
+      "price_status": "harga terlihat Rp379.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "ISLAN Fragrance",
+      "nama_halaman_produk": "ISLAN Fragrance | Vanilla Breeze - 50ml | Parfum Extrait de Parfum Wanita | Parfum Cewek Wangi Tahan Lama | Perfume",
+      "deskripsi": "ISLAN Fragrance | Vanilla Breeze - 50ml | Parfum Extrait de Parfum Wanita | Parfum Cewek Wangi Tahan Lama | Perfume.",
+      "tags": [
+        "islan",
+        "fragrance",
+        "vanilla",
+        "breeze",
+        "50ml"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan.jpg",
+      "link": "https://s.shopee.co.id/AUwneFC10r",
+      "tautan_afiliat": "https://s.shopee.co.id/AUwneFC10r",
+      "harga": "Rp379.000",
+      "price_text": "Rp379.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1340875624%2F26512162179?&affiliate_id=11323811112"
     }
   ],
   "diperbarui": "2026-12-28"
