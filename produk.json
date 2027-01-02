@@ -6,7 +6,7 @@
   "last_checked": "2027-01-02",
   "situs": "https://katalog-wandi.pages.dev",
   "feed_json": "https://katalog-wandi.pages.dev/produk.json",
-  "jumlah_produk": 402,
+  "jumlah_produk": 409,
   "produk": [
     {
       "nama": "Mie Gacoan",
@@ -24752,6 +24752,507 @@
         "27-38"
       ],
       "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F870590641%2F27253932761?&affiliate_id=11323811112",
+      "link_pendek": null
+    },
+    {
+      "slug": "sq-squad-id-celana-chino-panjang-pria-straight-fit-reguler-loose-bag",
+      "nama": "SQ SQUAD ID Celana Chino Panjang Pria Straight Fit Reguler - Loose Bag",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sq-squad-id-celana-chino-panjang-pria-straight-fit-reguler-loose-bag.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sq-squad-id-celana-chino-panjang-pria-straight-fit-reguler-loose-bag.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1LiYjBPlUv"
+      ],
+      "harga_dari": "Rp115.954 - Rp142.283",
+      "price_status": "harga terlihat Rp115.954 - Rp142.283 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Pakaian Pria",
+      "toko": "SQ SQUAD ID Official Store",
+      "nama_halaman_produk": "SQ SQUAD ID Celana Chino Panjang Pria Straight Fit Reguler - Loose Baggy Kombor Standar Lurus",
+      "deskripsi": "SQ SQUAD ID Celana Chino Panjang Pria Straight Fit Reguler - Loose Baggy Kombor Standar Lurus.",
+      "tags": [
+        "squad",
+        "celana",
+        "chino",
+        "panjang",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/sq-squad-id-celana-chino-panjang-pria-straight-fit-reguler-loose-bag/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sq-squad-id-celana-chino-panjang-pria-straight-fit-reguler-loose-bag/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sq-squad-id-celana-chino-panjang-pria-straight-fit-reguler-loose-bag.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sq-squad-id-celana-chino-panjang-pria-straight-fit-reguler-loose-bag.jpg",
+      "link": "https://s.shopee.co.id/1LiYjBPlUv",
+      "tautan_afiliat": "https://s.shopee.co.id/1LiYjBPlUv",
+      "harga": "Rp115.954 - Rp142.283",
+      "price_text": "Rp115.954 - Rp142.283",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "BLACK REGULER",
+          "warna": "BLACK REGULER"
+        },
+        {
+          "nama": "MOCCA REGULER",
+          "warna": "MOCCA REGULER"
+        },
+        {
+          "nama": "CREAM REGULER",
+          "warna": "CREAM REGULER"
+        },
+        {
+          "nama": "GREY REGULER",
+          "warna": "GREY REGULER"
+        },
+        {
+          "nama": "ARMY REGULER",
+          "warna": "ARMY REGULER"
+        }
+      ],
+      "ukuran": [
+        "28-38"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1072931371%2F29672002452?&affiliate_id=11323811112",
+      "link_pendek": null
+    },
+    {
+      "slug": "suyx-celana-cargo-panjang-pria-pants-pria-loose-reguler-fashion-celana",
+      "nama": "SUYX Celana Cargo Panjang Pria Pants Pria Loose Reguler Fashion Celana",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/suyx-celana-cargo-panjang-pria-pants-pria-loose-reguler-fashion-celana.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/suyx-celana-cargo-panjang-pria-pants-pria-loose-reguler-fashion-celana.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4VfaV0ereY"
+      ],
+      "harga_dari": "Rp147.670",
+      "price_status": "harga terlihat Rp147.670 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Pakaian Pria",
+      "toko": "Suyx Authorized Store",
+      "nama_halaman_produk": "SUYX Celana Cargo Panjang Pria Pants Pria Loose Reguler Fashion Celana Gombrang Straight Celana pria",
+      "deskripsi": "SUYX Celana Cargo Panjang Pria Pants Pria Loose Reguler Fashion Celana Gombrang Straight Celana pria.",
+      "tags": [
+        "suyx",
+        "celana",
+        "cargo",
+        "panjang",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/suyx-celana-cargo-panjang-pria-pants-pria-loose-reguler-fashion-celana/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/suyx-celana-cargo-panjang-pria-pants-pria-loose-reguler-fashion-celana/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/suyx-celana-cargo-panjang-pria-pants-pria-loose-reguler-fashion-celana.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/suyx-celana-cargo-panjang-pria-pants-pria-loose-reguler-fashion-celana.jpg",
+      "link": "https://s.shopee.co.id/4VfaV0ereY",
+      "tautan_afiliat": "https://s.shopee.co.id/4VfaV0ereY",
+      "harga": "Rp147.670",
+      "price_text": "Rp147.670",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "G11-Hijau",
+          "warna": "G11-Hijau"
+        },
+        {
+          "nama": "G11-Khaki",
+          "warna": "G11-Khaki"
+        },
+        {
+          "nama": "G11-Hitam",
+          "warna": "G11-Hitam"
+        },
+        {
+          "nama": "2 PCS=Hijau+Khaki",
+          "warna": "2 PCS=Hijau+Khaki"
+        },
+        {
+          "nama": "2 PCS=Hijau+Hitam",
+          "warna": "2 PCS=Hijau+Hitam"
+        },
+        {
+          "nama": "2 PCS=Khaki+Hitam",
+          "warna": "2 PCS=Khaki+Hitam"
+        },
+        {
+          "nama": "G88-Hitam",
+          "warna": "G88-Hitam"
+        },
+        {
+          "nama": "G22-Hitam",
+          "warna": "G22-Hitam"
+        },
+        {
+          "nama": "G99-Khaki",
+          "warna": "G99-Khaki"
+        },
+        {
+          "nama": "G99-Hijau",
+          "warna": "G99-Hijau"
+        },
+        {
+          "nama": "G99-Hitam",
+          "warna": "G99-Hitam"
+        },
+        {
+          "nama": "G66-Hitam",
+          "warna": "G66-Hitam"
+        }
+      ],
+      "ukuran": [
+        "S=27",
+        "M=28",
+        "L=29/30",
+        "XL=31",
+        "2XL=32",
+        "3XL=33/34",
+        "4XL=35"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1611648005%2F45200602087?&affiliate_id=11323811112",
+      "link_pendek": null
+    },
+    {
+      "slug": "ackermann-chino-long-pants-cream-celana-panjang-pria-slimfit-100cm-k",
+      "nama": "Ackermann - Chino Long Pants Cream Celana Panjang Pria Slimfit 100cm K",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-chino-long-pants-cream-celana-panjang-pria-slimfit-100cm-k.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-chino-long-pants-cream-celana-panjang-pria-slimfit-100cm-k.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/80FSfRn3dF"
+      ],
+      "harga_dari": "Rp154.475 - Rp320.000",
+      "price_status": "harga terlihat Rp154.475 - Rp320.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Pakaian Pria",
+      "toko": "Ackermann Official Store",
+      "nama_halaman_produk": "Ackermann - Chino Long Pants Cream Celana Panjang Pria Slimfit 100cm Katun Stretch Premium",
+      "deskripsi": "Ackermann - Chino Long Pants Cream Celana Panjang Pria Slimfit 100cm Katun Stretch Premium.",
+      "tags": [
+        "ackermann",
+        "chino",
+        "long",
+        "pants",
+        "cream"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ackermann-chino-long-pants-cream-celana-panjang-pria-slimfit-100cm-k/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ackermann-chino-long-pants-cream-celana-panjang-pria-slimfit-100cm-k/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-chino-long-pants-cream-celana-panjang-pria-slimfit-100cm-k.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-chino-long-pants-cream-celana-panjang-pria-slimfit-100cm-k.jpg",
+      "link": "https://s.shopee.co.id/80FSfRn3dF",
+      "tautan_afiliat": "https://s.shopee.co.id/80FSfRn3dF",
+      "harga": "Rp154.475 - Rp320.000",
+      "price_text": "Rp154.475 - Rp320.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Krem",
+          "warna": "Krem"
+        },
+        {
+          "nama": "Mokka",
+          "warna": "Mokka"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Abu-abu",
+          "warna": "Abu-abu"
+        }
+      ],
+      "ukuran": [
+        "27-44"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F870590641%2F27100521677?&affiliate_id=11323811112",
+      "link_pendek": null
+    },
+    {
+      "slug": "dgm-celana-cargo-panjang-pria-premium-040-b",
+      "nama": "DGM Celana Cargo Panjang Pria Premium 040 B",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-celana-cargo-panjang-pria-premium-040-b.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-celana-cargo-panjang-pria-premium-040-b.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/60UOHmTSO0"
+      ],
+      "harga_dari": "Rp194.000",
+      "price_status": "harga terlihat Rp194.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Pakaian Pria",
+      "toko": "DGM Fashion Official Shop",
+      "nama_halaman_produk": "DGM Celana Cargo Panjang Pria Premium 040 B",
+      "deskripsi": "DGM Celana Cargo Panjang Pria Premium 040 B.",
+      "tags": [
+        "celana",
+        "cargo",
+        "panjang",
+        "pria",
+        "premium"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/dgm-celana-cargo-panjang-pria-premium-040-b/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dgm-celana-cargo-panjang-pria-premium-040-b/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-celana-cargo-panjang-pria-premium-040-b.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgm-celana-cargo-panjang-pria-premium-040-b.jpg",
+      "link": "https://s.shopee.co.id/60UOHmTSO0",
+      "tautan_afiliat": "https://s.shopee.co.id/60UOHmTSO0",
+      "harga": "Rp194.000",
+      "price_text": "Rp194.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "2486 PENDEK ABU MUDA",
+          "warna": "2486 PENDEK ABU MUDA"
+        },
+        {
+          "nama": "2485 PENDEK ABU TUA",
+          "warna": "2485 PENDEK ABU TUA"
+        },
+        {
+          "nama": "2484 PENDEK CREAM",
+          "warna": "2484 PENDEK CREAM"
+        },
+        {
+          "nama": "2487 PENDEK HITAM",
+          "warna": "2487 PENDEK HITAM"
+        },
+        {
+          "nama": "3170 PENDEK ARMY",
+          "warna": "3170 PENDEK ARMY"
+        },
+        {
+          "nama": "2597 KERUT HITAM",
+          "warna": "2597 KERUT HITAM"
+        },
+        {
+          "nama": "2567 KERUT ABU MUDA",
+          "warna": "2567 KERUT ABU MUDA"
+        },
+        {
+          "nama": "2844 KERUT ARMY",
+          "warna": "2844 KERUT ARMY"
+        },
+        {
+          "nama": "2599 KERUT ABU TUA",
+          "warna": "2599 KERUT ABU TUA"
+        },
+        {
+          "nama": "2491 PANJANG ABU MUDA",
+          "warna": "2491 PANJANG ABU MUDA"
+        }
+      ],
+      "ukuran": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F3898130%2F26504147898?&affiliate_id=11323811112",
+      "link_pendek": null
+    },
+    {
+      "slug": "ackermann-celana-chino-pria-celana-panjang-slimfit-grey-100cm-origin",
+      "nama": "Ackermann - Celana Chino Pria Celana Panjang Slimfit Grey 100cm Origin",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-chino-pria-celana-panjang-slimfit-grey-100cm-origin.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-chino-pria-celana-panjang-slimfit-grey-100cm-origin.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ph6qpjf4V"
+      ],
+      "harga_dari": "Rp169.000",
+      "price_status": "harga terlihat Rp169.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Pakaian Pria",
+      "toko": "Ackermann Official Store",
+      "nama_halaman_produk": "Ackermann - Celana Chino Pria Celana Panjang Slimfit Grey 100cm Original Katun Stretch",
+      "deskripsi": "Ackermann - Celana Chino Pria Celana Panjang Slimfit Grey 100cm Original Katun Stretch.",
+      "tags": [
+        "ackermann",
+        "celana",
+        "chino",
+        "pria",
+        "celana"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ackermann-celana-chino-pria-celana-panjang-slimfit-grey-100cm-origin/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ackermann-celana-chino-pria-celana-panjang-slimfit-grey-100cm-origin/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-chino-pria-celana-panjang-slimfit-grey-100cm-origin.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-chino-pria-celana-panjang-slimfit-grey-100cm-origin.jpg",
+      "link": "https://s.shopee.co.id/9ph6qpjf4V",
+      "tautan_afiliat": "https://s.shopee.co.id/9ph6qpjf4V",
+      "harga": "Rp169.000",
+      "price_text": "Rp169.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Moka",
+          "warna": "Moka"
+        },
+        {
+          "nama": "Abu-abu",
+          "warna": "Abu-abu"
+        },
+        {
+          "nama": "Krem",
+          "warna": "Krem"
+        }
+      ],
+      "ukuran": [
+        "27-44"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F870590641%2F25478402565?&affiliate_id=11323811112",
+      "link_pendek": null
+    },
+    {
+      "slug": "almeroo-celana-pendek-pria-chino-pants-unisex-katun",
+      "nama": "Almeroo - Celana Pendek Pria Chino Pants Unisex Katun",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/almeroo-celana-pendek-pria-chino-pants-unisex-katun.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/almeroo-celana-pendek-pria-chino-pants-unisex-katun.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/80FSfTI4QF"
+      ],
+      "harga_dari": "Rp149.000",
+      "price_status": "harga terlihat Rp149.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Pakaian Pria",
+      "toko": "Almeroo Official Shop",
+      "nama_halaman_produk": "Almeroo - Celana Pendek Pria Chino Pants Unisex Katun",
+      "deskripsi": "Almeroo - Celana Pendek Pria Chino Pants Unisex Katun.",
+      "tags": [
+        "almeroo",
+        "celana",
+        "pendek",
+        "pria",
+        "chino"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/almeroo-celana-pendek-pria-chino-pants-unisex-katun/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/almeroo-celana-pendek-pria-chino-pants-unisex-katun/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/almeroo-celana-pendek-pria-chino-pants-unisex-katun.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/almeroo-celana-pendek-pria-chino-pants-unisex-katun.jpg",
+      "link": "https://s.shopee.co.id/80FSfTI4QF",
+      "tautan_afiliat": "https://s.shopee.co.id/80FSfTI4QF",
+      "harga": "Rp149.000",
+      "price_text": "Rp149.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Fawas Hitam",
+          "warna": "Fawas Hitam"
+        },
+        {
+          "nama": "Krem",
+          "warna": "Krem"
+        },
+        {
+          "nama": "Army",
+          "warna": "Army"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih"
+        },
+        {
+          "nama": "Coklat",
+          "warna": "Coklat"
+        },
+        {
+          "nama": "Grey",
+          "warna": "Grey"
+        }
+      ],
+      "ukuran": [
+        "28-40"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F640787832%2F15839311914?&affiliate_id=11323811112",
+      "link_pendek": null
+    },
+    {
+      "slug": "ackermann-celana-jeans-denim-pria-celana-panjang-slimfit-dark-navy-1",
+      "nama": "Ackermann - Celana Jeans Denim Pria Celana Panjang Slimfit Dark Navy 1",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-jeans-denim-pria-celana-panjang-slimfit-dark-navy-1.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-jeans-denim-pria-celana-panjang-slimfit-dark-navy-1.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/30qmiI9Th3"
+      ],
+      "harga_dari": "Rp176.470 - Rp199.000",
+      "price_status": "harga terlihat Rp176.470 - Rp199.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Pakaian Pria",
+      "toko": "Ackermann Official Store",
+      "nama_halaman_produk": "Ackermann - Celana Jeans Denim Pria Celana Panjang Slimfit Dark Navy 100cm Premium",
+      "deskripsi": "Ackermann - Celana Jeans Denim Pria Celana Panjang Slimfit Dark Navy 100cm Premium.",
+      "tags": [
+        "ackermann",
+        "celana",
+        "jeans",
+        "denim",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ackermann-celana-jeans-denim-pria-celana-panjang-slimfit-dark-navy-1/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ackermann-celana-jeans-denim-pria-celana-panjang-slimfit-dark-navy-1/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-jeans-denim-pria-celana-panjang-slimfit-dark-navy-1.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ackermann-celana-jeans-denim-pria-celana-panjang-slimfit-dark-navy-1.jpg",
+      "link": "https://s.shopee.co.id/30qmiI9Th3",
+      "tautan_afiliat": "https://s.shopee.co.id/30qmiI9Th3",
+      "harga": "Rp176.470 - Rp199.000",
+      "price_text": "Rp176.470 - Rp199.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "DARK NAVY",
+          "warna": "DARK NAVY"
+        },
+        {
+          "nama": "LIGHT BLUE",
+          "warna": "LIGHT BLUE"
+        },
+        {
+          "nama": "BLACK METAL",
+          "warna": "BLACK METAL"
+        },
+        {
+          "nama": "SNOW BLACK",
+          "warna": "SNOW BLACK"
+        },
+        {
+          "nama": "GREY LIGHT",
+          "warna": "GREY LIGHT"
+        }
+      ],
+      "ukuran": [
+        "27-38"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F870590641%2F25472292662?&affiliate_id=11323811112",
       "link_pendek": null
     }
   ],
