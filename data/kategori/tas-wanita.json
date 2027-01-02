@@ -1,0 +1,1009 @@
+{
+  "kategori": "Tas Wanita",
+  "slug_kategori": "tas-wanita",
+  "jumlah_produk": 13,
+  "sumber": "https://katalog-wandi.pages.dev/produk.json",
+  "catatan_link": "link_pendek = link kiriman Wandi; link_olahan = tanpa tag, tambahkan &sub_id=platform-username-produklengkap-kodetoko-kodeproduk sendiri",
+  "produk": [
+    {
+      "slug": "anjani-bag-tas-tenteng-selempang-wanita-sinsera",
+      "nama": "Anjani Bag Tas Tenteng dan Selempang Wanita Sinsera",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/anjani-bag-tas-tenteng-selempang-wanita-sinsera.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/anjani-bag-tas-tenteng-selempang-wanita-sinsera.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/40iiDavB02"
+      ],
+      "harga_dari": "Rp69.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-08",
+      "kategori": "Tas Wanita",
+      "toko": "SINSERA STORE",
+      "nama_halaman_produk": "[ANJANI BAG] Tas tenteng dan selempang wanita",
+      "deskripsi": "Tas tenteng dan selempang wanita Anjani Bag, warna Abu Muda, Hitam, Putih, Mocca. Harga dengan voucher.",
+      "tags": [
+        "tas wanita",
+        "tas tenteng",
+        "tas selempang",
+        "anjani bag",
+        "sinsera"
+      ],
+      "catatan_kurasi": "Tas tenteng dan selempang wanita Anjani Bag, warna Abu Muda, Hitam, Putih, Mocca. Harga dengan voucher. Toko SINSERA STORE, 10RB+ terjual. Harga halaman produk 8 Des 2026: Rp69.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 8 Des 2026; foto + link afiliasi dari Mia 8 Des 2026",
+      "url": "produk/anjani-bag-tas-tenteng-selempang-wanita-sinsera/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/anjani-bag-tas-tenteng-selempang-wanita-sinsera/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/anjani-bag-tas-tenteng-selempang-wanita-sinsera.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/anjani-bag-tas-tenteng-selempang-wanita-sinsera.jpg",
+      "link": "https://s.shopee.co.id/40iiDavB02",
+      "tautan_afiliat": "https://s.shopee.co.id/40iiDavB02",
+      "harga": "Rp69.000",
+      "price_text": "Rp69.000",
+      "harga_angka": 69000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1015627397%2F40902239564?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/40iiDavB02"
+    },
+    {
+      "slug": "zyha-mia-tas-selempang-mini-wanita",
+      "nama": "ZYHA MIA Tas Selempang Mini Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zyha-mia-tas-selempang-mini-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zyha-mia-tas-selempang-mini-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2gDs5XH1Gr"
+      ],
+      "harga_dari": "Rp40.670",
+      "price_status": "harga terlihat Rp40.670 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "ZYHA ID",
+      "nama_halaman_produk": "ZYHA | MIA - Tas Selempang Mini Wanita Gaya Korea - Crossbody Bag dan Handbag | Pilihan Stylish untuk Kencan dan Jalan-Jalan",
+      "deskripsi": "Tas selempang mini wanita ZYHA MIA gaya Korea crossbody bag dan handbag, 4 warna.",
+      "tags": [
+        "zyha",
+        "tas selempang",
+        "tas wanita"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/zyha-mia-tas-selempang-mini-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/zyha-mia-tas-selempang-mini-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zyha-mia-tas-selempang-mini-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zyha-mia-tas-selempang-mini-wanita.jpg",
+      "link": "https://s.shopee.co.id/2gDs5XH1Gr",
+      "tautan_afiliat": "https://s.shopee.co.id/2gDs5XH1Gr",
+      "harga": "Rp40.670",
+      "price_text": "Rp40.670",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "BROWN",
+          "warna": "BROWN",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zyha-mia-tas-selempang-mini-wanita-brown.jpg"
+        },
+        {
+          "nama": "Khaki",
+          "warna": "Khaki",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zyha-mia-tas-selempang-mini-wanita-khaki.jpg"
+        },
+        {
+          "nama": "WHITE",
+          "warna": "WHITE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zyha-mia-tas-selempang-mini-wanita-white.jpg"
+        },
+        {
+          "nama": "BLACK",
+          "warna": "BLACK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zyha-mia-tas-selempang-mini-wanita-black.jpg"
+        }
+      ],
+      "ukuran": [
+        "Kecil"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1480220415%2F54317806536?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2gDs5XH1Gr"
+    },
+    {
+      "slug": "tas-kanvas-liberty-ransel-laptop",
+      "nama": "Tas Kanvas LIBERTY Ransel Laptop",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tas-kanvas-liberty-ransel-laptop.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tas-kanvas-liberty-ransel-laptop.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1BP3rmKQ2W"
+      ],
+      "harga_dari": "Rp139.000",
+      "price_status": "harga terlihat Rp139.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "GH.bag Official Store",
+      "nama_halaman_produk": "Tas Wanita Kanvas LIBERTY Ransel Laptop Gh-bag Tas Unisex Tas Sekolah Siswa Laptop Ransel Serut",
+      "deskripsi": "Tas ransel kanvas LIBERTY unisex untuk sekolah dan laptop.",
+      "tags": [
+        "tas kanvas",
+        "liberty",
+        "ransel laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/tas-kanvas-liberty-ransel-laptop/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tas-kanvas-liberty-ransel-laptop/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tas-kanvas-liberty-ransel-laptop.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tas-kanvas-liberty-ransel-laptop.jpg",
+      "link": "https://s.shopee.co.id/1BP3rmKQ2W",
+      "tautan_afiliat": "https://s.shopee.co.id/1BP3rmKQ2W",
+      "harga": "Rp139.000",
+      "price_text": "Rp139.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy"
+        },
+        {
+          "nama": "Khaki",
+          "warna": "Khaki"
+        },
+        {
+          "nama": "Brown",
+          "warna": "Brown"
+        }
+      ],
+      "ukuran": [
+        "42 x 28 x 18",
+        "14-15 inch",
+        "43x28x17cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F143617683%2F5500819253?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1BP3rmKQ2W"
+    },
+    {
+      "slug": "gaeht-ransel-sekolah-korea-waterproof",
+      "nama": "GAEHT Ransel Sekolah Korea Waterproof",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3g6OqPep6o"
+      ],
+      "harga_dari": "Rp194.120",
+      "price_status": "harga terlihat Rp194.120 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "GAEHT Indonesia Official Store",
+      "nama_halaman_produk": "GAEHT Ransel Sekolah Korea Wanita Back To School Waterproof Tas Punggung Backpack Laptop 15.6 inch",
+      "deskripsi": "GAEHT ransel sekolah wanita gaya Korea waterproof untuk laptop 15.6 inch.",
+      "tags": [
+        "gaeht",
+        "ransel sekolah",
+        "backpack laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/gaeht-ransel-sekolah-korea-waterproof/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/gaeht-ransel-sekolah-korea-waterproof/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof.jpg",
+      "link": "https://s.shopee.co.id/3g6OqPep6o",
+      "tautan_afiliat": "https://s.shopee.co.id/3g6OqPep6o",
+      "harga": "Rp194.120",
+      "price_text": "Rp194.120",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Khaki",
+          "warna": "Khaki",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-khaki.jpg"
+        },
+        {
+          "nama": "Cokelat & Putih",
+          "warna": "Cokelat & Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-cokelat-putih.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-hitam.jpg"
+        },
+        {
+          "nama": "Pink & Putih",
+          "warna": "Pink & Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-pink-putih.jpg"
+        },
+        {
+          "nama": "Khaki & Putih",
+          "warna": "Khaki & Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-khaki-putih.jpg"
+        },
+        {
+          "nama": "Hitam & Putih",
+          "warna": "Hitam & Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-hitam-putih.jpg"
+        },
+        {
+          "nama": "Kopi & Krem - L",
+          "warna": "Kopi & Krem - L",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-kopi-krem-l.jpg"
+        },
+        {
+          "nama": "Khaki & Krem - L",
+          "warna": "Khaki & Krem - L",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-khaki-krem-l.jpg"
+        },
+        {
+          "nama": "Hitam & Cokelat - L",
+          "warna": "Hitam & Cokelat - L",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gaeht-ransel-sekolah-korea-waterproof-hitam-cokelat-l.jpg"
+        }
+      ],
+      "ukuran": [
+        "15.6 inci 17x28x40",
+        "16 inci 19x29x41"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1602690410%2F41714312377?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3g6OqPep6o"
+    },
+    {
+      "slug": "hody-zada-bag-tas-ransel-wanita",
+      "nama": "Hody ZADA BAG Tas Ransel Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ARLOYON2G"
+      ],
+      "harga_dari": "Rp213.200",
+      "price_status": "harga terlihat Rp213.200 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "Hody Official Shop",
+      "nama_halaman_produk": "Hody - Tas Ransel Wanita Backpack Tas Laptop Wanita Ransel Sekolah Backpack Terbaru - ZADA BAG",
+      "deskripsi": "Hody ZADA BAG tas ransel wanita untuk sekolah dan laptop.",
+      "tags": [
+        "hody",
+        "zada bag",
+        "tas ransel wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hody-zada-bag-tas-ransel-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hody-zada-bag-tas-ransel-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita.jpg",
+      "link": "https://s.shopee.co.id/9ARLOYON2G",
+      "tautan_afiliat": "https://s.shopee.co.id/9ARLOYON2G",
+      "harga": "Rp213.200",
+      "price_text": "Rp213.200",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "New Zada Denim",
+          "warna": "New Zada Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-new-zada-denim.jpg"
+        },
+        {
+          "nama": "Zada Mocca",
+          "warna": "Zada Mocca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zada-mocca.jpg"
+        },
+        {
+          "nama": "Zada Latte",
+          "warna": "Zada Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zada-latte.jpg"
+        },
+        {
+          "nama": "Zada Black",
+          "warna": "Zada Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zada-black.jpg"
+        },
+        {
+          "nama": "Zada Brown",
+          "warna": "Zada Brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zada-brown.jpg"
+        },
+        {
+          "nama": "Zanee Mocca",
+          "warna": "Zanee Mocca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zanee-mocca.jpg"
+        },
+        {
+          "nama": "Zanee Latte",
+          "warna": "Zanee Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zanee-latte.jpg"
+        },
+        {
+          "nama": "Zanee Brown",
+          "warna": "Zanee Brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zanee-brown.jpg"
+        },
+        {
+          "nama": "Zanee Black",
+          "warna": "Zanee Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-zanee-black.jpg"
+        },
+        {
+          "nama": "New Zanee Denim",
+          "warna": "New Zanee Denim",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hody-zada-bag-tas-ransel-wanita-new-zanee-denim.jpg"
+        }
+      ],
+      "ukuran": [
+        "16\"",
+        "P31,5 L10 T36"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F218087753%2F25488403807?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9ARLOYON2G"
+    },
+    {
+      "slug": "flate-tas-ransel-wanita-laptop-14-inch",
+      "nama": "FLATE Tas Ransel Wanita Laptop 14 Inch",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSnGwp6J6"
+      ],
+      "harga_dari": "Rp231.683",
+      "price_status": "harga terlihat Rp231.683 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "FLATE Official Store",
+      "nama_halaman_produk": "FLATE Tas Ransel Wanita Tas Laptop 14 Inch Anti Air Kapasitas Besar",
+      "deskripsi": "FLATE tas ransel wanita anti air kapasitas besar untuk laptop 14 inch.",
+      "tags": [
+        "flate",
+        "tas ransel wanita",
+        "tas laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/flate-tas-ransel-wanita-laptop-14-inch/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/flate-tas-ransel-wanita-laptop-14-inch/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch.jpg",
+      "link": "https://s.shopee.co.id/gSnGwp6J6",
+      "tautan_afiliat": "https://s.shopee.co.id/gSnGwp6J6",
+      "harga": "Rp231.683",
+      "price_text": "Rp231.683",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch-hitam.jpg"
+        },
+        {
+          "nama": "Cokelat",
+          "warna": "Cokelat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch-cokelat.jpg"
+        },
+        {
+          "nama": "Beige",
+          "warna": "Beige",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch-beige.jpg"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/flate-tas-ransel-wanita-laptop-14-inch-pink.jpg"
+        }
+      ],
+      "ukuran": [
+        "40x26x12cm",
+        "14 inci"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1205292549%2F43310337287?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/gSnGwp6J6"
+    },
+    {
+      "slug": "lang-ford-hexagon-tas-ransel-sekolah",
+      "nama": "LANG FORD Hexagon Tas Ransel Sekolah",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6Anjp8gRUO"
+      ],
+      "harga_dari": "Rp189.000",
+      "price_status": "harga terlihat Rp189.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "LANG FORD Official Store",
+      "nama_halaman_produk": "LANG FORD - Canvas Series - Hexagon Tas Ransel Sekolah Remaja Unisex",
+      "deskripsi": "LANG FORD Canvas Series Hexagon tas ransel sekolah remaja unisex.",
+      "tags": [
+        "lang ford",
+        "tas ransel sekolah",
+        "hexagon"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/lang-ford-hexagon-tas-ransel-sekolah/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/lang-ford-hexagon-tas-ransel-sekolah/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah.jpg",
+      "link": "https://s.shopee.co.id/6Anjp8gRUO",
+      "tautan_afiliat": "https://s.shopee.co.id/6Anjp8gRUO",
+      "harga": "Rp189.000",
+      "price_text": "Rp189.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Khaki",
+          "warna": "Khaki",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-khaki.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-hitam.jpg"
+        },
+        {
+          "nama": "Hijau",
+          "warna": "Hijau",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-hijau.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-navy.jpg"
+        },
+        {
+          "nama": "Cokelat Tua",
+          "warna": "Cokelat Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lang-ford-hexagon-tas-ransel-sekolah-cokelat-tua.jpg"
+        }
+      ],
+      "ukuran": [
+        "tinggi 42",
+        "lebar 32",
+        "panjang 12.5",
+        "45x35x15",
+        "15.6 inci"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F276347253%2F28988536789?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6Anjp8gRUO"
+    },
+    {
+      "slug": "buzzbag-tas-sekolah-wanita-tahan-air-korea",
+      "nama": "BuzzBag Tas Sekolah Wanita Tahan Air Korea",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3Vmydhv3Wi"
+      ],
+      "harga_dari": "Rp158.000",
+      "price_status": "harga terlihat Rp158.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "Buzzbag Official Store",
+      "nama_halaman_produk": "BuzzBag - Tas Sekolah Wanita Lucu Tahan Air ins korea Tas Ransel Backpack Unisex Pria Wanita Fashion Korea Anti Air Tas Laptop Mahasiswa",
+      "deskripsi": "Tas ransel sekolah unisex gaya Korea tahan air, bisa untuk laptop mahasiswa.",
+      "tags": [
+        "buzzbag",
+        "tas sekolah",
+        "ransel wanita",
+        "tas laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/buzzbag-tas-sekolah-wanita-tahan-air-korea/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/buzzbag-tas-sekolah-wanita-tahan-air-korea/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea.jpg",
+      "link": "https://s.shopee.co.id/3Vmydhv3Wi",
+      "tautan_afiliat": "https://s.shopee.co.id/3Vmydhv3Wi",
+      "harga": "Rp158.000",
+      "price_text": "Rp158.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Khaki",
+          "warna": "Khaki",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea-khaki.jpg"
+        },
+        {
+          "nama": "coklat",
+          "warna": "coklat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tahan-air-korea-coklat.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Ungu",
+          "warna": "Ungu"
+        },
+        {
+          "nama": "Merah Muda",
+          "warna": "Merah Muda"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1304514439%2F56001801814?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3Vmydhv3Wi"
+    },
+    {
+      "slug": "buzzbag-tas-sekolah-wanita-tas-laptop",
+      "nama": "BUZZBAG Tas Sekolah Wanita Tas Laptop",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1BP3rYMm57"
+      ],
+      "harga_dari": "Rp159.900 - Rp178.101",
+      "price_status": "harga terlihat Rp159.900 - Rp178.101 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "Buzzbag Official Store",
+      "nama_halaman_produk": "BUZZBAG - Tas sekolah wanita tas sekolah sma perempuan tas sekolah tas laptop",
+      "deskripsi": "BUZZBAG tas sekolah wanita yang juga muat laptop, ada pilihan tidak tahan air dan upgrade tahan air.",
+      "tags": [
+        "buzzbag",
+        "tas sekolah wanita",
+        "tas laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/buzzbag-tas-sekolah-wanita-tas-laptop/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/buzzbag-tas-sekolah-wanita-tas-laptop/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop.jpg",
+      "link": "https://s.shopee.co.id/1BP3rYMm57",
+      "tautan_afiliat": "https://s.shopee.co.id/1BP3rYMm57",
+      "harga": "Rp159.900 - Rp178.101",
+      "price_text": "Rp159.900 - Rp178.101",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Tidak tahan air",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/buzzbag-tas-sekolah-wanita-tas-laptop-tidak-tahan-air.jpg"
+        },
+        {
+          "nama": "upgrade tahan air"
+        }
+      ],
+      "ukuran": [
+        "Panjang 26",
+        "Tinggi 39",
+        "Lebar 16"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1304514439%2F26276638486?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1BP3rYMm57"
+    },
+    {
+      "slug": "surno-tas-ransel-korea-laptop-16-inch",
+      "nama": "SURNO Tas Ransel Korea Laptop 16 Inch",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8AYoCQzIUS"
+      ],
+      "harga_dari": "Rp168.000",
+      "price_status": "harga terlihat Rp168.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "SURNO Official Store",
+      "nama_halaman_produk": "SURNO Tas Ransel Pelajar Korea Backpack laptop 16 inch Tahan Air Ransel Wanita Berkapasitas Besar Tas Kuliah",
+      "deskripsi": "SURNO tas ransel pelajar gaya Korea tahan air untuk laptop 16 inch.",
+      "tags": [
+        "surno",
+        "tas ransel",
+        "backpack laptop"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/surno-tas-ransel-korea-laptop-16-inch/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/surno-tas-ransel-korea-laptop-16-inch/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch.jpg",
+      "link": "https://s.shopee.co.id/8AYoCQzIUS",
+      "tautan_afiliat": "https://s.shopee.co.id/8AYoCQzIUS",
+      "harga": "Rp168.000",
+      "price_text": "Rp168.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "BEIGEGREEN",
+          "warna": "BEIGEGREEN",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-beigegreen.jpg"
+        },
+        {
+          "nama": "KREMCOKELAT",
+          "warna": "KREMCOKELAT",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-kremcokelat.jpg"
+        },
+        {
+          "nama": "BLACK",
+          "warna": "BLACK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-black.jpg"
+        },
+        {
+          "nama": "PINK",
+          "warna": "PINK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-pink.jpg"
+        },
+        {
+          "nama": "B-BLACK",
+          "warna": "B-BLACK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/surno-tas-ransel-korea-laptop-16-inch-b-black.jpg"
+        }
+      ],
+      "ukuran": [
+        "16 inci",
+        "32*16*46cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1644141627%2F44175051429?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8AYoCQzIUS"
+    },
+    {
+      "slug": "credifox-tas-daypack-25-liter-explorer",
+      "nama": "CREDIFOX Tas Daypack 25 Liter Explorer",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKdImpYIRM"
+      ],
+      "harga_dari": "Rp193.400",
+      "price_status": "harga terlihat Rp193.400 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "Credifox Official Store",
+      "nama_halaman_produk": "CREDIFOX Tas daypack kapasitas 25liter seri explorer - tas ransel outdoor - tas backpack - tas hiking",
+      "deskripsi": "CREDIFOX tas daypack kapasitas 25 liter seri explorer untuk outdoor dan hiking.",
+      "tags": [
+        "credifox",
+        "daypack",
+        "tas ransel outdoor"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/credifox-tas-daypack-25-liter-explorer/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/credifox-tas-daypack-25-liter-explorer/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer.jpg",
+      "link": "https://s.shopee.co.id/AKdImpYIRM",
+      "tautan_afiliat": "https://s.shopee.co.id/AKdImpYIRM",
+      "harga": "Rp193.400",
+      "price_text": "Rp193.400",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "HITAM PULLER ORANYE",
+          "warna": "HITAM PULLER ORANYE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer-hitam-puller-oranye.jpg"
+        },
+        {
+          "nama": "NAVY",
+          "warna": "NAVY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer-navy.jpg"
+        },
+        {
+          "nama": "ARMY",
+          "warna": "ARMY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/credifox-tas-daypack-25-liter-explorer-army.jpg"
+        }
+      ],
+      "ukuran": [
+        "25liter",
+        "40x17x15"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F594609581%2F27962235939?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AKdImpYIRM"
+    },
+    {
+      "slug": "bagsmart-laptop-backpack-15-6-inch-wanita",
+      "nama": "BAGSMART Laptop Backpack 15.6 Inch Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bagsmart-laptop-backpack-15-6-inch-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bagsmart-laptop-backpack-15-6-inch-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5qAtQbbMPq"
+      ],
+      "harga_dari": "Rp354.000",
+      "price_status": "harga terlihat Rp354.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Tas Wanita",
+      "toko": "BAGSMART Official Store",
+      "nama_halaman_produk": "BAGSMART Laptop Backpack 15.6Inch for Women Travel Backpack Kuliah Travel Ransel Quilted Water",
+      "deskripsi": "BAGSMART backpack laptop 15.6 inch wanita model quilted untuk kuliah dan travel.",
+      "tags": [
+        "bagsmart",
+        "backpack laptop",
+        "tas ransel wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/bagsmart-laptop-backpack-15-6-inch-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/bagsmart-laptop-backpack-15-6-inch-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bagsmart-laptop-backpack-15-6-inch-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bagsmart-laptop-backpack-15-6-inch-wanita.jpg",
+      "link": "https://s.shopee.co.id/5qAtQbbMPq",
+      "tautan_afiliat": "https://s.shopee.co.id/5qAtQbbMPq",
+      "harga": "Rp354.000",
+      "price_text": "Rp354.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pink-15.6 inch",
+          "warna": "Pink-15.6 inch"
+        },
+        {
+          "nama": "Floral-15.6 inch",
+          "warna": "Floral-15.6 inch"
+        },
+        {
+          "nama": "Camel-15.6 inch",
+          "warna": "Camel-15.6 inch"
+        },
+        {
+          "nama": "Black-15.6 inch",
+          "warna": "Black-15.6 inch"
+        },
+        {
+          "nama": "Brown-15.6 inch",
+          "warna": "Brown-15.6 inch"
+        },
+        {
+          "nama": "Beige-15.6 inch",
+          "warna": "Beige-15.6 inch"
+        },
+        {
+          "nama": "Grayish Green-15.6",
+          "warna": "Grayish Green-15.6"
+        },
+        {
+          "nama": "Clay Powder-15.6",
+          "warna": "Clay Powder-15.6"
+        },
+        {
+          "nama": "New Daily-15.6 inch",
+          "warna": "New Daily-15.6 inch"
+        },
+        {
+          "nama": "Purple-15.6 inch",
+          "warna": "Purple-15.6 inch"
+        },
+        {
+          "nama": "Mini-Pink",
+          "warna": "Mini-Pink"
+        },
+        {
+          "nama": "Mini-Black",
+          "warna": "Mini-Black"
+        },
+        {
+          "nama": "Mini-Brown",
+          "warna": "Mini-Brown"
+        },
+        {
+          "nama": "Mini-Camel",
+          "warna": "Mini-Camel"
+        },
+        {
+          "nama": "Mini-Coffee Brown",
+          "warna": "Mini-Coffee Brown"
+        },
+        {
+          "nama": "Mini-Haze Green",
+          "warna": "Mini-Haze Green"
+        },
+        {
+          "nama": "Mini-Dark Pink",
+          "warna": "Mini-Dark Pink"
+        },
+        {
+          "nama": "Mini-Beige",
+          "warna": "Mini-Beige"
+        },
+        {
+          "nama": "Mini-Light Blue",
+          "warna": "Mini-Light Blue"
+        },
+        {
+          "nama": "Mini-Qinghui Blue",
+          "warna": "Mini-Qinghui Blue"
+        },
+        {
+          "nama": "Mini-Rose Red",
+          "warna": "Mini-Rose Red"
+        },
+        {
+          "nama": "Mini-Light Purple",
+          "warna": "Mini-Light Purple"
+        },
+        {
+          "nama": "Light Blue-15.6 inch",
+          "warna": "Light Blue-15.6 inch"
+        },
+        {
+          "nama": "Burnt Brown Ash-15.6",
+          "warna": "Burnt Brown Ash-15.6"
+        },
+        {
+          "nama": "Mini-Deep Red",
+          "warna": "Mini-Deep Red"
+        },
+        {
+          "nama": "Black-Mini(Pain Pack",
+          "warna": "Black-Mini(Pain Pack"
+        },
+        {
+          "nama": "Pink-Mini(Pain Pack)",
+          "warna": "Pink-Mini(Pain Pack)"
+        },
+        {
+          "nama": "Brown(fit 14\")-M",
+          "warna": "Brown(fit 14\")-M"
+        }
+      ],
+      "ukuran": [
+        "Mini 21x11x29",
+        "30x20x44"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1128841980%2F26507495399?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5qAtQbbMPq"
+    },
+    {
+      "slug": "chibao-tas-ransel-backpack-anti-air-lily-7166",
+      "nama": "CHIBAO Tas Ransel Backpack Anti Air Lily 7166",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/chibao-tas-ransel-backpack-anti-air-lily-7166.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/chibao-tas-ransel-backpack-anti-air-lily-7166.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4qIPEzmnSI"
+      ],
+      "harga_dari": "Rp150.000 - Rp175.000",
+      "price_status": "harga terlihat Rp150.000 - Rp175.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Tas Wanita",
+      "toko": "chibaoofficialstore",
+      "nama_halaman_produk": "CHIBAO - Tas Ransel / Backpack Anti Air #Lily 7166#Motif Wanita",
+      "deskripsi": "Tas ransel backpack anti air CHIBAO Lily 7166 motif wanita 22 varian warna.",
+      "tags": [
+        "tas ransel wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/chibao-tas-ransel-backpack-anti-air-lily-7166/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/chibao-tas-ransel-backpack-anti-air-lily-7166/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/chibao-tas-ransel-backpack-anti-air-lily-7166.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/chibao-tas-ransel-backpack-anti-air-lily-7166.jpg",
+      "link": "https://s.shopee.co.id/4qIPEzmnSI",
+      "tautan_afiliat": "https://s.shopee.co.id/4qIPEzmnSI",
+      "harga": "Rp150.000 - Rp175.000",
+      "price_text": "Rp150.000 - Rp175.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Maroon",
+          "warna": "Maroon"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink"
+        },
+        {
+          "nama": "Khaki",
+          "warna": "Khaki"
+        },
+        {
+          "nama": "Kuning",
+          "warna": "Kuning"
+        },
+        {
+          "nama": "Army",
+          "warna": "Army"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy"
+        },
+        {
+          "nama": "Gajah",
+          "warna": "Gajah"
+        },
+        {
+          "nama": "Daun",
+          "warna": "Daun"
+        },
+        {
+          "nama": "Dayak",
+          "warna": "Dayak"
+        },
+        {
+          "nama": "Zig-zag",
+          "warna": "Zig-zag"
+        },
+        {
+          "nama": "Boneka",
+          "warna": "Boneka"
+        },
+        {
+          "nama": "7166 Hitam",
+          "warna": "7166 Hitam"
+        },
+        {
+          "nama": "1974 Cordura Hitam",
+          "warna": "1974 Cordura Hitam"
+        },
+        {
+          "nama": "1974 Cordura Abu tua",
+          "warna": "1974 Cordura Abu tua"
+        },
+        {
+          "nama": "1974 Cordura Abumuda",
+          "warna": "1974 Cordura Abumuda"
+        },
+        {
+          "nama": "1974 Cordura Pink",
+          "warna": "1974 Cordura Pink"
+        },
+        {
+          "nama": "1974 Cordura Lilac",
+          "warna": "1974 Cordura Lilac"
+        },
+        {
+          "nama": "1974 Cordura Mint",
+          "warna": "1974 Cordura Mint"
+        },
+        {
+          "nama": "1974 Cordura Biru",
+          "warna": "1974 Cordura Biru"
+        },
+        {
+          "nama": "1974 Cordura Mustard",
+          "warna": "1974 Cordura Mustard"
+        },
+        {
+          "nama": "1974 Cordura Khaki",
+          "warna": "1974 Cordura Khaki"
+        }
+      ],
+      "ukuran": [
+        "All Size 29x17x34 cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F65655646%2F19095381404?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4qIPEzmnSI"
+    }
+  ]
+}

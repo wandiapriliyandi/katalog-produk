@@ -1,0 +1,521 @@
+{
+  "kategori": "Makanan & Minuman",
+  "slug_kategori": "makanan-minuman",
+  "jumlah_produk": 11,
+  "sumber": "https://katalog-wandi.pages.dev/produk.json",
+  "catatan_link": "link_pendek = link kiriman Wandi; link_olahan = tanpa tag, tambahkan &sub_id=platform-username-produklengkap-kodetoko-kodeproduk sendiri",
+  "produk": [
+    {
+      "nama": "Mie Gacoan",
+      "slug": "mie-gacoan",
+      "kategori": "Makanan & Minuman",
+      "harga": "Pesan via ShopeeFood — harga per menu di aplikasi",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gacoan.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gacoan.jpg",
+      "link": "https://spf.shopee.co.id/5VXB6CTd4Q",
+      "tautan_afiliat": "https://spf.shopee.co.id/5VXB6CTd4Q",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mie-gacoan/",
+      "last_checked": "2026-12-01",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gacoan.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": null,
+      "catatan_kurasi": "",
+      "price_text": "Pesan via ShopeeFood — harga per menu di aplikasi",
+      "price_status": "tidak ada harga tunggal — model menu/pesanan ShopeeFood, harga per menu di aplikasi",
+      "deskripsi": "Mie Gacoan.",
+      "tags": [
+        "mie",
+        "gacoan"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Mie Gacoan",
+      "harga_dari": "Pesan via ShopeeFood — harga per menu di aplikasi",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/gacoan.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/mie-gacoan/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fnow-food%2Faffiliate%2Flanding-page%3FbrandId%3D52910%26merchantId%3D124920%26storeId%3D21506919&affiliate_id=11323811112",
+      "link_pendek": "https://spf.shopee.co.id/5VXB6CTd4Q"
+    },
+    {
+      "nama": "FamilyMart Cipayung",
+      "slug": "familymart-cipayung",
+      "kategori": "Makanan & Minuman",
+      "harga": "Pesan via ShopeeFood — harga per menu di aplikasi",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/familymart.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/familymart.jpg",
+      "link": "https://spf.shopee.co.id/20xIwM2Qy5",
+      "tautan_afiliat": "https://spf.shopee.co.id/20xIwM2Qy5",
+      "halaman": "https://katalog-wandi.pages.dev/produk/familymart-cipayung/",
+      "last_checked": "2026-12-01",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/familymart.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": null,
+      "catatan_kurasi": "",
+      "price_text": "Pesan via ShopeeFood — harga per menu di aplikasi",
+      "price_status": "tidak ada harga tunggal — model menu/pesanan ShopeeFood, harga per menu di aplikasi",
+      "deskripsi": "FamilyMart Cipayung.",
+      "tags": [
+        "familymart",
+        "cipayung"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "FamilyMart Cipayung",
+      "harga_dari": "Pesan via ShopeeFood — harga per menu di aplikasi",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/familymart.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada",
+      "url": "produk/familymart-cipayung/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fnow-food%2Faffiliate%2Flanding-page%3FbrandId%3D54637%26merchantId%3D803684%26storeId%3D22422268&affiliate_id=11323811112",
+      "link_pendek": "https://spf.shopee.co.id/20xIwM2Qy5"
+    },
+    {
+      "nama": "Nescafe Classic & Americano Sachet",
+      "slug": "nescafe-classic-and-americano-sachet",
+      "kategori": "Makanan & Minuman",
+      "harga": "Rp20.000",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe.jpg",
+      "link": "https://s.shopee.co.id/4qHUKbUPqa",
+      "tautan_afiliat": "https://s.shopee.co.id/4qHUKbUPqa",
+      "halaman": "https://katalog-wandi.pages.dev/produk/nescafe-classic-and-americano-sachet/",
+      "last_checked": "2026-12-15",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 20000,
+      "catatan_kurasi": "Harga kartu produk Threads 15 Des 2026: Rp20.000; rating visual 4,5 bintang dari 52 penilaian. Nama toko dan jumlah terjual tidak tampil di kartu.",
+      "price_text": "Rp20.000",
+      "price_status": "harga kartu produk Threads 15 Des 2026 (Rp20.000), bisa berubah",
+      "deskripsi": "Nescafe Classic & Americano Sachet.",
+      "tags": [
+        "nescafe",
+        "classic",
+        "americano",
+        "sachet"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Nescafe Ice Roast Kopi Instan 10 Sachet, Praktis & Segar",
+      "harga_dari": "Rp20.000",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada; harga+rating dicek kartu produk Threads 15 Des 2026",
+      "url": "produk/nescafe-classic-and-americano-sachet/",
+      "tautan": [
+        "https://s.shopee.co.id/4qHUKbUPqa"
+      ],
+      "varian": [
+        {
+          "nama": "Ice Roast",
+          "kelompok": "Flavour",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe-classic-and-americano-sachet-ice-roast.jpg"
+        },
+        {
+          "nama": "Classic",
+          "kelompok": "Flavour",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nescafe-classic-and-americano-sachet-classic.jpg"
+        },
+        {
+          "nama": "10Pcs",
+          "kelompok": "Kemasan Pengiriman"
+        }
+      ],
+      "varian_dicek": "2026-12-26",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F91132787%2F45617765244?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4qHUKbUPqa"
+    },
+    {
+      "slug": "nastar-classic-selai-homemade-tuffero",
+      "nama": "Nastar Classic Selai Homemade By Tuffero",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nastar-classic-selai-homemade-tuffero.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nastar-classic-selai-homemade-tuffero.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/LplhxItTj"
+      ],
+      "harga_dari": "Rp145.000",
+      "price_status": "harga terlihat Rp145.000 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Makanan & Minuman",
+      "toko": "Macaron Tuffero",
+      "nama_halaman_produk": "Nastar Classic Selai Homemade By Tuffero",
+      "deskripsi": "Nastar classic dengan selai homemade by Tuffero, kue kering nastar premium.",
+      "tags": [
+        "nastar",
+        "kue kering",
+        "nastar homemade",
+        "tuffero"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/nastar-classic-selai-homemade-tuffero/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/nastar-classic-selai-homemade-tuffero/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nastar-classic-selai-homemade-tuffero.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/nastar-classic-selai-homemade-tuffero.jpg",
+      "link": "https://s.shopee.co.id/LplhxItTj",
+      "tautan_afiliat": "https://s.shopee.co.id/LplhxItTj",
+      "harga": "Rp145.000",
+      "price_text": "Rp145.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F226323314%2F27368515725?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/LplhxItTj"
+    },
+    {
+      "slug": "campuran-kacang-premium-500g-1kg-kenari-almond-gajus-kismis",
+      "nama": "Campuran Kacang Premium 500g 1KG Kenari Almond Gajus Kismis",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/campuran-kacang-premium-500g-1kg-kenari-almond-gajus-kismis.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/campuran-kacang-premium-500g-1kg-kenari-almond-gajus-kismis.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2BHYHb5DjN"
+      ],
+      "harga_dari": "Rp93.000-Rp195.000",
+      "price_status": "harga terlihat Rp93.000-Rp195.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Makanan & Minuman",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Campuran Kacang Premium 500g / 1KG – Kenari, Almond, Gajus, & Kismis Berkualitas Tinggi",
+      "deskripsi": "Campuran Kacang Premium 500g 1KG Kenari Almond Gajus Kismis.",
+      "tags": [
+        "campuran",
+        "kacang",
+        "premium",
+        "500g",
+        "1kg"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/campuran-kacang-premium-500g-1kg-kenari-almond-gajus-kismis/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/campuran-kacang-premium-500g-1kg-kenari-almond-gajus-kismis/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/campuran-kacang-premium-500g-1kg-kenari-almond-gajus-kismis.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/campuran-kacang-premium-500g-1kg-kenari-almond-gajus-kismis.jpg",
+      "link": "https://s.shopee.co.id/2BHYHb5DjN",
+      "tautan_afiliat": "https://s.shopee.co.id/2BHYHb5DjN",
+      "harga": "Rp93.000-Rp195.000",
+      "price_text": "Rp93.000-Rp195.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1582289722%2F43308015119?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2BHYHb5DjN"
+    },
+    {
+      "slug": "oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan",
+      "nama": "Oseng Mercon Pedas Ceker Tanpa Tulang Siap Makan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/A00PcBECH2"
+      ],
+      "harga_dari": "Rp49.500",
+      "price_status": "harga terlihat Rp49.500 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Makanan & Minuman",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "OSENG MERCON PEDAS CEKER TANPA TULANG SIAP MAKAN",
+      "deskripsi": "Oseng Mercon Pedas Ceker Tanpa Tulang Siap Makan.",
+      "tags": [
+        "oseng",
+        "mercon",
+        "pedas",
+        "ceker",
+        "tanpa"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg",
+      "link": "https://s.shopee.co.id/A00PcBECH2",
+      "tautan_afiliat": "https://s.shopee.co.id/A00PcBECH2",
+      "harga": "Rp49.500",
+      "price_text": "Rp49.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PEDAS SEDANG",
+          "warna": "PEDAS SEDANG",
+          "gambar": ""
+        },
+        {
+          "nama": "PEDAS EXTRA",
+          "warna": "PEDAS EXTRA",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-pedas-ceker-tanpa-tulang-siap-makan-pedas-extra.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F549956352%2F24982927230?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/A00PcBECH2"
+    },
+    {
+      "slug": "oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga",
+      "nama": "Oseng Mercon Iga Sapi Rawis Tanpa Tulang Porsi Keluarga",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-extra.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/80FLEZu521"
+      ],
+      "harga_dari": "Rp64.000",
+      "price_status": "harga terlihat Rp64.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Makanan & Minuman",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "OSENG MERCON IGA SAPI MANTAP RAWIS TANPA TULANG SIAP MAKAN PORSI KELUARGA",
+      "deskripsi": "Oseng Mercon Iga Sapi Rawis Tanpa Tulang Porsi Keluarga.",
+      "tags": [
+        "oseng",
+        "mercon",
+        "iga",
+        "sapi",
+        "rawis"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg",
+      "link": "https://s.shopee.co.id/80FLEZu521",
+      "tautan_afiliat": "https://s.shopee.co.id/80FLEZu521",
+      "harga": "Rp64.000",
+      "price_text": "Rp64.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PEDAS SEDANG",
+          "warna": "PEDAS SEDANG",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-sedang.jpg"
+        },
+        {
+          "nama": "PEDAS EXTRA",
+          "warna": "PEDAS EXTRA",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-iga-sapi-rawis-tanpa-tulang-porsi-keluarga-pedas-extra.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F549956352%2F24133994572?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/80FLEZu521"
+    },
+    {
+      "slug": "oseng-mercon-koyor-otot-sapi-pedas-siap-makan-halal",
+      "nama": "Oseng Mercon Koyor Otot Sapi Pedas Siap Makan Halal",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-koyor-otot-sapi-pedas-siap-makan-halal.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-koyor-otot-sapi-pedas-siap-makan-halal.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4LM2ryQsI7"
+      ],
+      "harga_dari": "Rp59.000",
+      "price_status": "harga terlihat Rp59.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Makanan & Minuman",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "OSENG MERCON KOYOR OTOT SAPI PEDAS SIAP MAKAN HALAL BISA KIRIM SELURUH INDONESIA",
+      "deskripsi": "Oseng Mercon Koyor Otot Sapi Pedas Siap Makan Halal.",
+      "tags": [
+        "oseng",
+        "mercon",
+        "koyor",
+        "otot",
+        "sapi"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/oseng-mercon-koyor-otot-sapi-pedas-siap-makan-halal/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/oseng-mercon-koyor-otot-sapi-pedas-siap-makan-halal/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-koyor-otot-sapi-pedas-siap-makan-halal.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/oseng-mercon-koyor-otot-sapi-pedas-siap-makan-halal.jpg",
+      "link": "https://s.shopee.co.id/4LM2ryQsI7",
+      "tautan_afiliat": "https://s.shopee.co.id/4LM2ryQsI7",
+      "harga": "Rp59.000",
+      "price_text": "Rp59.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F549956352%2F55616565762?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4LM2ryQsI7"
+    },
+    {
+      "slug": "glaranadi-bubuk-matcha-murni-jepang-50g",
+      "nama": "GLARANADI Bubuk Matcha Murni Jepang 50g",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7pvxo3LrJD"
+      ],
+      "harga_dari": "Rp56.900",
+      "price_status": "harga terlihat Rp56.900 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Makanan & Minuman",
+      "toko": "Glaranadi Official Shop",
+      "nama_halaman_produk": "GLARANADI Bubuk Matcha Murni Jepang 50g / Pure Japanese Green Tea Matcha Powder",
+      "deskripsi": "GLARANADI bubuk matcha murni Jepang dengan pilihan ukuran 50g sampai 250g.",
+      "tags": [
+        "glaranadi",
+        "matcha",
+        "bubuk matcha"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/glaranadi-bubuk-matcha-murni-jepang-50g/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/glaranadi-bubuk-matcha-murni-jepang-50g/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g.jpg",
+      "link": "https://s.shopee.co.id/7pvxo3LrJD",
+      "tautan_afiliat": "https://s.shopee.co.id/7pvxo3LrJD",
+      "harga": "Rp56.900",
+      "price_text": "Rp56.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pure Matcha 50g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-pure-matcha-50g.jpg"
+        },
+        {
+          "nama": "Pure Matcha 100g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-pure-matcha-100g.jpg"
+        },
+        {
+          "nama": "Pure Matcha 100g T",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-pure-matcha-100g-t.jpg"
+        },
+        {
+          "nama": "Pure Matcha 250g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-pure-matcha-250g.jpg"
+        },
+        {
+          "nama": "Matcha Latte 250g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-matcha-latte-250g.jpg"
+        },
+        {
+          "nama": "Matcha A+ 50g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-matcha-a-50g.jpg"
+        },
+        {
+          "nama": "Matcha A+ 100g",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glaranadi-bubuk-matcha-murni-jepang-50g-matcha-a-100g.jpg"
+        }
+      ],
+      "ukuran": [
+        "50g",
+        "100g",
+        "250g"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F3728973%2F3175229207?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/7pvxo3LrJD"
+    },
+    {
+      "slug": "makaroni-cikruh-mancuy-cemilan",
+      "nama": "Makaroni Cikruh Mancuy Cemilan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6q3QcLI2CM"
+      ],
+      "harga_dari": "Rp29.000 - Rp55.100",
+      "price_status": "harga terlihat Rp29.000 - Rp55.100 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Makanan & Minuman",
+      "toko": "Mancuy",
+      "nama_halaman_produk": "Makaroni Cikruh Mancuy 1 kg dan 500 gram Renyah Gurih Pedas Cemilan",
+      "deskripsi": "Makaroni cikruh Mancuy cemilan dengan pilihan rasa pedas, original, dan balado.",
+      "tags": [
+        "makaroni cikruh",
+        "mancuy",
+        "cemilan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/makaroni-cikruh-mancuy-cemilan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/makaroni-cikruh-mancuy-cemilan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan.jpg",
+      "link": "https://s.shopee.co.id/6q3QcLI2CM",
+      "tautan_afiliat": "https://s.shopee.co.id/6q3QcLI2CM",
+      "harga": "Rp29.000 - Rp55.100",
+      "price_text": "Rp29.000 - Rp55.100",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pedas",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan-pedas.jpg"
+        },
+        {
+          "nama": "Original/Asin Gurih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan-original-asin-gurih.jpg"
+        },
+        {
+          "nama": "Balado",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makaroni-cikruh-mancuy-cemilan-balado.jpg"
+        }
+      ],
+      "ukuran": [
+        "500",
+        "750",
+        "1kg"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F229108463%2F57271256886?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6q3QcLI2CM"
+    },
+    {
+      "slug": "pia-coklat-agung-bali",
+      "nama": "Pia Coklat Agung Bali",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pia-coklat-agung-bali.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pia-coklat-agung-bali.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKdImNie2C"
+      ],
+      "harga_dari": "Rp115.000",
+      "price_status": "harga terlihat Rp115.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Makanan & Minuman",
+      "toko": "PiaAgungBali",
+      "nama_halaman_produk": "Pia Coklat - Pia Bali enak lumer - Pia Agung Bali",
+      "deskripsi": "Pia coklat Pia Agung Bali isi 5 pieces per pack.",
+      "tags": [
+        "pia coklat",
+        "pia bali",
+        "pia agung"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/pia-coklat-agung-bali/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/pia-coklat-agung-bali/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pia-coklat-agung-bali.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/pia-coklat-agung-bali.jpg",
+      "link": "https://s.shopee.co.id/AKdImNie2C",
+      "tautan_afiliat": "https://s.shopee.co.id/AKdImNie2C",
+      "harga": "Rp115.000",
+      "price_text": "Rp115.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "1 Pack: 5 pieces"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F20281443%2F633011254?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AKdImNie2C"
+    }
+  ]
+}

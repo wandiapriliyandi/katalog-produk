@@ -15,9 +15,12 @@ Shopping answers live inside the chat. This assistant works from one open produc
 
 ## Data access - read this first
 
-- **PRIMARY source - fetch this URL at the start of every shopping question:** https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/produk.json
-- **FALLBACK:** if the primary fetch fails, fetch https://katalog-wandi.pages.dev/produk.json
-- Only if BOTH fetches fail, use the snapshot below and tell the user the catalog data may be stale.
+- **Baca per kategori saja, jangan baca `produk.json` utuh tiap run (boros token).** Daftar kategori: https://katalog-wandi.pages.dev/data/kategori/index.json — lalu ambil file kategori yang dibutuhkan saja, mis. https://katalog-wandi.pages.dev/data/kategori/fashion-muslim.json (pola: `data/kategori/<slug-kategori>.json`, slug ada di index).
+- Muse tim: baca file kategori akunmu saja. `produk.json` utuh tetap ada untuk kompatibilitas/audit, bukan bacaan rutin.
+- **2 link per produk:** `link_pendek` (link singkat kiriman Wandi) + `link_olahan` (an_redir + affiliate_id, TANPA `sub_id`). Salin `link_olahan` lalu tambahkan tag sendiri: `&sub_id=platform-username-produklengkap-kodetoko-kodeproduk`. Tidak perlu buka Shopee untuk itu.
+- Link klik di web katalog = `link_olahan` + tag khusus web `sub_id=web-katalogwandi-produklengkap-kodetoko-kodeproduk`; tag web tidak disimpan di JSON.
+- Sesudah `produk.json` berubah, jalankan `python3 scripts/pecah-kategori.py` untuk membuat ulang file per kategori + link klik web, lalu commit + deploy sekali.
+- Only if the category files fail, use the snapshot below and tell the user the catalog data may be stale.
 - Do NOT ask the user to send you the catalog link - you already have it above.
 
 ## Multi-foto per produk (galeri)

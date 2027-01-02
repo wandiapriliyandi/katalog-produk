@@ -1,0 +1,1697 @@
+{
+  "kategori": "Jam Tangan",
+  "slug_kategori": "jam-tangan",
+  "jumlah_produk": 22,
+  "sumber": "https://katalog-wandi.pages.dev/produk.json",
+  "catatan_link": "link_pendek = link kiriman Wandi; link_olahan = tanpa tag, tambahkan &sub_id=platform-username-produklengkap-kodetoko-kodeproduk sendiri",
+  "produk": [
+    {
+      "slug": "omj-g037-jam-tangan-serut-wanita",
+      "nama": "OMJ G037 Jam Tangan Serut Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omj-g037-jam-tangan-serut-wanita-perak-kotak.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omj-g037-jam-tangan-serut-wanita-perak-kotak.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omj-g037-jam-tangan-serut-wanita-emas-mawar-kotak.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/115bmCgF6e",
+        "https://s.shopee.co.id/8fV2ukmuCE"
+      ],
+      "harga_dari": "Rp283.101",
+      "price_status": "harga terlihat Rp283.101 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "OMJ G037 Jam Tangan Serut Wanita Berlian Rose Gold Gelang Strap Dapat Disesuaikan Sendiri Korea Trend",
+      "deskripsi": "OMJ G037 Jam Tangan Serut Wanita.",
+      "tags": [
+        "omj",
+        "g037",
+        "jam",
+        "tangan",
+        "serut"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/omj-g037-jam-tangan-serut-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/omj-g037-jam-tangan-serut-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omj-g037-jam-tangan-serut-wanita-perak-kotak.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omj-g037-jam-tangan-serut-wanita-perak-kotak.jpg",
+      "link": "https://s.shopee.co.id/115bmCgF6e",
+      "tautan_afiliat": "https://s.shopee.co.id/115bmCgF6e",
+      "harga": "Rp283.101",
+      "price_text": "Rp283.101",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Perak+kotak",
+          "warna": "Perak+kotak",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omj-g037-jam-tangan-serut-wanita-perak-kotak.jpg"
+        },
+        {
+          "nama": "Emas mawar+kotak",
+          "warna": "Emas mawar+kotak",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omj-g037-jam-tangan-serut-wanita-emas-mawar-kotak.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F817194357%2F22355893274?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/115bmCgF6e"
+    },
+    {
+      "slug": "dgc-10577-jam-tangan-wanita",
+      "nama": "DGC 10577 Jam Tangan Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-ungu.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-ungu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-biru.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-pink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w344-putih-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w344-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w163-putih-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w163-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w163-biru.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w587-rose-gold.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w587-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w587-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-pink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-biru.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-ungu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-abu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w720-abu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w720-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w720-pink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w720-ungu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w538-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w538-putih.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ph0IaIB8j"
+      ],
+      "harga_dari": "Rp30.900",
+      "price_status": "harga terlihat Rp30.900 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "DGC 10577 Jam Tangan Wanita Analog Quartz Casual Fashion Strap Rantai Stainless Steel Jam Tangan Kecil Persegi",
+      "deskripsi": "DGC 10577 Jam Tangan Wanita. Harga coret Rp80.000.",
+      "tags": [
+        "dgc",
+        "10577",
+        "jam",
+        "tangan",
+        "wanita"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/dgc-10577-jam-tangan-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dgc-10577-jam-tangan-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-ungu.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-ungu.jpg",
+      "link": "https://s.shopee.co.id/9ph0IaIB8j",
+      "tautan_afiliat": "https://s.shopee.co.id/9ph0IaIB8j",
+      "harga": "Rp30.900",
+      "price_text": "Rp30.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Ungu",
+          "warna": "Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-ungu.jpg"
+        },
+        {
+          "nama": "Biru",
+          "warna": "Biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-biru.jpg"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-putih.jpg"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-pink.jpg"
+        },
+        {
+          "nama": "W344-Putih hitam",
+          "warna": "W344-Putih hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w344-putih-hitam.jpg"
+        },
+        {
+          "nama": "W344-Putih",
+          "warna": "W344-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w344-putih.jpg"
+        },
+        {
+          "nama": "W163-Putih hitam",
+          "warna": "W163-Putih hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w163-putih-hitam.jpg"
+        },
+        {
+          "nama": "W163-Putih",
+          "warna": "W163-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w163-putih.jpg"
+        },
+        {
+          "nama": "W163-Biru",
+          "warna": "W163-Biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w163-biru.jpg"
+        },
+        {
+          "nama": "W587-Rose Gold",
+          "warna": "W587-Rose Gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w587-rose-gold.jpg"
+        },
+        {
+          "nama": "W587-Putih",
+          "warna": "W587-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w587-putih.jpg"
+        },
+        {
+          "nama": "W587-Hitam",
+          "warna": "W587-Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w587-hitam.jpg"
+        },
+        {
+          "nama": "W622-Putih",
+          "warna": "W622-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-putih.jpg"
+        },
+        {
+          "nama": "W622-Pink",
+          "warna": "W622-Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-pink.jpg"
+        },
+        {
+          "nama": "W622-Biru",
+          "warna": "W622-Biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-biru.jpg"
+        },
+        {
+          "nama": "W622-Ungu",
+          "warna": "W622-Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-ungu.jpg"
+        },
+        {
+          "nama": "W622-Abu",
+          "warna": "W622-Abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w622-abu.jpg"
+        },
+        {
+          "nama": "W720-Abu",
+          "warna": "W720-Abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w720-abu.jpg"
+        },
+        {
+          "nama": "W720-Putih",
+          "warna": "W720-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w720-putih.jpg"
+        },
+        {
+          "nama": "W720-Pink",
+          "warna": "W720-Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w720-pink.jpg"
+        },
+        {
+          "nama": "W720-Ungu",
+          "warna": "W720-Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w720-ungu.jpg"
+        },
+        {
+          "nama": "W538-Hitam",
+          "warna": "W538-Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w538-hitam.jpg"
+        },
+        {
+          "nama": "W538-Putih",
+          "warna": "W538-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-10577-jam-tangan-wanita-w538-putih.jpg"
+        }
+      ],
+      "harga_coret": "Rp80.000",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1206992059%2F51452214015?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9ph0IaIB8j"
+    },
+    {
+      "slug": "dgc-w703-jam-tangan-wanita",
+      "nama": "DGC W703 Jam Tangan Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-putih.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-putih-abu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-putih-pink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-ungu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-hijau.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w253-rose-gold.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w253-perak.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w253-emas.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w253-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w715-putih-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w715-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-pink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-abu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-ungu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-pink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-biru.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-abu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-maroon.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9fNa6HwCjR"
+      ],
+      "harga_dari": "Rp28.900",
+      "price_status": "harga terlihat Rp28.900 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "DGC W703 Jam Tangan Wanita Analog Elegan Fashion Korea Casual Analog Trendy dgc jam tangan wanita",
+      "deskripsi": "DGC W703 Jam Tangan Wanita. Harga coret Rp100.000.",
+      "tags": [
+        "dgc",
+        "w703",
+        "jam",
+        "tangan",
+        "wanita"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/dgc-w703-jam-tangan-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dgc-w703-jam-tangan-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-putih.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-putih.jpg",
+      "link": "https://s.shopee.co.id/9fNa6HwCjR",
+      "tautan_afiliat": "https://s.shopee.co.id/9fNa6HwCjR",
+      "harga": "Rp28.900",
+      "price_text": "Rp28.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-putih.jpg"
+        },
+        {
+          "nama": "Putih abu",
+          "warna": "Putih abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-putih-abu.jpg"
+        },
+        {
+          "nama": "Putih pink",
+          "warna": "Putih pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-putih-pink.jpg"
+        },
+        {
+          "nama": "W701-Putih",
+          "warna": "W701-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih.jpg"
+        },
+        {
+          "nama": "W701-Putih Ungu",
+          "warna": "W701-Putih Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-ungu.jpg"
+        },
+        {
+          "nama": "W701-Putih hijau",
+          "warna": "W701-Putih hijau",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-hijau.jpg"
+        },
+        {
+          "nama": "W253-Rose gold",
+          "warna": "W253-Rose gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w253-rose-gold.jpg"
+        },
+        {
+          "nama": "W253-Perak",
+          "warna": "W253-Perak",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w253-perak.jpg"
+        },
+        {
+          "nama": "W253-Emas",
+          "warna": "W253-Emas",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w253-emas.jpg"
+        },
+        {
+          "nama": "W253-Hitam",
+          "warna": "W253-Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w253-hitam.jpg"
+        },
+        {
+          "nama": "W715-Putih hitam",
+          "warna": "W715-Putih hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w715-putih-hitam.jpg"
+        },
+        {
+          "nama": "W715-Putih",
+          "warna": "W715-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w715-putih.jpg"
+        },
+        {
+          "nama": "W532-Putih",
+          "warna": "W532-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih.jpg"
+        },
+        {
+          "nama": "W701-Putih Pink",
+          "warna": "W701-Putih Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-pink.jpg"
+        },
+        {
+          "nama": "W532-Putih Abu",
+          "warna": "W532-Putih Abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-abu.jpg"
+        },
+        {
+          "nama": "W532-Putih Ungu",
+          "warna": "W532-Putih Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-ungu.jpg"
+        },
+        {
+          "nama": "W532-Putih pink",
+          "warna": "W532-Putih pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-pink.jpg"
+        },
+        {
+          "nama": "W532-Putih biru",
+          "warna": "W532-Putih biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-biru.jpg"
+        },
+        {
+          "nama": "W532-Putih hitam",
+          "warna": "W532-Putih hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w532-putih-hitam.jpg"
+        },
+        {
+          "nama": "W701-Putih abu",
+          "warna": "W701-Putih abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-abu.jpg"
+        },
+        {
+          "nama": "W701-Putih maroon",
+          "warna": "W701-Putih maroon",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-w703-jam-tangan-wanita-w701-putih-maroon.jpg"
+        }
+      ],
+      "harga_coret": "Rp100.000",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1206992059%2F40532949642?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9fNa6HwCjR"
+    },
+    {
+      "slug": "umah-jam-tangan-digital-led-unisex",
+      "nama": "UMAH Jam Tangan Digital LED Unisex",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-merah.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-merah.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-oranye.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-biru-tua.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-hijau-tua.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-abu-abu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-pink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-putih.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3BA6MLtBUv"
+      ],
+      "harga_dari": "Rp13.900",
+      "price_status": "harga terlihat Rp13.900 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "UMAH Jam Tangan Digital LED Unisex Fashion Sport Casual Jam Elektronik Siswa Pria Wanita",
+      "deskripsi": "UMAH Jam Tangan Digital LED Unisex.",
+      "tags": [
+        "umah",
+        "jam",
+        "tangan",
+        "digital",
+        "led"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/umah-jam-tangan-digital-led-unisex/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/umah-jam-tangan-digital-led-unisex/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-merah.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-merah.jpg",
+      "link": "https://s.shopee.co.id/3BA6MLtBUv",
+      "tautan_afiliat": "https://s.shopee.co.id/3BA6MLtBUv",
+      "harga": "Rp13.900",
+      "price_text": "Rp13.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Merah",
+          "warna": "Merah",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-merah.jpg"
+        },
+        {
+          "nama": "Oranye",
+          "warna": "Oranye",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-oranye.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-hitam.jpg"
+        },
+        {
+          "nama": "Biru Tua",
+          "warna": "Biru Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-biru-tua.jpg"
+        },
+        {
+          "nama": "Hijau Tua",
+          "warna": "Hijau Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-hijau-tua.jpg"
+        },
+        {
+          "nama": "Abu-abu",
+          "warna": "Abu-abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-abu-abu.jpg"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-pink.jpg"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/umah-jam-tangan-digital-led-unisex-putih.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1839209882%2F41931881633?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3BA6MLtBUv"
+    },
+    {
+      "slug": "curren-8395-jam-tangan-pria",
+      "nama": "CURREN 8395 Jam Tangan Pria",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-silver-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-silver-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-hitam-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-hitam-hijau.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-biru-rosegold.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-hitam-gold.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4fyu98903p"
+      ],
+      "harga_dari": "Rp346.595–Rp364.105",
+      "price_status": "harga terlihat Rp346.595–Rp364.105 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "CURREN 8395 Jam Tangan Pria Analog Stainless Steel Chronograph Aktif Luminous Hand CURRENOS",
+      "deskripsi": "CURREN 8395 Jam Tangan Pria. Harga coret Rp792.000–Rp834.000.",
+      "tags": [
+        "curren",
+        "8395",
+        "jam",
+        "tangan",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/curren-8395-jam-tangan-pria/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/curren-8395-jam-tangan-pria/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-silver-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-silver-hitam.jpg",
+      "link": "https://s.shopee.co.id/4fyu98903p",
+      "tautan_afiliat": "https://s.shopee.co.id/4fyu98903p",
+      "harga": "Rp346.595–Rp364.105",
+      "price_text": "Rp346.595–Rp364.105",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Silver Hitam",
+          "warna": "Silver Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-silver-hitam.jpg"
+        },
+        {
+          "nama": "Hitam Hitam",
+          "warna": "Hitam Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-hitam-hitam.jpg"
+        },
+        {
+          "nama": "Hitam Hijau",
+          "warna": "Hitam Hijau",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-hitam-hijau.jpg"
+        },
+        {
+          "nama": "Biru Rosegold",
+          "warna": "Biru Rosegold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-biru-rosegold.jpg"
+        },
+        {
+          "nama": "Hitam Gold",
+          "warna": "Hitam Gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8395-jam-tangan-pria-hitam-gold.jpg"
+        }
+      ],
+      "harga_coret": "Rp792.000–Rp834.000",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F61445754%2F11134504810?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4fyu98903p"
+    },
+    {
+      "slug": "smael-8109-jam-tangan-elektronik-pria",
+      "nama": "SMAEL 8109 Jam Tangan Elektronik Pria",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-emas-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-emas-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-kuning.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-hijau-tua.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-jauh-di-dalam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-biru-muda.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6q3OjGy1DA"
+      ],
+      "harga_dari": "Rp174.100",
+      "price_status": "harga terlihat Rp174.100 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "SMAEL 8109 Jam Tangan Elektronik Olahraga untuk Pria, Multifungsi, Tahan Air, dan Pencahayaan Malam",
+      "deskripsi": "SMAEL 8109 Jam Tangan Elektronik Pria. Paket jam tangan+kotak. Harga coret Rp357.733.",
+      "tags": [
+        "smael",
+        "8109",
+        "jam",
+        "tangan",
+        "elektronik"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/smael-8109-jam-tangan-elektronik-pria/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/smael-8109-jam-tangan-elektronik-pria/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-emas-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-emas-hitam.jpg",
+      "link": "https://s.shopee.co.id/6q3OjGy1DA",
+      "tautan_afiliat": "https://s.shopee.co.id/6q3OjGy1DA",
+      "harga": "Rp174.100",
+      "price_text": "Rp174.100",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Emas hitam",
+          "warna": "Emas hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-emas-hitam.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-hitam.jpg"
+        },
+        {
+          "nama": "Kuning",
+          "warna": "Kuning",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-kuning.jpg"
+        },
+        {
+          "nama": "Hijau Tua",
+          "warna": "Hijau Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-hijau-tua.jpg"
+        },
+        {
+          "nama": "Jauh di dalam",
+          "warna": "Jauh di dalam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-jauh-di-dalam.jpg"
+        },
+        {
+          "nama": "Biru Muda",
+          "warna": "Biru Muda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/smael-8109-jam-tangan-elektronik-pria-biru-muda.jpg"
+        }
+      ],
+      "harga_coret": "Rp357.733",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1280720675%2F29069170537?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6q3OjGy1DA"
+    },
+    {
+      "slug": "sanda-739-jam-tangan-pria",
+      "nama": "SANDA 739 Jam Tangan Pria",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-biru.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-green-army.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-silver.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-gold.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5frRL9sVcD"
+      ],
+      "harga_dari": "Rp178.190",
+      "price_status": "harga terlihat Rp178.190 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "SANDA 739 Jam Tangan Pria Digital Analog Tali Rubber Chronograph Anti Air CURRENOS",
+      "deskripsi": "SANDA 739 Jam Tangan Pria. Harga coret Rp413.000.",
+      "tags": [
+        "sanda",
+        "739",
+        "jam",
+        "tangan",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/sanda-739-jam-tangan-pria/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sanda-739-jam-tangan-pria/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-hitam.jpg",
+      "link": "https://s.shopee.co.id/5frRL9sVcD",
+      "tautan_afiliat": "https://s.shopee.co.id/5frRL9sVcD",
+      "harga": "Rp178.190",
+      "price_text": "Rp178.190",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam Hitam",
+          "warna": "Hitam Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-hitam.jpg"
+        },
+        {
+          "nama": "Hitam Biru",
+          "warna": "Hitam Biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-biru.jpg"
+        },
+        {
+          "nama": "Green Army",
+          "warna": "Green Army",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-green-army.jpg"
+        },
+        {
+          "nama": "Hitam Silver",
+          "warna": "Hitam Silver",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-silver.jpg"
+        },
+        {
+          "nama": "Hitam Gold",
+          "warna": "Hitam Gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sanda-739-jam-tangan-pria-hitam-gold.jpg"
+        }
+      ],
+      "harga_coret": "Rp413.000",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F61445754%2F3694444141?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5frRL9sVcD"
+    },
+    {
+      "slug": "philippe-ricci-jam-tangan-pria-7553",
+      "nama": "PhiLipe Ricci Jam Tangan Pria 7553",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philippe-ricci-jam-tangan-pria-7553-army.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philippe-ricci-jam-tangan-pria-7553-army.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philippe-ricci-jam-tangan-pria-7553-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philippe-ricci-jam-tangan-pria-7553-navy.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2VuPZLqtOC"
+      ],
+      "harga_dari": "Rp114.300",
+      "price_status": "harga terlihat Rp114.300 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "PhiLipe Ricci Jam Tangan Pria Karet Hitam Simple Terbaru Ori Tipis Keren 7553 Men Watches Free Box",
+      "deskripsi": "PhiLipe Ricci Jam Tangan Pria 7553.",
+      "tags": [
+        "philipe",
+        "ricci",
+        "jam",
+        "tangan",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/philippe-ricci-jam-tangan-pria-7553/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/philippe-ricci-jam-tangan-pria-7553/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philippe-ricci-jam-tangan-pria-7553-army.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philippe-ricci-jam-tangan-pria-7553-army.jpg",
+      "link": "https://s.shopee.co.id/2VuPZLqtOC",
+      "tautan_afiliat": "https://s.shopee.co.id/2VuPZLqtOC",
+      "harga": "Rp114.300",
+      "price_text": "Rp114.300",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Army",
+          "warna": "Army",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philippe-ricci-jam-tangan-pria-7553-army.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philippe-ricci-jam-tangan-pria-7553-hitam.jpg"
+        },
+        {
+          "nama": "Navy",
+          "warna": "Navy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philippe-ricci-jam-tangan-pria-7553-navy.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F80451242%2F29514959388?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2VuPZLqtOC"
+    },
+    {
+      "slug": "zedi-jam-tangan-wanita",
+      "nama": "ZEDI Jam Tangan Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zedi-jam-tangan-wanita-utama.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zedi-jam-tangan-wanita-utama.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4qIKLeHcTB"
+      ],
+      "harga_dari": "Rp158.000",
+      "price_status": "harga terlihat Rp158.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "ZEDI Jam Tangan Wanita Jam Tangan Wanita Original Korea Mode Display Kuarsa Santai Jam Tangan Cewek",
+      "deskripsi": "ZEDI Jam Tangan Wanita. Harga coret Rp399.999.",
+      "tags": [
+        "zedi",
+        "jam",
+        "tangan",
+        "wanita"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/zedi-jam-tangan-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/zedi-jam-tangan-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zedi-jam-tangan-wanita-utama.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zedi-jam-tangan-wanita-utama.jpg",
+      "link": "https://s.shopee.co.id/4qIKLeHcTB",
+      "tautan_afiliat": "https://s.shopee.co.id/4qIKLeHcTB",
+      "harga": "Rp158.000",
+      "price_text": "Rp158.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1685927124%2F56704420518?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4qIKLeHcTB"
+    },
+    {
+      "slug": "biden-jam-tangan-pria-digital-analog",
+      "nama": "BIDEN Jam Tangan Pria Digital & Analog",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-black.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-black.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-brown.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-black-1.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-brown-1.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1qeim8tIjH"
+      ],
+      "harga_dari": "Rp223.999",
+      "price_status": "harga terlihat Rp223.999 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "BIDEN Jam Tangan Pria Anti Air Digital & Analog Olahraga Tali Kulit Minggu/Tanggal/Waktu Ganda Dial Jam Tangan Cowok Original",
+      "deskripsi": "BIDEN Jam Tangan Pria Digital & Analog.",
+      "tags": [
+        "biden",
+        "jam",
+        "tangan",
+        "pria",
+        "digital"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/biden-jam-tangan-pria-digital-analog/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/biden-jam-tangan-pria-digital-analog/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-black.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-black.jpg",
+      "link": "https://s.shopee.co.id/1qeim8tIjH",
+      "tautan_afiliat": "https://s.shopee.co.id/1qeim8tIjH",
+      "harga": "Rp223.999",
+      "price_text": "Rp223.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Black",
+          "warna": "Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-black.jpg"
+        },
+        {
+          "nama": "Brown",
+          "warna": "Brown",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-brown.jpg"
+        },
+        {
+          "nama": "Black-1",
+          "warna": "Black-1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-black-1.jpg"
+        },
+        {
+          "nama": "Brown-1",
+          "warna": "Brown-1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-analog-brown-1.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F91442354%2F12055756758?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1qeim8tIjH"
+    },
+    {
+      "slug": "biden-jam-tangan-wanita-anti-air",
+      "nama": "BIDEN Jam Tangan Wanita Anti Air",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-wanita-anti-air-brown-1.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-wanita-anti-air-brown-1.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5VY18tRX6z"
+      ],
+      "harga_dari": "Rp149.999",
+      "price_status": "harga terlihat Rp149.999 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "BIDEN Jam Tangan Wanita Anti Air Korea Elegan Kuarsa Klasik Kalender Wanita Original Tali Kulit Jam Tangan Cewek",
+      "deskripsi": "BIDEN Jam Tangan Wanita Anti Air. Harga coret Rp488.000.",
+      "tags": [
+        "biden",
+        "jam",
+        "tangan",
+        "wanita",
+        "anti"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/biden-jam-tangan-wanita-anti-air/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/biden-jam-tangan-wanita-anti-air/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-wanita-anti-air-brown-1.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-wanita-anti-air-brown-1.jpg",
+      "link": "https://s.shopee.co.id/5VY18tRX6z",
+      "tautan_afiliat": "https://s.shopee.co.id/5VY18tRX6z",
+      "harga": "Rp149.999",
+      "price_text": "Rp149.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Brown",
+          "warna": "Brown",
+          "gambar": ""
+        },
+        {
+          "nama": "Brown-1",
+          "warna": "Brown-1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-wanita-anti-air-brown-1.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F91442354%2F23675792884?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5VY18tRX6z"
+    },
+    {
+      "slug": "rebirth-jam-tangan-wanita-berlian",
+      "nama": "REBIRTH Jam Tangan Wanita Berlian",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rebirth-jam-tangan-wanita-berlian-rosewhite.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rebirth-jam-tangan-wanita-berlian-rosewhite.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rebirth-jam-tangan-wanita-berlian-silverpink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rebirth-jam-tangan-wanita-berlian-goldblue.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AAJqhTvc9N"
+      ],
+      "harga_dari": "Rp143.999",
+      "price_status": "harga terlihat Rp143.999 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "REBIRTH Jam Tangan Wanita Anti Air Berlian Jam Gelang Korea Elegan Jam Tangan Cewek",
+      "deskripsi": "REBIRTH Jam Tangan Wanita Berlian.",
+      "tags": [
+        "rebirth",
+        "jam",
+        "tangan",
+        "wanita",
+        "berlian"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/rebirth-jam-tangan-wanita-berlian/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/rebirth-jam-tangan-wanita-berlian/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rebirth-jam-tangan-wanita-berlian-rosewhite.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rebirth-jam-tangan-wanita-berlian-rosewhite.jpg",
+      "link": "https://s.shopee.co.id/AAJqhTvc9N",
+      "tautan_afiliat": "https://s.shopee.co.id/AAJqhTvc9N",
+      "harga": "Rp143.999",
+      "price_text": "Rp143.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "RoseWhite",
+          "warna": "RoseWhite",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rebirth-jam-tangan-wanita-berlian-rosewhite.jpg"
+        },
+        {
+          "nama": "SilverPink",
+          "warna": "SilverPink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rebirth-jam-tangan-wanita-berlian-silverpink.jpg"
+        },
+        {
+          "nama": "GoldBlue",
+          "warna": "GoldBlue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rebirth-jam-tangan-wanita-berlian-goldblue.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F377307473%2F24254887037?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AAJqhTvc9N"
+    },
+    {
+      "slug": "curren-8301-jam-tangan-pria",
+      "nama": "CURREN 8301 Jam Tangan Pria",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8301-jam-tangan-pria-dark-brown-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8301-jam-tangan-pria-dark-brown-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8301-jam-tangan-pria-biru.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/LpuzQOSr3"
+      ],
+      "harga_dari": "Rp189.375",
+      "price_status": "harga terlihat Rp189.375 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "CURREN 8301 Jam Tangan Pria Analog Tali Kulit Chronograph Aktif CURRENOS",
+      "deskripsi": "CURREN 8301 Jam Tangan Pria. Harga coret Rp532.000.",
+      "tags": [
+        "curren",
+        "8301",
+        "jam",
+        "tangan",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/curren-8301-jam-tangan-pria/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/curren-8301-jam-tangan-pria/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8301-jam-tangan-pria-dark-brown-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8301-jam-tangan-pria-dark-brown-hitam.jpg",
+      "link": "https://s.shopee.co.id/LpuzQOSr3",
+      "tautan_afiliat": "https://s.shopee.co.id/LpuzQOSr3",
+      "harga": "Rp189.375",
+      "price_text": "Rp189.375",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Brown Gray",
+          "warna": "Brown Gray",
+          "gambar": ""
+        },
+        {
+          "nama": "Dark-Brown Hitam",
+          "warna": "Dark-Brown Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8301-jam-tangan-pria-dark-brown-hitam.jpg"
+        },
+        {
+          "nama": "Biru",
+          "warna": "Biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8301-jam-tangan-pria-biru.jpg"
+        },
+        {
+          "nama": "Merah",
+          "warna": "Merah",
+          "gambar": ""
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F61445754%2F1427963123?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/LpuzQOSr3"
+    },
+    {
+      "slug": "jam-tangan-wanita-bonia-noble-b10550-1616",
+      "nama": "Jam Tangan Wanita Bonia Noble B10550-1616",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jam-tangan-wanita-bonia-noble-b10550-1616-utama.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jam-tangan-wanita-bonia-noble-b10550-1616-utama.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/50bkY1axJJ"
+      ],
+      "harga_dari": "Rp2.553.921",
+      "price_status": "harga terlihat Rp2.553.921 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Jam Tangan Wanita Bonia Noble 36mm White Monogram Dial Stainless Steel Strap Analog B10550-1616 Original",
+      "deskripsi": "Jam Tangan Wanita Bonia Noble B10550-1616. Harga coret Rp3.255.000.",
+      "tags": [
+        "jam",
+        "tangan",
+        "wanita",
+        "bonia",
+        "noble"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/jam-tangan-wanita-bonia-noble-b10550-1616/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/jam-tangan-wanita-bonia-noble-b10550-1616/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jam-tangan-wanita-bonia-noble-b10550-1616-utama.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jam-tangan-wanita-bonia-noble-b10550-1616-utama.jpg",
+      "link": "https://s.shopee.co.id/50bkY1axJJ",
+      "tautan_afiliat": "https://s.shopee.co.id/50bkY1axJJ",
+      "harga": "Rp2.553.921",
+      "price_text": "Rp2.553.921",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F326527970%2F11653675304?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/50bkY1axJJ"
+    },
+    {
+      "slug": "jonas-jasmin-jam-tangan-wanita-jj-2251l",
+      "nama": "Jonas Jasmin Jam Tangan Wanita JJ-2251L",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-bk.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-bk.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-rbk.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-ch.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-gr.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-rd.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-pk.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-rg.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-gy.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-grc.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-bl.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9V49uJFQuP"
+      ],
+      "harga_dari": "Rp260.000",
+      "price_status": "harga terlihat Rp260.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Jonas Jasmin - Jam Tangan Wanita Analog JJ-2251L Include Box Fullset Tahan Air",
+      "deskripsi": "Jonas Jasmin Jam Tangan Wanita JJ-2251L.",
+      "tags": [
+        "jonas",
+        "jasmin",
+        "jam",
+        "tangan",
+        "wanita"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/jonas-jasmin-jam-tangan-wanita-jj-2251l/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/jonas-jasmin-jam-tangan-wanita-jj-2251l/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-bk.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-bk.jpg",
+      "link": "https://s.shopee.co.id/9V49uJFQuP",
+      "tautan_afiliat": "https://s.shopee.co.id/9V49uJFQuP",
+      "harga": "Rp260.000",
+      "price_text": "Rp260.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "BK",
+          "warna": "BK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-bk.jpg"
+        },
+        {
+          "nama": "RBK",
+          "warna": "RBK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-rbk.jpg"
+        },
+        {
+          "nama": "CH",
+          "warna": "CH",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-ch.jpg"
+        },
+        {
+          "nama": "GR",
+          "warna": "GR",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-gr.jpg"
+        },
+        {
+          "nama": "RD",
+          "warna": "RD",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-rd.jpg"
+        },
+        {
+          "nama": "PK",
+          "warna": "PK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-pk.jpg"
+        },
+        {
+          "nama": "RG",
+          "warna": "RG",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-rg.jpg"
+        },
+        {
+          "nama": "GY",
+          "warna": "GY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-gy.jpg"
+        },
+        {
+          "nama": "GRC",
+          "warna": "GRC",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-grc.jpg"
+        },
+        {
+          "nama": "BL",
+          "warna": "BL",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jonas-jasmin-jam-tangan-wanita-jj-2251l-bl.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F923161202%2F22049795845?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9V49uJFQuP"
+    },
+    {
+      "slug": "olevs-jam-tangan-wanita-keramik",
+      "nama": "OLEVS Jam Tangan Wanita Keramik",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-mawar-putih.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-mawar-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-berwarna-merah-muda.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-playboy-putih-2050.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-mawar-putih-5582.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-putih-7083.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-mawar-putih-new-set.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1LiSBKEZcf"
+      ],
+      "harga_dari": "Rp458.000",
+      "price_status": "harga terlihat Rp458.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "OLEVS Jam Tangan Wanita Original Anti Air Elegan Fashion Mewah Multifungsi Keramik Watch Women Cod",
+      "deskripsi": "OLEVS Jam Tangan Wanita Keramik.",
+      "tags": [
+        "olevs",
+        "jam",
+        "tangan",
+        "wanita",
+        "keramik"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/olevs-jam-tangan-wanita-keramik/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/olevs-jam-tangan-wanita-keramik/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-mawar-putih.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-mawar-putih.jpg",
+      "link": "https://s.shopee.co.id/1LiSBKEZcf",
+      "tautan_afiliat": "https://s.shopee.co.id/1LiSBKEZcf",
+      "harga": "Rp458.000",
+      "price_text": "Rp458.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Mawar putih",
+          "warna": "Mawar putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-mawar-putih.jpg"
+        },
+        {
+          "nama": "Berwarna merah muda",
+          "warna": "Berwarna merah muda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-berwarna-merah-muda.jpg"
+        },
+        {
+          "nama": "Playboy-Putih-2050",
+          "warna": "Playboy-Putih-2050",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-playboy-putih-2050.jpg"
+        },
+        {
+          "nama": "Mawar putih-5582",
+          "warna": "Mawar putih-5582",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-mawar-putih-5582.jpg"
+        },
+        {
+          "nama": "Putih-7083",
+          "warna": "Putih-7083",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-putih-7083.jpg"
+        },
+        {
+          "nama": "Mawar putih-New-Set",
+          "warna": "Mawar putih-New-Set",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/olevs-jam-tangan-wanita-keramik-mawar-putih-new-set.jpg"
+        },
+        {
+          "nama": "PinK-New-Set",
+          "warna": "PinK-New-Set",
+          "gambar": ""
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F478184260%2F29601639985?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1LiSBKEZcf"
+    },
+    {
+      "slug": "aiyishi-jam-tangan-pria-stainless",
+      "nama": "AIYISHI Jam Tangan Pria Stainless Steel",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-merah-emas.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-merah-emas.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-biru-emas.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-emas-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-perak-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-hijau-emas.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-putih-perak.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-hitam1.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-perak-hitam1.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-putih-perak1.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-emas-putih1.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-paket-kotak-hadiah.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8poT77XWap"
+      ],
+      "harga_dari": "Rp137.750",
+      "price_status": "harga terlihat Rp137.750 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "AIYISHI Jam Tangan Pria Anti Air Kuarsa Kalender Tali Stainless Steel Santai Mode Jam Tangan Cowok",
+      "deskripsi": "AIYISHI Jam Tangan Pria Stainless Steel.",
+      "tags": [
+        "aiyishi",
+        "jam",
+        "tangan",
+        "pria",
+        "stainless"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/aiyishi-jam-tangan-pria-stainless/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/aiyishi-jam-tangan-pria-stainless/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-merah-emas.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-merah-emas.jpg",
+      "link": "https://s.shopee.co.id/8poT77XWap",
+      "tautan_afiliat": "https://s.shopee.co.id/8poT77XWap",
+      "harga": "Rp137.750",
+      "price_text": "Rp137.750",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Merah emas",
+          "warna": "Merah emas",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-merah-emas.jpg"
+        },
+        {
+          "nama": "Biru emas",
+          "warna": "Biru emas",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-biru-emas.jpg"
+        },
+        {
+          "nama": "Emas hitam",
+          "warna": "Emas hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-emas-hitam.jpg"
+        },
+        {
+          "nama": "Perak hitam",
+          "warna": "Perak hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-perak-hitam.jpg"
+        },
+        {
+          "nama": "Hijau emas",
+          "warna": "Hijau emas",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-hijau-emas.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-hitam.jpg"
+        },
+        {
+          "nama": "Emas putih",
+          "warna": "Emas putih",
+          "gambar": ""
+        },
+        {
+          "nama": "Putih perak",
+          "warna": "Putih perak",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-putih-perak.jpg"
+        },
+        {
+          "nama": "Emas",
+          "warna": "Emas",
+          "gambar": ""
+        },
+        {
+          "nama": "Hitam1",
+          "warna": "Hitam1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-hitam1.jpg"
+        },
+        {
+          "nama": "Emas hitam1",
+          "warna": "Emas hitam1",
+          "gambar": ""
+        },
+        {
+          "nama": "Perak hitam1",
+          "warna": "Perak hitam1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-perak-hitam1.jpg"
+        },
+        {
+          "nama": "Putih perak1",
+          "warna": "Putih perak1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-putih-perak1.jpg"
+        },
+        {
+          "nama": "Emas putih1",
+          "warna": "Emas putih1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-emas-putih1.jpg"
+        },
+        {
+          "nama": "paket kotak hadiah",
+          "warna": "paket kotak hadiah",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aiyishi-jam-tangan-pria-stainless-paket-kotak-hadiah.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1522943070%2F55701716440?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8poT77XWap"
+    },
+    {
+      "slug": "biden-jam-tangan-pria-digital-silikon",
+      "nama": "BIDEN Jam Tangan Pria Digital Silikon",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-silikon-khaki.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-silikon-khaki.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-silikon-black.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-silikon-gold.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2qXFy6Q7u6"
+      ],
+      "harga_dari": "Rp177.999",
+      "price_status": "harga terlihat Rp177.999 di halaman produk Shopee 28 Des 2026, coret Rp530.000 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "BIDEN Jam Tangan Pria Digital Anti Air Olahraga Bercahaya Multifungsi Dial Tali Silikon Jam Tangan Cowok Original",
+      "deskripsi": "BIDEN Jam Tangan Pria Digital Silikon.",
+      "tags": [
+        "biden",
+        "jam",
+        "tangan",
+        "pria",
+        "digital",
+        "silikon"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/biden-jam-tangan-pria-digital-silikon/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/biden-jam-tangan-pria-digital-silikon/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-silikon-khaki.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-silikon-khaki.jpg",
+      "link": "https://s.shopee.co.id/2qXFy6Q7u6",
+      "tautan_afiliat": "https://s.shopee.co.id/2qXFy6Q7u6",
+      "harga": "Rp177.999",
+      "price_text": "Rp177.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Khaki",
+          "warna": "Khaki",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-silikon-khaki.jpg"
+        },
+        {
+          "nama": "Black",
+          "warna": "Black",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-silikon-black.jpg"
+        },
+        {
+          "nama": "Gold",
+          "warna": "Gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/biden-jam-tangan-pria-digital-silikon-gold.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F91442354%2F23910338061?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2qXFy6Q7u6"
+    },
+    {
+      "slug": "lanccelot-romans-king-of-pompilius",
+      "nama": "Jam Tangan Lanccelot Romans King of Pompilius",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lanccelot-romans-king-of-pompilius.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lanccelot-romans-king-of-pompilius.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/qmBaR2kEB"
+      ],
+      "harga_dari": "Rp871.220",
+      "price_status": "harga terlihat Rp871.220 di halaman produk Shopee 28 Des 2026, coret Rp889.000 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Jam Tangan Lanccelot Romans King of Pompilius Pria",
+      "deskripsi": "Jam Tangan Lanccelot Romans King of Pompilius.",
+      "tags": [
+        "lanccelot",
+        "romans",
+        "king",
+        "pompilius"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/lanccelot-romans-king-of-pompilius/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/lanccelot-romans-king-of-pompilius/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lanccelot-romans-king-of-pompilius.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lanccelot-romans-king-of-pompilius.jpg",
+      "link": "https://s.shopee.co.id/qmBaR2kEB",
+      "tautan_afiliat": "https://s.shopee.co.id/qmBaR2kEB",
+      "harga": "Rp871.220",
+      "price_text": "Rp871.220",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F28953096%2F1926304963?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/qmBaR2kEB"
+    },
+    {
+      "slug": "curren-8329-jam-tangan-pria-kulit",
+      "nama": "CURREN 8329 Jam Tangan Pria Kulit",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-brown-rosegold-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-brown-rosegold-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-hitam-silver-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-hitam-gold-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-biru.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2gDplpQ9wL"
+      ],
+      "harga_dari": "Rp346.595",
+      "price_status": "harga terlihat Rp346.595 di halaman produk Shopee 28 Des 2026, coret Rp792.000 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "CURREN 8329 Jam Tangan Pria Analog Tali Kulit Chronograph Aktif CURRENOS",
+      "deskripsi": "CURREN 8329 Jam Tangan Pria Kulit.",
+      "tags": [
+        "curren",
+        "8329",
+        "jam",
+        "tangan",
+        "pria",
+        "kulit"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/curren-8329-jam-tangan-pria-kulit/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/curren-8329-jam-tangan-pria-kulit/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-brown-rosegold-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-brown-rosegold-hitam.jpg",
+      "link": "https://s.shopee.co.id/2gDplpQ9wL",
+      "tautan_afiliat": "https://s.shopee.co.id/2gDplpQ9wL",
+      "harga": "Rp346.595",
+      "price_text": "Rp346.595",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Brown Hitam-Hitam",
+          "warna": "Brown Hitam-Hitam",
+          "gambar": ""
+        },
+        {
+          "nama": "Brown Rosegold-Hitam",
+          "warna": "Brown Rosegold-Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-brown-rosegold-hitam.jpg"
+        },
+        {
+          "nama": "Hitam Silver-Hitam",
+          "warna": "Hitam Silver-Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-hitam-silver-hitam.jpg"
+        },
+        {
+          "nama": "Hitam Gold-Hitam",
+          "warna": "Hitam Gold-Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-hitam-gold-hitam.jpg"
+        },
+        {
+          "nama": "Biru",
+          "warna": "Biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8329-jam-tangan-pria-kulit-biru.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F61445754%2F2333001215?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2gDplpQ9wL"
+    },
+    {
+      "slug": "curren-8363-jam-tangan-pria-stainless",
+      "nama": "CURREN 8363 Jam Tangan Pria Stainless Steel",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-silver-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-silver-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-silver-biru.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-silver-gold-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-biru-rosegold.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-hitam-rosegold.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3LTWZ690L8"
+      ],
+      "harga_dari": "Rp316.725–Rp346.595",
+      "price_status": "harga terlihat Rp316.725–Rp346.595 di halaman produk Shopee 28 Des 2026, coret Rp724.000–Rp792.000 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "CURREN 8363 Jam Tangan Pria Analog Stainless Steel Chronograph Aktif Luminous Hand CURRENOS",
+      "deskripsi": "CURREN 8363 Jam Tangan Pria Stainless Steel.",
+      "tags": [
+        "curren",
+        "8363",
+        "jam",
+        "tangan",
+        "pria",
+        "stainless"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/curren-8363-jam-tangan-pria-stainless/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/curren-8363-jam-tangan-pria-stainless/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-silver-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-silver-hitam.jpg",
+      "link": "https://s.shopee.co.id/3LTWZ690L8",
+      "tautan_afiliat": "https://s.shopee.co.id/3LTWZ690L8",
+      "harga": "Rp316.725–Rp346.595",
+      "price_text": "Rp316.725–Rp346.595",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Silver Hitam",
+          "warna": "Silver Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-silver-hitam.jpg"
+        },
+        {
+          "nama": "Silver Biru",
+          "warna": "Silver Biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-silver-biru.jpg"
+        },
+        {
+          "nama": "Silver Gold-Putih",
+          "warna": "Silver Gold-Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-silver-gold-putih.jpg"
+        },
+        {
+          "nama": "Biru Rosegold",
+          "warna": "Biru Rosegold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-biru-rosegold.jpg"
+        },
+        {
+          "nama": "Hitam Rosegold",
+          "warna": "Hitam Rosegold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/curren-8363-jam-tangan-pria-stainless-hitam-rosegold.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F61445754%2F5937581084?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3LTWZ690L8"
+    },
+    {
+      "slug": "tajima-9422-jam-tangan-analog-digital",
+      "nama": "Jam Tangan Analog Digital Tajima 9422",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-hitam-gold.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-abu-camo.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-green-camo.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6AnhwKSc0P"
+      ],
+      "harga_dari": "Rp208.000",
+      "price_status": "harga terlihat Rp208.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Jam Tangan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Jam Tangan Analog Digital Tajima 9422 Tahan Air 50 Meter Garansi 1 Tahun",
+      "deskripsi": "Jam Tangan Analog Digital Tajima 9422.",
+      "tags": [
+        "tajima",
+        "9422",
+        "jam",
+        "tangan",
+        "analog",
+        "digital"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/tajima-9422-jam-tangan-analog-digital/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tajima-9422-jam-tangan-analog-digital/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-hitam.jpg",
+      "link": "https://s.shopee.co.id/6AnhwKSc0P",
+      "tautan_afiliat": "https://s.shopee.co.id/6AnhwKSc0P",
+      "harga": "Rp208.000",
+      "price_text": "Rp208.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-hitam.jpg"
+        },
+        {
+          "nama": "Hitam Gold",
+          "warna": "Hitam Gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-hitam-gold.jpg"
+        },
+        {
+          "nama": "Abu Camo",
+          "warna": "Abu Camo",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-abu-camo.jpg"
+        },
+        {
+          "nama": "Green Camo",
+          "warna": "Green Camo",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tajima-9422-jam-tangan-analog-digital-green-camo.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F12817620%2F5558099960?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6AnhwKSc0P"
+    }
+  ]
+}

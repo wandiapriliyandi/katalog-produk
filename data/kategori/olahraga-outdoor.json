@@ -1,0 +1,576 @@
+{
+  "kategori": "Olahraga & Outdoor",
+  "slug_kategori": "olahraga-outdoor",
+  "jumlah_produk": 8,
+  "sumber": "https://katalog-wandi.pages.dev/produk.json",
+  "catatan_link": "link_pendek = link kiriman Wandi; link_olahan = tanpa tag, tambahkan &sub_id=platform-username-produklengkap-kodetoko-kodeproduk sendiri",
+  "produk": [
+    {
+      "nama": "Jas Hujan Ponco Setelan Wanita Tebal",
+      "slug": "jas-hujan-ponco-setelan-wanita-tebal",
+      "kategori": "Olahraga & Outdoor",
+      "harga": "mulai Rp53.655",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jashujan.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jashujan.jpg",
+      "link": "https://s.shopee.co.id/3qOx9GhHpi",
+      "tautan_afiliat": "https://s.shopee.co.id/3qOx9GhHpi",
+      "halaman": "https://katalog-wandi.pages.dev/produk/jas-hujan-ponco-setelan-wanita-tebal/",
+      "last_checked": "2026-12-15",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jashujan.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 53655,
+      "catatan_kurasi": "Harga kartu produk Threads 15 Des 2026: Rp53.655-Rp94.535; rating visual 4,5 bintang dari 410 penilaian. Nama toko dan jumlah terjual tidak tampil di kartu.",
+      "price_text": "mulai Rp53.655",
+      "price_status": "harga kartu produk Threads 15 Des 2026 (Rp53.655-Rp94.535), bisa berubah",
+      "deskripsi": "Jas Hujan Ponco Setelan Wanita Tebal.",
+      "tags": [
+        "jas",
+        "hujan",
+        "ponco",
+        "setelan",
+        "tebal"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "JAS HUJAN KELELAWAR PRIA WANITA BAHAN LENTUR SEMI KARET AMAN UNTUK MENJAGA DARI AIR HUJAN DERAS",
+      "harga_dari": "mulai Rp53.655",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jashujan.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada; harga+rating dicek kartu produk Threads 15 Des 2026",
+      "url": "produk/jas-hujan-ponco-setelan-wanita-tebal/",
+      "tautan": [
+        "https://s.shopee.co.id/3qOx9GhHpi"
+      ],
+      "varian": [
+        {
+          "nama": "Krem premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-krem-premium-celana.jpg"
+        },
+        {
+          "nama": "Hitam premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-hitam-premium-celana.jpg"
+        },
+        {
+          "nama": "Biru premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-biru-premium-celana.jpg"
+        },
+        {
+          "nama": "Marun premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-marun-premium-celana.jpg"
+        },
+        {
+          "nama": "TNI premium+celana",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-tni-premium-celana.jpg"
+        },
+        {
+          "nama": "Krem premium Ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-krem-premium-ponco.jpg"
+        },
+        {
+          "nama": "Hitam premium ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-hitam-premium-ponco.jpg"
+        },
+        {
+          "nama": "Biru premium ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-biru-premium-ponco.jpg"
+        },
+        {
+          "nama": "Marun premium ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-marun-premium-ponco.jpg"
+        },
+        {
+          "nama": "TNI premium ponco",
+          "kelompok": "Jas Hujan",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-ponco-setelan-wanita-tebal-tni-premium-ponco.jpg"
+        },
+        {
+          "nama": "XXL",
+          "kelompok": "Kelelawar"
+        },
+        {
+          "nama": "XL",
+          "kelompok": "Kelelawar"
+        },
+        {
+          "nama": "L",
+          "kelompok": "Kelelawar"
+        }
+      ],
+      "varian_dicek": "2026-12-26",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1647984199%2F41173127259?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3qOx9GhHpi"
+    },
+    {
+      "slug": "jas-hujan-gamis-wanita-premium-hoodie-waterproof",
+      "nama": "Jas Hujan Gamis Wanita Premium Hoodie Waterproof Anti Rembes",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-gamis-wanita-premium-hoodie-waterproof.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-gamis-wanita-premium-hoodie-waterproof.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3VmRiBLqey"
+      ],
+      "harga_dari": "Rp81.250",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Jas Hujan Gamis Wanita Dewasa Premium Hoodie Waterproof Anti Rembes",
+      "deskripsi": "Jas hujan gamis wanita premium hoodie waterproof anti rembes + tas pouch; ukuran L, XL, XXL; banyak warna (hitam, mocca, navy, army, cream, maroon, dusty pink, sage, dll); COD cek dulu.",
+      "tags": [
+        "jas hujan gamis",
+        "waterproof",
+        "anti rembes"
+      ],
+      "catatan_kurasi": "Jas hujan gamis wanita premium hoodie waterproof anti rembes + tas pouch; ukuran L, XL, XXL; banyak warna (hitam, mocca, navy, army, cream, maroon, dusty pink, sage, dll); COD cek dulu. Toko Shopee (nama toko tidak tampil saat dicek), 1RB+ terjual. Harga halaman produk 9 Des 2026: Rp81.250.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/jas-hujan-gamis-wanita-premium-hoodie-waterproof/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/jas-hujan-gamis-wanita-premium-hoodie-waterproof/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-gamis-wanita-premium-hoodie-waterproof.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-gamis-wanita-premium-hoodie-waterproof.jpg",
+      "link": "https://s.shopee.co.id/3VmRiBLqey",
+      "tautan_afiliat": "https://s.shopee.co.id/3VmRiBLqey",
+      "harga": "Rp81.250",
+      "price_text": "Rp81.250",
+      "harga_angka": 81250,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1391901196%2F41130989328?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3VmRiBLqey"
+    },
+    {
+      "slug": "jas-hujan-senwil-jaket-rok-wanita-pvc",
+      "nama": "Jas Hujan Senwil Jaket Rok Wanita PVC Tebal",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-senwil-jaket-rok-wanita-pvc.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-senwil-jaket-rok-wanita-pvc.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2LaUJxNyjL"
+      ],
+      "harga_dari": "mulai Rp63.472",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "JAS HUJAN SENWIL JAKET ROK WANITA BAHAN PVC TEBAL LENTUR KUAT MURAH",
+      "deskripsi": "Jas hujan wanita model jaket + rok bahan PVC tebal lentur kuat; warna hijau army, hijau, hitam, biru, pink, merah, krem.",
+      "tags": [
+        "jas hujan wanita",
+        "jas hujan rok",
+        "senwil"
+      ],
+      "catatan_kurasi": "Jas hujan wanita model jaket + rok bahan PVC tebal lentur kuat; warna hijau army, hijau, hitam, biru, pink, merah, krem. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp63.472.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/jas-hujan-senwil-jaket-rok-wanita-pvc/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/jas-hujan-senwil-jaket-rok-wanita-pvc/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-senwil-jaket-rok-wanita-pvc.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-senwil-jaket-rok-wanita-pvc.jpg",
+      "link": "https://s.shopee.co.id/2LaUJxNyjL",
+      "tautan_afiliat": "https://s.shopee.co.id/2LaUJxNyjL",
+      "harga": "mulai Rp63.472",
+      "price_text": "mulai Rp63.472",
+      "harga_angka": 63472,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F197097655%2F15999681630?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2LaUJxNyjL"
+    },
+    {
+      "slug": "jas-hujan-setelan-macropus",
+      "nama": "Jas Hujan Setelan Macropus Pria Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus-2.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus-3.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus-4.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus-5.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus-6.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus-7.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus-8.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus-9.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8KrybLgvgL"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-19",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "Shopee (nama toko tidak tampil; merek Macropus terlihat di gambar)",
+      "nama_halaman_produk": "Jas Hujan Setelan Macropus Pria Wanita",
+      "deskripsi": "Jas hujan setelan Macropus atasan hoodie lengan panjang dengan saku depan dan celana panjang, dipakai model pria dan wanita. Terlihat dalam 3 foto warna hijau, hitam, dan navy. Pilihan warna pada gambar tambahan: dusty pink, hitam, army, cream, maroon, dan navy, ukuran L-XL-XXL.",
+      "tags": [
+        "jas hujan",
+        "jas hujan setelan",
+        "macropus",
+        "jas hujan pria wanita",
+        "jas hujan hoodie",
+        "kangaroo"
+      ],
+      "catatan_kurasi": "Data dari 3 gambar dan link yang dikirim Wandi 19 Des 2026; halaman Shopee tidak terbaca teksnya saat dicek, jadi nama persis halaman produk, harga, rating, bahan, dan ukuran tidak dikarang. Merek Macropus terlihat pada gambar. Cek tautan Shopee untuk detail terbaru.",
+      "sumber_data": "Gambar dan link afiliasi dari Wandi 19 Des 2026; harga belum terverifikasi",
+      "url": "produk/jas-hujan-setelan-macropus/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/jas-hujan-setelan-macropus/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/jas-hujan-setelan-macropus.jpg",
+      "link": "https://s.shopee.co.id/8KrybLgvgL",
+      "tautan_afiliat": "https://s.shopee.co.id/8KrybLgvgL",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1937488420%2F50670978243?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8KrybLgvgL"
+    },
+    {
+      "slug": "wetech-kolam-renang-anak-jumbo-3-ring",
+      "nama": "WETECH Kolam Renang Anak Jumbo 3 Ring",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5VY5m8mPhp"
+      ],
+      "harga_dari": "Rp103.550",
+      "price_status": "harga terlihat Rp103.550 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "Wetech Official Shop",
+      "nama_halaman_produk": "WETECH Kolam Renang Anak Jumbo 3 Meter 3-Ring Kolam Renang Anak Pompa Portable Kolam Berenang Anak",
+      "deskripsi": "Kolam renang anak jumbo WETECH 3 ring ukuran 120 sampai 305 cm pilihan pompa portable, 17 varian.",
+      "tags": [
+        "kolam anak"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wetech-kolam-renang-anak-jumbo-3-ring/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wetech-kolam-renang-anak-jumbo-3-ring/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring.jpg",
+      "link": "https://s.shopee.co.id/5VY5m8mPhp",
+      "tautan_afiliat": "https://s.shopee.co.id/5VY5m8mPhp",
+      "harga": "Rp103.550",
+      "price_text": "Rp103.550",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pompa only",
+          "warna": "Pompa only",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-pompa-only.jpg"
+        },
+        {
+          "nama": "120 CM Ungu",
+          "warna": "120 CM Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-120-cm-ungu.jpg"
+        },
+        {
+          "nama": "150 CM Ungu",
+          "warna": "150 CM Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-150-cm-ungu.jpg"
+        },
+        {
+          "nama": "180CM Ungu",
+          "warna": "180CM Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-180cm-ungu.jpg"
+        },
+        {
+          "nama": "210CM Ungu",
+          "warna": "210CM Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-210cm-ungu.jpg"
+        },
+        {
+          "nama": "120 CM + Pompa Ungu",
+          "warna": "120 CM + Pompa Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-120-cm-pompa-ungu.jpg"
+        },
+        {
+          "nama": "150 CM + Pompa Ungu",
+          "warna": "150 CM + Pompa Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-150-cm-pompa-ungu.jpg"
+        },
+        {
+          "nama": "180CM + Pompa Ungu",
+          "warna": "180CM + Pompa Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-180cm-pompa-ungu.jpg"
+        },
+        {
+          "nama": "210CM + Pompa Ungu",
+          "warna": "210CM + Pompa Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wetech-kolam-renang-anak-jumbo-3-ring-210cm-pompa-ungu.jpg"
+        },
+        {
+          "nama": "305x183x56 Ungu",
+          "warna": "305x183x56 Ungu"
+        },
+        {
+          "nama": "305x183x56 +Pompa Ungu",
+          "warna": "305x183x56 +Pompa Ungu"
+        },
+        {
+          "nama": "305x183x56 Biru",
+          "warna": "305x183x56 Biru"
+        },
+        {
+          "nama": "305x183x56 +Pompa Biru",
+          "warna": "305x183x56 +Pompa Biru"
+        },
+        {
+          "nama": "120CM Pink",
+          "warna": "120CM Pink"
+        },
+        {
+          "nama": "120CM +Pompa Pink",
+          "warna": "120CM +Pompa Pink"
+        },
+        {
+          "nama": "180CM Pink",
+          "warna": "180CM Pink"
+        },
+        {
+          "nama": "180CM +Pompa Pink",
+          "warna": "180CM +Pompa Pink"
+        }
+      ],
+      "ukuran": [
+        "120x85x35cm",
+        "150x105x55cm",
+        "180x140x56cm",
+        "210x140x56cm",
+        "305x183x56cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F900850262%2F22037625822?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5VY5m8mPhp"
+    },
+    {
+      "slug": "quail-hijab-mahiska-one-set-sport-jumbo",
+      "nama": "Quail Hijab Mahiska One Set Sport Jumbo",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/quail-hijab-mahiska-one-set-sport-jumbo.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/quail-hijab-mahiska-one-set-sport-jumbo.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSqH4VFVb"
+      ],
+      "harga_dari": "Rp260.864 - Rp288.999",
+      "price_status": "harga terlihat Rp260.864 - Rp288.999 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "Quail Official Shop",
+      "nama_halaman_produk": "Quail Hijab - Mahiska One Set Sport | Baju Olah Raga Satu Stel Jumbo (jilbab + atasan + bawahan)",
+      "deskripsi": "One set sport muslimah jumbo Quail Hijab Mahiska jilbab atasan bawahan 6 warna.",
+      "tags": [
+        "one set sport"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/quail-hijab-mahiska-one-set-sport-jumbo/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/quail-hijab-mahiska-one-set-sport-jumbo/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/quail-hijab-mahiska-one-set-sport-jumbo.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/quail-hijab-mahiska-one-set-sport-jumbo.jpg",
+      "link": "https://s.shopee.co.id/gSqH4VFVb",
+      "tautan_afiliat": "https://s.shopee.co.id/gSqH4VFVb",
+      "harga": "Rp260.864 - Rp288.999",
+      "price_text": "Rp260.864 - Rp288.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Denim",
+          "warna": "Denim"
+        },
+        {
+          "nama": "Maroon",
+          "warna": "Maroon"
+        },
+        {
+          "nama": "Black",
+          "warna": "Black"
+        },
+        {
+          "nama": "Mocca",
+          "warna": "Mocca"
+        },
+        {
+          "nama": "Caramel",
+          "warna": "Caramel"
+        },
+        {
+          "nama": "Mahogany",
+          "warna": "Mahogany"
+        }
+      ],
+      "ukuran": [
+        "M",
+        "XL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F389981455%2F26665930814?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/gSqH4VFVb"
+    },
+    {
+      "slug": "brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run",
+      "nama": "BRENVIX Paket 3Pcs Kaos Olahraga Dry Fit Pria Wanita Lengan Pendek Run",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4qIQtJpjt4"
+      ],
+      "harga_dari": "Rp136.900-Rp172.900",
+      "price_status": "harga terlihat Rp136.900-Rp172.900 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "BRENVIX Official Store",
+      "nama_halaman_produk": "BRENVIX Paket 3Pcs Kaos Olahraga Dry Fit Pria Wanita Lengan Pendek Running Gym Fitness Size Jumbo S-5XL",
+      "deskripsi": "BRENVIX Paket 3Pcs Kaos Olahraga Dry Fit Pria Wanita Lengan Pendek Running Gym Fitness Size Jumbo S-5XL.",
+      "tags": [
+        "brenvix",
+        "paket",
+        "3pcs",
+        "kaos",
+        "olahraga"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run.jpg",
+      "link": "https://s.shopee.co.id/4qIQtJpjt4",
+      "tautan_afiliat": "https://s.shopee.co.id/4qIQtJpjt4",
+      "harga": "Rp136.900-Rp172.900",
+      "price_text": "Rp136.900-Rp172.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Pilih Warna",
+          "warna": "Pilih Warna",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run-pilih-warna.jpg"
+        },
+        {
+          "nama": "Random",
+          "warna": "Random",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/brenvix-paket-3pcs-kaos-olahraga-dry-fit-pria-wanita-lengan-pendek-run-random.jpg"
+        }
+      ],
+      "ukuran": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL",
+        "5XL"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1679748558%2F42427737375?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4qIQtJpjt4"
+    },
+    {
+      "slug": "thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top",
+      "nama": "THIRDDAY Singlet Gym Pria LIFT Instacool Kaos Kutung Fitness Tank Top ",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1qepJv2BKa"
+      ],
+      "harga_dari": "Rp156.750",
+      "price_status": "harga terlihat Rp156.750 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Olahraga & Outdoor",
+      "toko": "Thirdday Apparel Official Shop",
+      "nama_halaman_produk": "THIRDDAY Singlet Gym Pria LIFT Instacool Kaos Kutung Fitness Tank Top Sleeveless Baju Olahraga Training Ringan Adem Strech",
+      "deskripsi": "THIRDDAY Singlet Gym Pria LIFT Instacool Kaos Kutung Fitness Tank Top Sleeveless Baju Olahraga Training Ringan Adem Strech.",
+      "tags": [
+        "thirdday",
+        "singlet",
+        "pria",
+        "lift",
+        "instacool"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top.jpg",
+      "link": "https://s.shopee.co.id/1qepJv2BKa",
+      "tautan_afiliat": "https://s.shopee.co.id/1qepJv2BKa",
+      "harga": "Rp156.750",
+      "price_text": "Rp156.750",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top-putih.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top-hitam.jpg"
+        },
+        {
+          "nama": "Biru Tua",
+          "warna": "Biru Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top-biru-tua.jpg"
+        },
+        {
+          "nama": "Hijau Tua",
+          "warna": "Hijau Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top-hijau-tua.jpg"
+        },
+        {
+          "nama": "Abu-abu",
+          "warna": "Abu-abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top-abu-abu.jpg"
+        },
+        {
+          "nama": "Cokelat",
+          "warna": "Cokelat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top-cokelat.jpg"
+        },
+        {
+          "nama": "Krem",
+          "warna": "Krem"
+        },
+        {
+          "nama": "Sage",
+          "warna": "Sage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top-sage.jpg"
+        },
+        {
+          "nama": "Country Blue",
+          "warna": "Country Blue",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top-country-blue.jpg"
+        },
+        {
+          "nama": "Merah Tua",
+          "warna": "Merah Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/thirdday-singlet-gym-pria-lift-instacool-kaos-kutung-fitness-tank-top-merah-tua.jpg"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F53747869%2F53802122411?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1qepJv2BKa"
+    }
+  ]
+}

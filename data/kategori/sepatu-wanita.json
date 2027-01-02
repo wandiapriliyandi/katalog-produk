@@ -1,0 +1,569 @@
+{
+  "kategori": "Sepatu Wanita",
+  "slug_kategori": "sepatu-wanita",
+  "jumlah_produk": 8,
+  "sumber": "https://katalog-wandi.pages.dev/produk.json",
+  "catatan_link": "link_pendek = link kiriman Wandi; link_olahan = tanpa tag, tambahkan &sub_id=platform-username-produklengkap-kodetoko-kodeproduk sendiri",
+  "produk": [
+    {
+      "slug": "vela-sepatu-sneakers-wanita-korean-shoes",
+      "nama": "Vela Sepatu Sneakers Wanita Korean Shoes",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vela-sepatu-sneakers-wanita-korean-shoes-silvery.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vela-sepatu-sneakers-wanita-korean-shoes-silvery.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vela-sepatu-sneakers-wanita-korean-shoes-brown.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vela-sepatu-sneakers-wanita-korean-shoes-black.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3g6MwuVVW8"
+      ],
+      "harga_dari": "Rp105.900–Rp107.900",
+      "price_status": "harga terlihat Rp105.900–Rp107.900 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Sepatu Wanita",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "vela FREE BOX Sepatu Wanita Sneakers Fashion Korean Shoes putih running flatshoes",
+      "deskripsi": "Vela Sepatu Sneakers Wanita Korean Shoes. Ukuran 36–41. Harga coret Rp250.000.",
+      "tags": [
+        "vela",
+        "sepatu",
+        "sneakers",
+        "wanita",
+        "korean"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/vela-sepatu-sneakers-wanita-korean-shoes/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/vela-sepatu-sneakers-wanita-korean-shoes/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vela-sepatu-sneakers-wanita-korean-shoes-silvery.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vela-sepatu-sneakers-wanita-korean-shoes-silvery.jpg",
+      "link": "https://s.shopee.co.id/3g6MwuVVW8",
+      "tautan_afiliat": "https://s.shopee.co.id/3g6MwuVVW8",
+      "harga": "Rp105.900–Rp107.900",
+      "price_text": "Rp105.900–Rp107.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "SILVERY",
+          "warna": "SILVERY",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vela-sepatu-sneakers-wanita-korean-shoes-silvery.jpg"
+        },
+        {
+          "nama": "BROWN",
+          "warna": "BROWN",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vela-sepatu-sneakers-wanita-korean-shoes-brown.jpg"
+        },
+        {
+          "nama": "BLACK",
+          "warna": "BLACK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vela-sepatu-sneakers-wanita-korean-shoes-black.jpg"
+        }
+      ],
+      "ukuran": "36–41",
+      "harga_coret": "Rp250.000",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1183329680%2F25194119700?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3g6MwuVVW8"
+    },
+    {
+      "slug": "justlook-yeonjoo-sepatu-sneakers-wanita",
+      "nama": "Justlook Yeonjoo Sepatu Sneakers Wanita Sport Shoes",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-cream.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-cream.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-hijau.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-fullblack.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8KsCVUwUlj"
+      ],
+      "harga_dari": "Rp146.470–Rp196.900",
+      "price_status": "harga terlihat Rp146.470–Rp196.900 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Sepatu Wanita",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Justlook Yeonjoo Sepatu Sneakers Wanita Sport Shoes",
+      "deskripsi": "Justlook Yeonjoo Sepatu Sneakers Wanita Sport Shoes. Ukuran 36–41. Harga coret Rp151.000–Rp320.000.",
+      "tags": [
+        "justlook",
+        "yeonjoo",
+        "sepatu",
+        "sneakers",
+        "wanita"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/justlook-yeonjoo-sepatu-sneakers-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/justlook-yeonjoo-sepatu-sneakers-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-cream.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-cream.jpg",
+      "link": "https://s.shopee.co.id/8KsCVUwUlj",
+      "tautan_afiliat": "https://s.shopee.co.id/8KsCVUwUlj",
+      "harga": "Rp146.470–Rp196.900",
+      "price_text": "Rp146.470–Rp196.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "YEONJOO Cream",
+          "warna": "YEONJOO Cream",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-cream.jpg"
+        },
+        {
+          "nama": "YEONJOO Hijau",
+          "warna": "YEONJOO Hijau",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-hijau.jpg"
+        },
+        {
+          "nama": "YEONJOO Hitam",
+          "warna": "YEONJOO Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-hitam.jpg"
+        },
+        {
+          "nama": "YEONJOO FULLBLACK",
+          "warna": "YEONJOO FULLBLACK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/justlook-yeonjoo-sepatu-sneakers-wanita-yeonjoo-fullblack.jpg"
+        }
+      ],
+      "ukuran": "36–41",
+      "harga_coret": "Rp151.000–Rp320.000",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F28368144%2F23401461090?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8KsCVUwUlj"
+    },
+    {
+      "slug": "luxus-siwon-sepatu-sneakers-wanita-22011",
+      "nama": "Luxus Siwon Sepatu Sneakers Wanita Sporty Casual 22011",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-siwon-beige.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-siwon-beige.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-siwon-white.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-erika-white.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-erika-black.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-erika-beige.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-erika-khaki.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2gDpl5qVe4"
+      ],
+      "harga_dari": "Rp194.999–Rp225.999",
+      "price_status": "harga terlihat Rp194.999–Rp225.999 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Sepatu Wanita",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Luxus Siwon Sepatu Wanita Sepatu Snekaers Sporty Casual - 22011",
+      "deskripsi": "Luxus Siwon Sepatu Sneakers Wanita Sporty Casual 22011. Ukuran 36–40. Harga coret Rp299.999–Rp489.000.",
+      "tags": [
+        "luxus",
+        "siwon",
+        "sepatu",
+        "sneakers",
+        "wanita"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 28 Des 2026, dibuka di PC, gambar semua varian di-hover dan diunduh lokal.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/luxus-siwon-sepatu-sneakers-wanita-22011/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/luxus-siwon-sepatu-sneakers-wanita-22011/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-siwon-beige.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-siwon-beige.jpg",
+      "link": "https://s.shopee.co.id/2gDpl5qVe4",
+      "tautan_afiliat": "https://s.shopee.co.id/2gDpl5qVe4",
+      "harga": "Rp194.999–Rp225.999",
+      "price_text": "Rp194.999–Rp225.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "SIWON-BEIGE",
+          "warna": "SIWON-BEIGE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-siwon-beige.jpg"
+        },
+        {
+          "nama": "SIWON-WHITE",
+          "warna": "SIWON-WHITE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-siwon-white.jpg"
+        },
+        {
+          "nama": "ERIKA-WHITE",
+          "warna": "ERIKA-WHITE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-erika-white.jpg"
+        },
+        {
+          "nama": "ERIKA-BLACK",
+          "warna": "ERIKA-BLACK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-erika-black.jpg"
+        },
+        {
+          "nama": "ERIKA-BEIGE",
+          "warna": "ERIKA-BEIGE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-erika-beige.jpg"
+        },
+        {
+          "nama": "ERIKA-GREY",
+          "warna": "ERIKA-GREY",
+          "gambar": ""
+        },
+        {
+          "nama": "ERIKA-KHAKI",
+          "warna": "ERIKA-KHAKI",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-siwon-sepatu-sneakers-wanita-22011-erika-khaki.jpg"
+        }
+      ],
+      "ukuran": "36–40",
+      "harga_coret": "Rp299.999–Rp489.000",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F89563898%2F18174464610?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2gDpl5qVe4"
+    },
+    {
+      "slug": "sepatu-poundfit-senam-wanita-pria-water-shoes",
+      "nama": "Sepatu Poundfit Senam Wanita Pria Water Shoes",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepatu-poundfit-senam-wanita-pria-water-shoes.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepatu-poundfit-senam-wanita-pria-water-shoes.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4qIPEpqpu9"
+      ],
+      "harga_dari": "Rp198.800 - Rp228.750",
+      "price_status": "harga terlihat Rp198.800 - Rp228.750 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Sepatu Wanita",
+      "toko": "FanSoe",
+      "nama_halaman_produk": "Sepatu Poundfit Senam Wanita Dan Pria Sepatu Pantai Sepatu Wading Sepatu Bersepede Sepatu Renang Sepatu Diving Sepatu Fitness Sepatu Trekking Sepatu Air Sepatu Hiking Water Shoes Sepatu Mancing Sepatu Trekking",
+      "deskripsi": "Sepatu poundfit senam wanita pria water shoes pantai renang diving fitness trekking ukuran 36-45.",
+      "tags": [
+        "sepatu poundfit",
+        "water shoes"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/sepatu-poundfit-senam-wanita-pria-water-shoes/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sepatu-poundfit-senam-wanita-pria-water-shoes/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepatu-poundfit-senam-wanita-pria-water-shoes.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sepatu-poundfit-senam-wanita-pria-water-shoes.jpg",
+      "link": "https://s.shopee.co.id/4qIPEpqpu9",
+      "tautan_afiliat": "https://s.shopee.co.id/4qIPEpqpu9",
+      "harga": "Rp198.800 - Rp228.750",
+      "price_text": "Rp198.800 - Rp228.750",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "586 Hitam",
+          "warna": "586 Hitam"
+        },
+        {
+          "nama": "586 Abu",
+          "warna": "586 Abu"
+        },
+        {
+          "nama": "586 Pink",
+          "warna": "586 Pink"
+        },
+        {
+          "nama": "586 Biru",
+          "warna": "586 Biru"
+        },
+        {
+          "nama": "586 Hijau",
+          "warna": "586 Hijau"
+        },
+        {
+          "nama": "1566 Hitam",
+          "warna": "1566 Hitam"
+        },
+        {
+          "nama": "1566 Abu",
+          "warna": "1566 Abu"
+        },
+        {
+          "nama": "1566 Pink",
+          "warna": "1566 Pink"
+        },
+        {
+          "nama": "1566 Biru",
+          "warna": "1566 Biru"
+        },
+        {
+          "nama": "1566 Hijau",
+          "warna": "1566 Hijau"
+        }
+      ],
+      "ukuran": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F916402992%2F24350622966?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4qIPEpqpu9"
+    },
+    {
+      "slug": "sandal-wanita-sol-eva-tebal-lembut-anti-selip",
+      "nama": "Sandal Wanita Sol EVA Tebal Lembut Anti Selip",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sandal-wanita-sol-eva-tebal-lembut-anti-selip.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sandal-wanita-sol-eva-tebal-lembut-anti-selip.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3BABFwwvlI"
+      ],
+      "harga_dari": "Rp32.920",
+      "price_status": "harga terlihat Rp32.920 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Sepatu Wanita",
+      "toko": "Fedor Official Store",
+      "nama_halaman_produk": "Sandal wanita bergaya dengan sol EVA tebal dan lembut; sandal anti selip unisex",
+      "deskripsi": "Sandal wanita sol EVA tebal lembut anti selip unisex 9 warna ukuran 36-41.",
+      "tags": [
+        "sandal wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/sandal-wanita-sol-eva-tebal-lembut-anti-selip/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sandal-wanita-sol-eva-tebal-lembut-anti-selip/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sandal-wanita-sol-eva-tebal-lembut-anti-selip.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sandal-wanita-sol-eva-tebal-lembut-anti-selip.jpg",
+      "link": "https://s.shopee.co.id/3BABFwwvlI",
+      "tautan_afiliat": "https://s.shopee.co.id/3BABFwwvlI",
+      "harga": "Rp32.920",
+      "price_text": "Rp32.920",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Burgundy",
+          "warna": "Burgundy"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink"
+        },
+        {
+          "nama": "Biru Muda",
+          "warna": "Biru Muda"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih"
+        },
+        {
+          "nama": "Ungu",
+          "warna": "Ungu"
+        },
+        {
+          "nama": "Hitam-DINOS",
+          "warna": "Hitam-DINOS"
+        },
+        {
+          "nama": "Pink-DINOS",
+          "warna": "Pink-DINOS"
+        },
+        {
+          "nama": "Biru-DINOS",
+          "warna": "Biru-DINOS"
+        }
+      ],
+      "ukuran": [
+        "36",
+        "37-40",
+        "41"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1474276454%2F51611789337?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3BABFwwvlI"
+    },
+    {
+      "slug": "marlyn-sepatu-sandal-flat-wanita-yuki",
+      "nama": "MARLYN Sepatu Sandal Flat Wanita Yuki",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/marlyn-sepatu-sandal-flat-wanita-yuki.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/marlyn-sepatu-sandal-flat-wanita-yuki.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6AnmpdLxg8"
+      ],
+      "harga_dari": "Rp93.500",
+      "price_status": "harga terlihat Rp93.500 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Sepatu Wanita",
+      "toko": "Marlynshoes",
+      "nama_halaman_produk": "MARLYN Sepatu Sandal Flat Wanita Yuki",
+      "deskripsi": "Sepatu sandal flat wanita MARLYN Yuki 4 warna ukuran 36-42.",
+      "tags": [
+        "sandal flat wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/marlyn-sepatu-sandal-flat-wanita-yuki/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/marlyn-sepatu-sandal-flat-wanita-yuki/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/marlyn-sepatu-sandal-flat-wanita-yuki.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/marlyn-sepatu-sandal-flat-wanita-yuki.jpg",
+      "link": "https://s.shopee.co.id/6AnmpdLxg8",
+      "tautan_afiliat": "https://s.shopee.co.id/6AnmpdLxg8",
+      "harga": "Rp93.500",
+      "price_text": "Rp93.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam"
+        },
+        {
+          "nama": "Brown",
+          "warna": "Brown"
+        },
+        {
+          "nama": "Burgundy",
+          "warna": "Burgundy"
+        },
+        {
+          "nama": "Biskuit",
+          "warna": "Biskuit"
+        }
+      ],
+      "ukuran": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1235357057%2F40562758097?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6AnmpdLxg8"
+    },
+    {
+      "slug": "luxus-hyunbin-sepatu-wanita-sneakers-lx2024",
+      "nama": "Luxus Hyunbin Sepatu Wanita Sneakers LX2024",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-hyunbin-sepatu-wanita-sneakers-lx2024.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-hyunbin-sepatu-wanita-sneakers-lx2024.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9AROPA92Ml"
+      ],
+      "harga_dari": "Rp164.999",
+      "price_status": "harga terlihat Rp164.999 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Sepatu Wanita",
+      "toko": "Luxus Official Store",
+      "nama_halaman_produk": "Luxus Hyunbin Sepatu Wanita Sepatu Sneakers Sporty Casual - LX2024",
+      "deskripsi": "Sneakers wanita Luxus Hyunbin sporty casual LX2024 5 warna ukuran 36-41.",
+      "tags": [
+        "sneakers wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/luxus-hyunbin-sepatu-wanita-sneakers-lx2024/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/luxus-hyunbin-sepatu-wanita-sneakers-lx2024/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-hyunbin-sepatu-wanita-sneakers-lx2024.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-hyunbin-sepatu-wanita-sneakers-lx2024.jpg",
+      "link": "https://s.shopee.co.id/9AROPA92Ml",
+      "tautan_afiliat": "https://s.shopee.co.id/9AROPA92Ml",
+      "harga": "Rp164.999",
+      "price_text": "Rp164.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Black",
+          "warna": "Black"
+        },
+        {
+          "nama": "Green",
+          "warna": "Green"
+        },
+        {
+          "nama": "Gray",
+          "warna": "Gray"
+        },
+        {
+          "nama": "Khaki",
+          "warna": "Khaki"
+        },
+        {
+          "nama": "White",
+          "warna": "White"
+        }
+      ],
+      "ukuran": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F89563898%2F24329690741?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9AROPA92Ml"
+    },
+    {
+      "slug": "luxus-jiwoo-sepatu-wanita-sneakers-lx2038",
+      "nama": "Luxus Jiwoo Sepatu Wanita Sneakers LX2038",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-jiwoo-sepatu-wanita-sneakers-lx2038.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-jiwoo-sepatu-wanita-sneakers-lx2038.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AUwlzkx5uu"
+      ],
+      "harga_dari": "Rp234.999 - Rp489.999",
+      "price_status": "harga terlihat Rp234.999 - Rp489.999 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Sepatu Wanita",
+      "toko": "Luxus Official Store",
+      "nama_halaman_produk": "Luxus Jiwoo Sepatu Wanita Sepatu Sneakers Sporty Casual - LX2038",
+      "deskripsi": "Sneakers wanita Luxus Jiwoo sporty casual LX2038 3 warna ukuran 36-40.",
+      "tags": [
+        "sneakers wanita"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/luxus-jiwoo-sepatu-wanita-sneakers-lx2038/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/luxus-jiwoo-sepatu-wanita-sneakers-lx2038/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-jiwoo-sepatu-wanita-sneakers-lx2038.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/luxus-jiwoo-sepatu-wanita-sneakers-lx2038.jpg",
+      "link": "https://s.shopee.co.id/AUwlzkx5uu",
+      "tautan_afiliat": "https://s.shopee.co.id/AUwlzkx5uu",
+      "harga": "Rp234.999 - Rp489.999",
+      "price_text": "Rp234.999 - Rp489.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Khaki",
+          "warna": "Khaki"
+        },
+        {
+          "nama": "WHITE",
+          "warna": "WHITE"
+        },
+        {
+          "nama": "BLACK",
+          "warna": "BLACK"
+        }
+      ],
+      "ukuran": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F89563898%2F28860061491?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AUwlzkx5uu"
+    }
+  ]
+}

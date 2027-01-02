@@ -1,0 +1,3646 @@
+{
+  "kategori": "Perawatan & Kecantikan",
+  "slug_kategori": "perawatan-kecantikan",
+  "jumlah_produk": 62,
+  "sumber": "https://katalog-wandi.pages.dev/produk.json",
+  "catatan_link": "link_pendek = link kiriman Wandi; link_olahan = tanpa tag, tambahkan &sub_id=platform-username-produklengkap-kodetoko-kodeproduk sendiri",
+  "produk": [
+    {
+      "slug": "azzura-diamond-bright-sunscreen-spf50-30gr",
+      "nama": "Azzura Diamond Bright Sunscreen SPF 50 PA++++ 30 gr",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/azzura-diamond-bright-sunscreen-spf50-30gr.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/azzura-diamond-bright-sunscreen-spf50-30gr.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AAJLcIjvpG",
+        "https://s.shopee.co.id/AUwiz3Cijx"
+      ],
+      "harga_dari": "Rp36.300",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "AZZURA Diamond Bright Sunscreen 30 gr",
+      "deskripsi": "Sunscreen SPF50 PA++++ 30 gr, 10x vitamin C & ceramide, anti aging & brightening, dermatologist tested, 0% alkohol/parfum/paraben.",
+      "tags": [
+        "azzura",
+        "sunscreen",
+        "spf 50",
+        "vitamin c",
+        "ceramide"
+      ],
+      "catatan_kurasi": "Sunscreen SPF50 PA++++ 30 gr, 10x vitamin C & ceramide, anti aging & brightening, dermatologist tested, 0% alkohol/parfum/paraben. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp36.300.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/azzura-diamond-bright-sunscreen-spf50-30gr/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/azzura-diamond-bright-sunscreen-spf50-30gr/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/azzura-diamond-bright-sunscreen-spf50-30gr.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/azzura-diamond-bright-sunscreen-spf50-30gr.jpg",
+      "link": "https://s.shopee.co.id/AAJLcIjvpG",
+      "tautan_afiliat": "https://s.shopee.co.id/AAJLcIjvpG",
+      "harga": "Rp36.300",
+      "price_text": "Rp36.300",
+      "harga_angka": 36300,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F64474495%2F41721255916?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AAJLcIjvpG"
+    },
+    {
+      "slug": "cetaphil-daily-facial-cleanser-guardian",
+      "nama": "Cetaphil Daily Facial Cleanser",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetaphil-daily-facial-cleanser-guardian.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetaphil-daily-facial-cleanser-guardian.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7pvQpvlpQr"
+      ],
+      "harga_dari": "Rp98.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Guardian Official Shop",
+      "nama_halaman_produk": "Cetaphil Daily Facial Cleanser",
+      "deskripsi": "Pembersih wajah harian Cetaphil, varian 118 ml, 236 ml, dan 473 ml; rentang harga Rp98.000–Rp273.000 tergantung ukuran.",
+      "tags": [
+        "cetaphil",
+        "facial cleanser",
+        "pembersih wajah",
+        "guardian"
+      ],
+      "catatan_kurasi": "Pembersih wajah harian Cetaphil, varian 118 ml, 236 ml, dan 473 ml; rentang harga Rp98.000–Rp273.000 tergantung ukuran. Toko Guardian Official Shop, 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp98.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/cetaphil-daily-facial-cleanser-guardian/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/cetaphil-daily-facial-cleanser-guardian/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetaphil-daily-facial-cleanser-guardian.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetaphil-daily-facial-cleanser-guardian.jpg",
+      "link": "https://s.shopee.co.id/7pvQpvlpQr",
+      "tautan_afiliat": "https://s.shopee.co.id/7pvQpvlpQr",
+      "harga": "Rp98.000",
+      "price_text": "Rp98.000",
+      "harga_angka": 98000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F186214521%2F29403605035?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/7pvQpvlpQr"
+    },
+    {
+      "slug": "glad2glow-ultra-light-sunscreen-gel-spf50",
+      "nama": "Glad2Glow Ultra Light Sunscreen Gel SPF 50 PA+++",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glad2glow-ultra-light-sunscreen-gel-spf50.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glad2glow-ultra-light-sunscreen-gel-spf50.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/W8q6aVgio"
+      ],
+      "harga_dari": "Rp43.100",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Glad2Glow daily moisturizing Ultra Light Sunscreen Gel SPF 50 PA+++",
+      "deskripsi": "Sunscreen gel ultra light daily moisturizing SPF 50 PA+++ 30 g; varian 1/2/3 pcs, rentang harga Rp43.100–Rp105.000.",
+      "tags": [
+        "glad2glow",
+        "sunscreen gel",
+        "spf 50"
+      ],
+      "catatan_kurasi": "Sunscreen gel ultra light daily moisturizing SPF 50 PA+++ 30 g; varian 1/2/3 pcs, rentang harga Rp43.100–Rp105.000. Toko Shopee (nama toko tidak tampil saat dicek), 100RB+ terjual. Harga halaman produk 9 Des 2026: Rp43.100.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/glad2glow-ultra-light-sunscreen-gel-spf50/",
+      "pre_order": true,
+      "jangan_post": true,
+      "catatan_pre_order": "Pre-order — dilarang diposting (Mia, 8-9 Des 2026: pre-order lama sampainya).",
+      "halaman": "https://katalog-wandi.pages.dev/produk/glad2glow-ultra-light-sunscreen-gel-spf50/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glad2glow-ultra-light-sunscreen-gel-spf50.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/glad2glow-ultra-light-sunscreen-gel-spf50.jpg",
+      "link": "https://s.shopee.co.id/W8q6aVgio",
+      "tautan_afiliat": "https://s.shopee.co.id/W8q6aVgio",
+      "harga": "Rp43.100",
+      "price_text": "Rp43.100",
+      "harga_angka": 43100,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1916317050%2F56817574382?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/W8q6aVgio"
+    },
+    {
+      "slug": "hanasui-power-bright-expert-serum-20ml",
+      "nama": "Hanasui Power Bright Expert Serum 20 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-bright-expert-serum-20ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-bright-expert-serum-20ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/50bFT7PlHF"
+      ],
+      "harga_dari": "Rp27.700",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee Mall (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "HANASUI Power Bright Expert Serum 20ml Real 10% Advance Niacinamide Vit E Mencerahkan Memudarkan Noda Hitam",
+      "deskripsi": "Serum brightening 20 ml, 10% advance niacinamide + vit E, mencerahkan dan memudarkan noda hitam, flek, bekas jerawat; BPOM.",
+      "tags": [
+        "hanasui",
+        "brightening serum",
+        "niacinamide 10%"
+      ],
+      "catatan_kurasi": "Serum brightening 20 ml, 10% advance niacinamide + vit E, mencerahkan dan memudarkan noda hitam, flek, bekas jerawat; BPOM. Toko Shopee Mall (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp27.700.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/hanasui-power-bright-expert-serum-20ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-power-bright-expert-serum-20ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-bright-expert-serum-20ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-bright-expert-serum-20ml.jpg",
+      "link": "https://s.shopee.co.id/50bFT7PlHF",
+      "tautan_afiliat": "https://s.shopee.co.id/50bFT7PlHF",
+      "harga": "Rp27.700",
+      "price_text": "Rp27.700",
+      "harga_angka": 27700,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F20628506418?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/50bFT7PlHF"
+    },
+    {
+      "slug": "hanasui-power-retinol-expert-serum-20ml",
+      "nama": "Hanasui Power Retinol Expert Serum 20 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-retinol-expert-serum-20ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-retinol-expert-serum-20ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907OE7S0uY"
+      ],
+      "harga_dari": "Rp47.362",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "[TERLARIS] HANASUI Power Retinol Expert Serum 20ml - Cegah Kerutan Garis Halus Anti Aging",
+      "deskripsi": "Serum retinol 20 ml untuk kerutan & garis halus, anti aging, mengencangkan dan menghaluskan tekstur kulit; skincare malam, BPOM. Varian: serum satuan, 2 pcs, 3 pcs, paket moist/bright; rentang harga Rp47.362–Rp133.204.",
+      "tags": [
+        "hanasui",
+        "retinol serum",
+        "anti aging",
+        "skincare malam"
+      ],
+      "catatan_kurasi": "Serum retinol 20 ml untuk kerutan & garis halus, anti aging, mengencangkan dan menghaluskan tekstur kulit; skincare malam, BPOM. Varian: serum satuan, 2 pcs, 3 pcs, paket moist/bright; rentang harga Rp47.362–Rp133.204. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp47.362.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/hanasui-power-retinol-expert-serum-20ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-power-retinol-expert-serum-20ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-retinol-expert-serum-20ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-power-retinol-expert-serum-20ml.jpg",
+      "link": "https://s.shopee.co.id/907OE7S0uY",
+      "tautan_afiliat": "https://s.shopee.co.id/907OE7S0uY",
+      "harga": "Rp47.362",
+      "price_text": "Rp47.362",
+      "harga_angka": 47362,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F41855279108?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/907OE7S0uY"
+    },
+    {
+      "slug": "hanasui-tone-up-serum-sunscreen-spf40",
+      "nama": "Hanasui Tone Up Serum Sunscreen SPF 40 PA+++",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-tone-up-serum-sunscreen-spf40.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-tone-up-serum-sunscreen-spf40.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7Afk38YEeA"
+      ],
+      "harga_dari": "Rp39.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee Mall (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "[NEW LAUNCH] Hanasui Tone Up Serum Sunscreen - Ringan Instant Mencerahkan Tanpa Dempul, UV Protection, Non Comedogenic",
+      "deskripsi": "Serum sunscreen tone up SPF 40 PA+++ 30 ml, ringan, instant mencerahkan tanpa dempul, non comedogenic; varian 30/50 ml dan paket 2 pcs, rentang harga Rp39.000–Rp72.000.",
+      "tags": [
+        "hanasui",
+        "tone up sunscreen",
+        "spf 40",
+        "serum sunscreen"
+      ],
+      "catatan_kurasi": "Serum sunscreen tone up SPF 40 PA+++ 30 ml, ringan, instant mencerahkan tanpa dempul, non comedogenic; varian 30/50 ml dan paket 2 pcs, rentang harga Rp39.000–Rp72.000. Toko Shopee Mall (nama toko tidak tampil saat dicek), 5RB+ terjual. Harga halaman produk 9 Des 2026: Rp39.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/hanasui-tone-up-serum-sunscreen-spf40/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-tone-up-serum-sunscreen-spf40/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-tone-up-serum-sunscreen-spf40.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-tone-up-serum-sunscreen-spf40.jpg",
+      "link": "https://s.shopee.co.id/7Afk38YEeA",
+      "tautan_afiliat": "https://s.shopee.co.id/7Afk38YEeA",
+      "harga": "Rp39.000",
+      "price_text": "Rp39.000",
+      "harga_angka": 39000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F48963135621?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/7Afk38YEeA"
+    },
+    {
+      "slug": "icvc-lip-balm-rosy-lips-therapy-7g",
+      "nama": "ICVC Lip Balm Rosy Lips Lip Therapy 7 g",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/icvc-lip-balm-rosy-lips-therapy-7g.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/icvc-lip-balm-rosy-lips-therapy-7g.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/60Tmey0NRt"
+      ],
+      "harga_dari": "Rp12.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "ICVC Lip Balm Rosy Lips 7g Lip Therapy Pelembab Bibir Kering Pecah-Pecah Lip Care Moisturizing Pemerah Bibir Natural",
+      "deskripsi": "Lip therapy pelembab bibir kering pecah-pecah, pemerah bibir natural 7 g; varian Original, Brulee, Cocoa, Rosy Lips. Harga dengan voucher flash sale.",
+      "tags": [
+        "icvc",
+        "lip balm",
+        "lip therapy",
+        "pelembab bibir"
+      ],
+      "catatan_kurasi": "Lip therapy pelembab bibir kering pecah-pecah, pemerah bibir natural 7 g; varian Original, Brulee, Cocoa, Rosy Lips. Harga dengan voucher flash sale. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp12.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/icvc-lip-balm-rosy-lips-therapy-7g/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/icvc-lip-balm-rosy-lips-therapy-7g/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/icvc-lip-balm-rosy-lips-therapy-7g.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/icvc-lip-balm-rosy-lips-therapy-7g.jpg",
+      "link": "https://s.shopee.co.id/60Tmey0NRt",
+      "tautan_afiliat": "https://s.shopee.co.id/60Tmey0NRt",
+      "harga": "Rp12.000",
+      "price_text": "Rp12.000",
+      "harga_angka": 12000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F576567678%2F20826983963?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/60Tmey0NRt"
+    },
+    {
+      "slug": "kahf-skin-energizing-brightening-facial-wash-100ml",
+      "nama": "Kahf Skin Energizing and Brightening Facial Wash 100 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-skin-energizing-brightening-facial-wash-100ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-skin-energizing-brightening-facial-wash-100ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AUwC16HxDu"
+      ],
+      "harga_dari": "Rp43.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee Mall (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Kahf Skin Energizing and Brightening Facial Wash Foam 100ml - Sabun Cuci Muka Pria",
+      "deskripsi": "Sabun cuci muka pria gentle cleanser 100 ml, 5x brightening system, niacinamide, symradiance; rentang harga Rp43.500–Rp130.500.",
+      "tags": [
+        "kahf",
+        "facial wash pria",
+        "niacinamide",
+        "brightening"
+      ],
+      "catatan_kurasi": "Sabun cuci muka pria gentle cleanser 100 ml, 5x brightening system, niacinamide, symradiance; rentang harga Rp43.500–Rp130.500. Toko Shopee Mall (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp43.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/kahf-skin-energizing-brightening-facial-wash-100ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kahf-skin-energizing-brightening-facial-wash-100ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-skin-energizing-brightening-facial-wash-100ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-skin-energizing-brightening-facial-wash-100ml.jpg",
+      "link": "https://s.shopee.co.id/AUwC16HxDu",
+      "tautan_afiliat": "https://s.shopee.co.id/AUwC16HxDu",
+      "harga": "Rp43.500",
+      "price_text": "Rp43.500",
+      "harga_angka": 43500,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F326487418%2F5358717104?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AUwC16HxDu"
+    },
+    {
+      "slug": "sonik-scents-skinnice-7x-ceramide-moisturizer-gel",
+      "nama": "Sonik Scents SkinNice 7x Ceramide Moisturizer Gel 50 g",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-7x-ceramide-moisturizer-gel.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-7x-ceramide-moisturizer-gel.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6fjTSID9Se"
+      ],
+      "harga_dari": "Rp13.500",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Sonik Scents SKIN NICE 7x Ceramide Moisturizer Gel 50g/30g Krim Pencerah Kulit Kering Sensitif",
+      "deskripsi": "Moisturizer gel 7x ceramide untuk kulit kering & sensitif, melembabkan dan memperkuat skin barrier; varian 50 g dan 30 g. Harga dengan voucher.",
+      "tags": [
+        "sonik scents",
+        "ceramide moisturizer",
+        "skin barrier"
+      ],
+      "catatan_kurasi": "Moisturizer gel 7x ceramide untuk kulit kering & sensitif, melembabkan dan memperkuat skin barrier; varian 50 g dan 30 g. Harga dengan voucher. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp13.500.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/sonik-scents-skinnice-7x-ceramide-moisturizer-gel/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sonik-scents-skinnice-7x-ceramide-moisturizer-gel/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-7x-ceramide-moisturizer-gel.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-7x-ceramide-moisturizer-gel.jpg",
+      "link": "https://s.shopee.co.id/6fjTSID9Se",
+      "tautan_afiliat": "https://s.shopee.co.id/6fjTSID9Se",
+      "harga": "Rp13.500",
+      "price_text": "Rp13.500",
+      "harga_angka": 13500,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F30447006%2F20494966514?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6fjTSID9Se"
+    },
+    {
+      "slug": "sonik-scents-skinnice-aha-face-toner-200ml",
+      "nama": "Sonik Scents SkinNice AHA Face Toner 200 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-aha-face-toner-200ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-aha-face-toner-200ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1qeDhMExU9"
+      ],
+      "harga_dari": "Rp12.700",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "SONIK SCENTS SKIN NICE Face Toner AHA Hydrating Exfoliating Brightening 200ml – Lactic Acid, Niacinamide & Hyaluronic Acid",
+      "deskripsi": "Face toner AHA 200 ml hydrating, exfoliating, brightening dengan lactic acid, niacinamide, hyaluronic acid. Varian 1/2/3 pcs. Harga dengan voucher flash sale.",
+      "tags": [
+        "sonik scents",
+        "aha toner",
+        "face toner",
+        "niacinamide"
+      ],
+      "catatan_kurasi": "Face toner AHA 200 ml hydrating, exfoliating, brightening dengan lactic acid, niacinamide, hyaluronic acid. Varian 1/2/3 pcs. Harga dengan voucher flash sale. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp12.700.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/sonik-scents-skinnice-aha-face-toner-200ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sonik-scents-skinnice-aha-face-toner-200ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-aha-face-toner-200ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-aha-face-toner-200ml.jpg",
+      "link": "https://s.shopee.co.id/1qeDhMExU9",
+      "tautan_afiliat": "https://s.shopee.co.id/1qeDhMExU9",
+      "harga": "Rp12.700",
+      "price_text": "Rp12.700",
+      "harga_angka": 12700,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F30447006%2F47960370949?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1qeDhMExU9"
+    },
+    {
+      "slug": "sonik-scents-skinnice-body-toner-merah-200ml",
+      "nama": "Sonik Scents SkinNice Body Toner Merah 200 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-body-toner-merah-200ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-body-toner-merah-200ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5fqwG1ACIs",
+        "https://s.shopee.co.id/2qXIHW6B5f"
+      ],
+      "harga_dari": "Rp11.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Sonik Scents Official Store",
+      "nama_halaman_produk": "SONIK SCENTS SKIN NICE BODY TONER MERAH 200 ML, Glycerin, Niacinamide, Glycolic Acid, Allantoin",
+      "deskripsi": "Body toner exfoliating, moisturizing, brightening dengan glycerin, niacinamide, glycolic acid, allantoin. Varian 1/2/3 pcs. Harga dengan voucher.",
+      "tags": [
+        "sonik scents",
+        "body toner",
+        "niacinamide",
+        "glycolic acid"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/sonik-scents-skinnice-body-toner-merah-200ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sonik-scents-skinnice-body-toner-merah-200ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-body-toner-merah-200ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sonik-scents-skinnice-body-toner-merah-200ml.jpg",
+      "link": "https://s.shopee.co.id/5fqwG1ACIs",
+      "tautan_afiliat": "https://s.shopee.co.id/5fqwG1ACIs",
+      "harga": "Rp11.000",
+      "price_text": "Rp11.000",
+      "harga_angka": 11000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F30447006%2F56603546499?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5fqwG1ACIs"
+    },
+    {
+      "slug": "wardah-crystal-secret-all-series",
+      "nama": "Wardah Crystal Secret All Series Lengkap",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-crystal-secret-all-series.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-crystal-secret-all-series.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/50bFT5qpWa"
+      ],
+      "harga_dari": "Rp23.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "WARDAH Crystal Secret All Series Lengkap - Menyamarkan Flek dan Bekas Jerawat Dark Spot Corrector",
+      "deskripsi": "Series lengkap Crystal Secret: cleanser, toner, serum, day & night moisturizer, radiance serum mask; menyamarkan flek & bekas jerawat, skin barrier. Rentang harga Rp23.000–Rp204.000 tergantung item/ukuran.",
+      "tags": [
+        "wardah",
+        "crystal secret",
+        "dark spot",
+        "skincare set"
+      ],
+      "catatan_kurasi": "Series lengkap Crystal Secret: cleanser, toner, serum, day & night moisturizer, radiance serum mask; menyamarkan flek & bekas jerawat, skin barrier. Rentang harga Rp23.000–Rp204.000 tergantung item/ukuran. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp23.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/wardah-crystal-secret-all-series/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-crystal-secret-all-series/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-crystal-secret-all-series.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-crystal-secret-all-series.jpg",
+      "link": "https://s.shopee.co.id/50bFT5qpWa",
+      "tautan_afiliat": "https://s.shopee.co.id/50bFT5qpWa",
+      "harga": "Rp23.000",
+      "price_text": "Rp23.000",
+      "harga_angka": 23000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F28569554226?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/50bFT5qpWa"
+    },
+    {
+      "slug": "wardah-uv-shield-acne-calming-sunscreen-spf35",
+      "nama": "Wardah UV Shield Acne Calming Sunscreen Moisturizer SPF 35 PA+++",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-acne-calming-sunscreen-spf35.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-acne-calming-sunscreen-spf35.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3g5rskkLcA"
+      ],
+      "harga_dari": "Rp33.250",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Wardah Sunscreen UV Shield Acne Calming Sunscreen Moisturizer SPF 35 PA+++ Meredakan Jerawat Ringan",
+      "deskripsi": "Sunscreen moisturizer SPF 35 PA+++ untuk kulit berjerawat, meredakan jerawat ringan, mudah meresap, calming & repair boosting; kemasan 35 ml dan 60 ml.",
+      "tags": [
+        "wardah",
+        "acne calming",
+        "sunscreen",
+        "spf 35"
+      ],
+      "catatan_kurasi": "Sunscreen moisturizer SPF 35 PA+++ untuk kulit berjerawat, meredakan jerawat ringan, mudah meresap, calming & repair boosting; kemasan 35 ml dan 60 ml. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp33.250.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/wardah-uv-shield-acne-calming-sunscreen-spf35/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-uv-shield-acne-calming-sunscreen-spf35/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-acne-calming-sunscreen-spf35.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-acne-calming-sunscreen-spf35.jpg",
+      "link": "https://s.shopee.co.id/3g5rskkLcA",
+      "tautan_afiliat": "https://s.shopee.co.id/3g5rskkLcA",
+      "harga": "Rp33.250",
+      "price_text": "Rp33.250",
+      "harga_angka": 33250,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F25476909498?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3g5rskkLcA"
+    },
+    {
+      "slug": "wardah-uv-shield-bright-c-hydrating-serum-spf35",
+      "nama": "Wardah UV Shield Bright-C Hydrating Sunscreen Serum SPF 35 PA+++ 40 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-bright-c-hydrating-serum-spf35.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-bright-c-hydrating-serum-spf35.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/20xdteWbN1"
+      ],
+      "harga_dari": "Rp41.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Wardah Sunscreen UV Shield Bright C-Hydrating Serum SPF 35 PA++++ Luminescence + Vitamin C + Niacinamide",
+      "deskripsi": "Serum sunscreen SPF 35 PA+++ 40 ml dengan vitamin C + niacinamide, melembabkan dan mencerahkan kulit kusam, bintik hitam, kemerahan, kulit kering.",
+      "tags": [
+        "wardah",
+        "bright-c",
+        "sunscreen serum",
+        "spf 35",
+        "vitamin c"
+      ],
+      "catatan_kurasi": "Serum sunscreen SPF 35 PA+++ 40 ml dengan vitamin C + niacinamide, melembabkan dan mencerahkan kulit kusam, bintik hitam, kemerahan, kulit kering. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp41.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/wardah-uv-shield-bright-c-hydrating-serum-spf35/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-uv-shield-bright-c-hydrating-serum-spf35/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-bright-c-hydrating-serum-spf35.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-bright-c-hydrating-serum-spf35.jpg",
+      "link": "https://s.shopee.co.id/20xdteWbN1",
+      "tautan_afiliat": "https://s.shopee.co.id/20xdteWbN1",
+      "harga": "Rp41.000",
+      "price_text": "Rp41.000",
+      "harga_angka": 41000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F4656131375?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/20xdteWbN1"
+    },
+    {
+      "slug": "wardah-uv-shield-sunscreen-series-spf50",
+      "nama": "Wardah UV Shield Sunscreen Series SPF 50 PA++++",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-sunscreen-series-spf50.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-sunscreen-series-spf50.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6AnCrE4Sau"
+      ],
+      "harga_dari": "Rp38.950",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee Mall (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "WARDAH UV Shield Sunscreen Series SPF 50 PA++++ | Acne Calming Airy Active",
+      "deskripsi": "Sunscreen Wardah UV Shield SPF 50 PA++++, varian Gel, Matte, Aqua, Physical, Acne Calming, Tone Up, Airy Smooth dan paket hemat. Harga dengan voucher.",
+      "tags": [
+        "wardah",
+        "uv shield",
+        "sunscreen",
+        "spf 50",
+        "acne calming"
+      ],
+      "catatan_kurasi": "Sunscreen Wardah UV Shield SPF 50 PA++++, varian Gel, Matte, Aqua, Physical, Acne Calming, Tone Up, Airy Smooth dan paket hemat. Harga dengan voucher. Toko Shopee Mall (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp38.950.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/wardah-uv-shield-sunscreen-series-spf50/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-uv-shield-sunscreen-series-spf50/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-sunscreen-series-spf50.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-sunscreen-series-spf50.jpg",
+      "link": "https://s.shopee.co.id/6AnCrE4Sau",
+      "tautan_afiliat": "https://s.shopee.co.id/6AnCrE4Sau",
+      "harga": "Rp38.950",
+      "price_text": "Rp38.950",
+      "harga_angka": 38950,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F39943822%2F23719359623?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6AnCrE4Sau"
+    },
+    {
+      "slug": "wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml",
+      "nama": "Wardah UV Shield Tinted Tone Up Sunscreen SPF 50 30 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3LT1TzhYKH"
+      ],
+      "harga_dari": "Rp64.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "Wardah Sunscreen UV Shield Tinted Tone Up SPF 50 PA 30 ml - Makeup Primer Base Make Up",
+      "deskripsi": "Sunscreen tone up SPF 50 30 ml sekaligus makeup primer/base makeup, mencerahkan, samarkan noda hitam, tidak lengket, cepat meresap. Varian paket termasuk triple pack; rentang harga Rp64.000–Rp330.000.",
+      "tags": [
+        "wardah",
+        "uv shield",
+        "tone up sunscreen",
+        "spf 50",
+        "makeup primer"
+      ],
+      "catatan_kurasi": "Sunscreen tone up SPF 50 30 ml sekaligus makeup primer/base makeup, mencerahkan, samarkan noda hitam, tidak lengket, cepat meresap. Varian paket termasuk triple pack; rentang harga Rp64.000–Rp330.000. Toko Wardah Official Shop, 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp64.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-uv-shield-tinted-tone-up-sunscreen-spf50-30ml.jpg",
+      "link": "https://s.shopee.co.id/3LT1TzhYKH",
+      "tautan_afiliat": "https://s.shopee.co.id/3LT1TzhYKH",
+      "harga": "Rp64.000",
+      "price_text": "Rp64.000",
+      "harga_angka": 64000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F28609750600?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3LT1TzhYKH"
+    },
+    {
+      "slug": "wardah-lightening-cream-day-night-cream",
+      "nama": "Wardah Lightening Cream Day Cream / Night Cream",
+      "gambar": "img/wardah-lightening-cream-day-night-cream.jpg",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/1CjtCJjW7"
+      ],
+      "harga_dari": "Rp27.682",
+      "price_status": "harga kartu produk Threads 15 Des 2026 (Rp27.682), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil di kartu)",
+      "nama_halaman_produk": "WARDAH LIGHTENING CREAM Day Cream / Night Cream / Mencerahkan Wajah",
+      "deskripsi": "Krim wajah Wardah Lightening Cream varian Day Cream / Night Cream untuk mencerahkan wajah; rating visual 4,5 bintang dari 3271 penilaian di kartu produk.",
+      "tags": [
+        "wardah lightening cream",
+        "day cream",
+        "night cream"
+      ],
+      "catatan_kurasi": "Harga kartu produk Threads 15 Des 2026 sesuai price_status, rating visual 4,5 bintang dari 3271 penilaian (label penilaian terpotong kartu). Nama toko dan jumlah terjual tidak tampil di kartu. Foto produk belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Kartu produk Threads dicek Muse 15 Des 2026; link afiliasi dari Wandi, dimasukkan ke katalog 15 Des 2026 atas perintah Wandi; foto belum ada",
+      "url": "produk/wardah-lightening-cream-day-night-cream/",
+      "harga": "Rp27.682",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1602690899%2F51201215265?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1CjtCJjW7"
+    },
+    {
+      "slug": "makarizo-salon-daily-professional-hair-tonic",
+      "nama": "Makarizo Professional Salon Daily Professional Hair Tonic",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-salon-daily-professional-hair-tonic.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-salon-daily-professional-hair-tonic.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/Lpia5dSuR"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-20",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil di gambar)",
+      "nama_halaman_produk": "Makarizo Professional Salon Daily Professional Hair Tonic",
+      "deskripsi": "Hair tonic Makarizo Professional Salon Daily untuk semua jenis rambut, dengan piroctone olamine, ekstrak ginseng Panax, niacinamide, keratin, collagen, dan pro-vit B5 seperti tertulis di kemasan.",
+      "tags": [
+        "makarizo",
+        "hair tonic",
+        "salon daily",
+        "perawatan rambut",
+        "tonik rambut"
+      ],
+      "catatan_kurasi": "Data dari gambar dan link yang dikirim Wandi 20 Des 2026; harga dan rating tidak dikarang. Cek tautan Shopee untuk detail terbaru.",
+      "sumber_data": "Gambar dan link afiliasi dari Wandi 20 Des 2026; harga belum terverifikasi",
+      "url": "produk/makarizo-salon-daily-professional-hair-tonic/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/makarizo-salon-daily-professional-hair-tonic/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-salon-daily-professional-hair-tonic.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-salon-daily-professional-hair-tonic.jpg",
+      "link": "https://s.shopee.co.id/Lpia5dSuR",
+      "tautan_afiliat": "https://s.shopee.co.id/Lpia5dSuR",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F609875142%2F19177137639?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/Lpia5dSuR"
+    },
+    {
+      "slug": "makarizo-hair-energy-fibertherapy-creambath-100ml",
+      "nama": "Makarizo Hair Energy Fibertherapy Hair & Scalp Creambath Royal Jelly 100ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-fibertherapy-creambath-100ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-fibertherapy-creambath-100ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9pgntZOYB0"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-20",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil di gambar)",
+      "nama_halaman_produk": "Makarizo Hair Energy Fibertherapy Hair & Scalp Creambath Royal Jelly Extract 100ml",
+      "deskripsi": "Creambath rambut dan kulit kepala Makarizo Hair Energy Fibertherapy dengan ekstrak royal jelly dan keratin, untuk rambut kering dan rusak, kemasan 100 ml seperti tertulis di gambar.",
+      "tags": [
+        "makarizo",
+        "creambath",
+        "hair energy",
+        "fibertherapy",
+        "perawatan rambut kering"
+      ],
+      "catatan_kurasi": "Data dari gambar dan link Wandi 20 Des 2026; harga/rating tidak dikarang.",
+      "sumber_data": "Gambar dan link afiliasi dari Wandi 20 Des 2026",
+      "url": "produk/makarizo-hair-energy-fibertherapy-creambath-100ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/makarizo-hair-energy-fibertherapy-creambath-100ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-fibertherapy-creambath-100ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-fibertherapy-creambath-100ml.jpg",
+      "link": "https://s.shopee.co.id/9pgntZOYB0",
+      "tautan_afiliat": "https://s.shopee.co.id/9pgntZOYB0",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F18102367%2F57952025220?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9pgntZOYB0"
+    },
+    {
+      "slug": "makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet",
+      "nama": "Makarizo Hair Energy Fibertherapy Conditioning Shampoo Royal Jelly Sachet 1pcs",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/A00E5xUhCx"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-20",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil di gambar)",
+      "nama_halaman_produk": "Makarizo Hair Energy Fibertherapy Conditioning Shampoo Royal Jelly Extract Sachet",
+      "deskripsi": "Sampo conditioning Makarizo Hair Energy Fibertherapy ekstrak royal jelly dengan keratin dan pH-balanced, untuk rambut kering dan rusak, kemasan sachet 1 pcs seperti di gambar.",
+      "tags": [
+        "makarizo",
+        "shampoo sachet",
+        "hair energy",
+        "royal jelly",
+        "sampo rambut kering"
+      ],
+      "catatan_kurasi": "Data dari gambar dan link Wandi 20 Des 2026; harga/rating tidak dikarang.",
+      "sumber_data": "Gambar dan link afiliasi dari Wandi 20 Des 2026",
+      "url": "produk/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-royal-jelly-sachet.jpg",
+      "link": "https://s.shopee.co.id/A00E5xUhCx",
+      "tautan_afiliat": "https://s.shopee.co.id/A00E5xUhCx",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F140192883%2F25465453497?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/A00E5xUhCx"
+    },
+    {
+      "slug": "makarizo-hair-energy-conditioning-shampoo-aloe-melon-sachet",
+      "nama": "Makarizo Hair Energy Fibertherapy Conditioning Shampoo Aloe & Melon Sachet 1pcs",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-aloe-melon-sachet.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-aloe-melon-sachet.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6VQLvXm9Xt"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi",
+      "last_checked": "2026-12-20",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee",
+      "nama_halaman_produk": "Makarizo Hair Energy Conditioning Shampoo Aloe & Melon Extract Sachet",
+      "deskripsi": "Sampo conditioning Makarizo Hair Energy Fibertherapy ekstrak aloe dan melon dengan keratin, untuk rambut rontok, sachet 1 pcs.",
+      "tags": [
+        "makarizo",
+        "shampoo sachet",
+        "aloe melon",
+        "rambut rontok"
+      ],
+      "catatan_kurasi": "Dari gambar dan link Wandi 20 Des 2026.",
+      "sumber_data": "Gambar dan link Wandi",
+      "url": "produk/makarizo-hair-energy-conditioning-shampoo-aloe-melon-sachet/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/makarizo-hair-energy-conditioning-shampoo-aloe-melon-sachet/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-aloe-melon-sachet.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/makarizo-hair-energy-conditioning-shampoo-aloe-melon-sachet.jpg",
+      "link": "https://s.shopee.co.id/6VQLvXm9Xt",
+      "tautan_afiliat": "https://s.shopee.co.id/6VQLvXm9Xt",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F140192883%2F43060375865?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6VQLvXm9Xt"
+    },
+    {
+      "slug": "hanasui-basic-skincare-set-sunscreen-spf50",
+      "nama": "Hanasui Basic Skincare Set Sunscreen SPF 50 Moisturizer Cleanser",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-basic-skincare-set-sunscreen-spf50.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-basic-skincare-set-sunscreen-spf50.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7Ag5qlLKZn"
+      ],
+      "harga_dari": "Rp68.400",
+      "price_status": "harga terlihat Rp68.400 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "[VIRAL SKINCARE PEMULA] HANASUI Basic Skincare Set - Isi Sunscreen SPF 50 Moisturizer Cleanser Mencerahkan Melembapkan Glowing Merata Sehat Memperbaiki Skin Barrier Menutrisi Kulit Mengurangi Minyak Berlebih",
+      "deskripsi": "Paket skincare dasar Hanasui untuk pemula: sunscreen SPF 50, moisturizer, cleanser. Mencerahkan, melembapkan, memperbaiki skin barrier.",
+      "tags": [
+        "hanasui",
+        "skincare set",
+        "sunscreen spf 50",
+        "skincare pemula"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-basic-skincare-set-sunscreen-spf50/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-basic-skincare-set-sunscreen-spf50/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-basic-skincare-set-sunscreen-spf50.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-basic-skincare-set-sunscreen-spf50.jpg",
+      "link": "https://s.shopee.co.id/7Ag5qlLKZn",
+      "tautan_afiliat": "https://s.shopee.co.id/7Ag5qlLKZn",
+      "harga": "Rp68.400",
+      "price_text": "Rp68.400",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F44317235574?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/7Ag5qlLKZn"
+    },
+    {
+      "slug": "hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam",
+      "nama": "Hanasui Next Level Liplast Cream Matte Tahan Lama 16 Jam",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/50bbH3ogwS"
+      ],
+      "harga_dari": "Rp37.500 - Rp132.789",
+      "price_status": "harga terlihat Rp37.500 - Rp132.789 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "[BEST SELLER] Hanasui Next Level Liplast Cream - Tahan Lama 16 Jam Pigmented Matte Finish Maximum Coverage Ringan Tidak Lengket, Transferproof Foodproof Waterproof Warna Intense Liptint Lipgloss Lipstik Lipstick Makeup Official Store",
+      "deskripsi": "Lip cream Hanasui Next Level Liplast, pigmented matte finish, maximum coverage, ringan tidak lengket, transferproof foodproof waterproof, tahan lama 16 jam.",
+      "tags": [
+        "hanasui liplast",
+        "lip cream matte",
+        "lipstik tahan lama"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-liplast-cream-matte-tahan-lama-16-jam.jpg",
+      "link": "https://s.shopee.co.id/50bbH3ogwS",
+      "tautan_afiliat": "https://s.shopee.co.id/50bbH3ogwS",
+      "harga": "Rp37.500 - Rp132.789",
+      "price_text": "Rp37.500 - Rp132.789",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F24791849576?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/50bbH3ogwS"
+    },
+    {
+      "slug": "hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e",
+      "nama": "Hanasui Mattedorable Lip Cream Velvet Matte Vitamin E",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1LiIuKfd4f"
+      ],
+      "harga_dari": "Rp33.000 - Rp66.000",
+      "price_status": "harga terlihat Rp33.000 - Rp66.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "Hanasui Mattedorable Lip Cream - Velvet Matte Finish Melembabkan Ringan Tahan Lama Pigmented Olive Oil Vitamin E",
+      "deskripsi": "Lip cream Hanasui Mattedorable velvet matte finish, melembabkan, ringan, tahan lama, pigmented, dengan olive oil dan vitamin E.",
+      "tags": [
+        "hanasui mattedorable",
+        "lip cream velvet matte",
+        "lip cream tahan lama"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-velvet-matte-vitamin-e.jpg",
+      "link": "https://s.shopee.co.id/1LiIuKfd4f",
+      "tautan_afiliat": "https://s.shopee.co.id/1LiIuKfd4f",
+      "harga": "Rp33.000 - Rp66.000",
+      "price_text": "Rp33.000 - Rp66.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F14048484730?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1LiIuKfd4f"
+    },
+    {
+      "slug": "hanasui-mattedorable-lip-cream-30-gr",
+      "nama": "Hanasui Mattedorable Lip Cream 30 gr",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-30-gr.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-30-gr.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/A00HEH3h7s"
+      ],
+      "harga_dari": "Rp65.000",
+      "price_status": "harga terlihat Rp65.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "meta cosmetics store",
+      "nama_halaman_produk": "HANASUI Mattedorable Lip Cream, 30 gr - Lipcream matte tahan lama",
+      "deskripsi": "Lip cream matte Hanasui Mattedorable 30 gr, tahan lama.",
+      "tags": [
+        "hanasui mattedorable",
+        "lip cream matte",
+        "lipcream 30 gr"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lip-cream-30-gr/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lip-cream-30-gr/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-30-gr.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-30-gr.jpg",
+      "link": "https://s.shopee.co.id/A00HEH3h7s",
+      "tautan_afiliat": "https://s.shopee.co.id/A00HEH3h7s",
+      "harga": "Rp65.000",
+      "price_text": "Rp65.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F115526491%2F7042391941?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/A00HEH3h7s"
+    },
+    {
+      "slug": "hanasui-mattedorable-lipstick-anti-geser-smudgeproof",
+      "nama": "Hanasui Mattedorable Lipstick Anti Geser Smudgeproof",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lipstick-anti-geser-smudgeproof.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lipstick-anti-geser-smudgeproof.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3VmnULSAnF",
+        "https://s.shopee.co.id/6L7AS3Z79f"
+      ],
+      "harga_dari": "Rp35.000 - Rp37.000",
+      "price_status": "harga terlihat Rp35.000 - Rp37.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "Hanasui Mattedorable Lipstick - Anti Geser Formula Smudgeproof Transferproof Long Lasting Tahan Lama Melembabkan Hidrasi Optimal",
+      "deskripsi": "Lipstick Hanasui Mattedorable anti geser, smudgeproof transferproof long lasting, melembabkan dengan hidrasi optimal.",
+      "tags": [
+        "hanasui lipstick",
+        "lipstik smudgeproof",
+        "lipstik tahan lama"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lipstick-anti-geser-smudgeproof/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lipstick-anti-geser-smudgeproof/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lipstick-anti-geser-smudgeproof.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lipstick-anti-geser-smudgeproof.jpg",
+      "link": "https://s.shopee.co.id/3VmnULSAnF",
+      "tautan_afiliat": "https://s.shopee.co.id/3VmnULSAnF",
+      "harga": "Rp35.000 - Rp37.000",
+      "price_text": "Rp35.000 - Rp37.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F25411934104?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3VmnULSAnF"
+    },
+    {
+      "slug": "hanasui-next-level-blurry-tint-bpom",
+      "nama": "Hanasui Next Level Blurry Tint BPOM",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-blurry-tint-bpom.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-blurry-tint-bpom.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5frI4LS2rs"
+      ],
+      "harga_dari": "Rp23.500",
+      "price_status": "harga terlihat Rp23.500 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "DOMBA_beauty",
+      "nama_halaman_produk": "BPOM Hanasui Next Level Blurry Tint",
+      "deskripsi": "Hanasui Next Level Blurry Tint, BPOM.",
+      "tags": [
+        "hanasui blurry tint",
+        "lip tint",
+        "hanasui next level"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-next-level-blurry-tint-bpom/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-next-level-blurry-tint-bpom/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-blurry-tint-bpom.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-blurry-tint-bpom.jpg",
+      "link": "https://s.shopee.co.id/5frI4LS2rs",
+      "tautan_afiliat": "https://s.shopee.co.id/5frI4LS2rs",
+      "harga": "Rp23.500",
+      "price_text": "Rp23.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1514551074%2F44158111434?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5frI4LS2rs"
+    },
+    {
+      "slug": "hanasui-mattedorable-lip-cream-matte-melembapkan-ringan",
+      "nama": "Hanasui Mattedorable Lip Cream Matte Melembapkan Ringan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/30qWtTgCXr"
+      ],
+      "harga_dari": "Rp61.000 - Rp65.000",
+      "price_status": "harga terlihat Rp61.000 - Rp65.000 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "duniashlmyolshop02",
+      "nama_halaman_produk": "Hanasui Mattedorable Lip Cream - Matte Tahan Lama, Melembapkan, Tekstur Ringan",
+      "deskripsi": "Lip cream Hanasui Mattedorable matte tahan lama, melembapkan, tekstur ringan.",
+      "tags": [
+        "hanasui mattedorable",
+        "lip cream matte",
+        "lip cream ringan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matte-melembapkan-ringan.jpg",
+      "link": "https://s.shopee.co.id/30qWtTgCXr",
+      "tautan_afiliat": "https://s.shopee.co.id/30qWtTgCXr",
+      "harga": "Rp61.000 - Rp65.000",
+      "price_text": "Rp61.000 - Rp65.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F998815167%2F51620137126?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/30qWtTgCXr"
+    },
+    {
+      "slug": "hanasui-mattedorable-lip-cream-matcha-latte-edition",
+      "nama": "Hanasui Mattedorable Lip Cream Matcha Latte Edition",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matcha-latte-edition.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matcha-latte-edition.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6VQP3vtLvf"
+      ],
+      "harga_dari": "Rp32.760",
+      "price_status": "harga terlihat Rp32.760 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "citracosmetic.makassar",
+      "nama_halaman_produk": "Hanasui Mattedorable Lip Cream Matcha Latte Edition",
+      "deskripsi": "Lip cream Hanasui Mattedorable edisi Matcha Latte.",
+      "tags": [
+        "hanasui matcha latte",
+        "lip cream matcha",
+        "hanasui mattedorable"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-mattedorable-lip-cream-matcha-latte-edition/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-mattedorable-lip-cream-matcha-latte-edition/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matcha-latte-edition.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-mattedorable-lip-cream-matcha-latte-edition.jpg",
+      "link": "https://s.shopee.co.id/6VQP3vtLvf",
+      "tautan_afiliat": "https://s.shopee.co.id/6VQP3vtLvf",
+      "harga": "Rp32.760",
+      "price_text": "Rp32.760",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F131118527%2F22183856661?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6VQP3vtLvf"
+    },
+    {
+      "slug": "hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy",
+      "nama": "Hanasui Next Level Hydraglaze Lip Stain PDRN Glossy",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5qAiGjH0Jk"
+      ],
+      "harga_dari": "Rp37.989 - Rp78.125",
+      "price_status": "harga terlihat Rp37.989 - Rp78.125 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "[NEW] Hanasui Next Level Hydraglaze Lip Stain with PDRN Glossy Finish 12H Longlasting Lip Serum Infused - Liptint Lipgloss Lip cream Tahan Lama Warna Intense Coverage Tinggi Tutup Bibir Gelap Transferproof Natural",
+      "deskripsi": "Lip stain Hanasui Next Level Hydraglaze dengan PDRN, glossy finish, 12H longlasting, lip serum infused, warna intense coverage tinggi, transferproof.",
+      "tags": [
+        "hanasui hydraglaze",
+        "lip stain pdrn",
+        "lip tint glossy"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-hydraglaze-lip-stain-pdrn-glossy.jpg",
+      "link": "https://s.shopee.co.id/5qAiGjH0Jk",
+      "tautan_afiliat": "https://s.shopee.co.id/5qAiGjH0Jk",
+      "harga": "Rp37.989 - Rp78.125",
+      "price_text": "Rp37.989 - Rp78.125",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F49269493325?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5qAiGjH0Jk"
+    },
+    {
+      "slug": "wardah-facial-wash-all-series-sabun-cuci-muka",
+      "nama": "Wardah Facial Wash All Series Sabun Cuci Muka",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series-sabun-cuci-muka.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series-sabun-cuci-muka.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1BOsiBpM3G",
+        "https://s.shopee.co.id/6L6d3HbVoc"
+      ],
+      "harga_dari": "Rp23.030",
+      "price_status": "harga terlihat Rp23.030 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Facial Wash All Series - Acnederm, C-Defense, Lightening Lightplus, Perfect Bright Now, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser - Face Wash, Sabun Cuci Muka - Skincare",
+      "deskripsi": "Sabun cuci muka Wardah semua series: Acnederm, C-Defense, Lightening Lightplus, Perfect Bright, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser.",
+      "tags": [
+        "wardah facial wash",
+        "sabun cuci muka",
+        "pembersih wajah wardah",
+        "wardah",
+        "facial wash",
+        "skincare"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22. Sabun cuci muka Wardah semua series: Acnederm, C-Defense, Lightening Lightplus, Perfect Bright, Nature Daily, Crystal Secret, Renew You, Hydra Rose, NMF Amino Gel Cleanser. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp20.500.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-facial-wash-all-series-sabun-cuci-muka/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-facial-wash-all-series-sabun-cuci-muka/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series-sabun-cuci-muka.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-facial-wash-all-series-sabun-cuci-muka.jpg",
+      "link": "https://s.shopee.co.id/1BOsiBpM3G",
+      "tautan_afiliat": "https://s.shopee.co.id/1BOsiBpM3G",
+      "harga": "Rp23.030",
+      "price_text": "Rp23.030",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F26720368293?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1BOsiBpM3G"
+    },
+    {
+      "slug": "wardah-sunscreen-uv-shield-all-series-spf-50",
+      "nama": "Wardah Sunscreen UV Shield All Series SPF 50",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-sunscreen-uv-shield-all-series-spf-50.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-sunscreen-uv-shield-all-series-spf-50.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2VuGIeJc7f",
+        "https://s.shopee.co.id/8AYHExaOu0",
+        "https://s.shopee.co.id/2BHe3uBHa1"
+      ],
+      "harga_dari": "Rp75.411",
+      "price_status": "harga terlihat Rp75.411 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "Wardah Sunscreen UV Shield All Series (Airy Smooth Essential Gel Acne Calming Aqua Fresh Tone Up Physical) Sunscreen SPF 50 PA SPF 35 PA Sunscreen No.1 Sunscreen of the Year - Skincare",
+      "deskripsi": "Sunscreen Wardah UV Shield semua series: Airy Smooth, Essential Gel, Acne Calming, Aqua Fresh, Tone Up, Physical, Bright-C, PDRN; SPF 50 dan SPF 35; tidak lengket, no whitecast, ringan.",
+      "tags": [
+        "wardah sunscreen",
+        "uv shield spf 50",
+        "sunscreen wajah",
+        "wardah",
+        "uv shield",
+        "sunscreen all series",
+        "spf 50"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22. Sunscreen Wardah UV Shield semua series (Airy Smooth, Essential Gel, Acne Calming, Aqua Fresh, Tone Up, Physical, Bright-C, PDRN; SPF 50 & SPF 35). Harga kartu produk Threads 15 Des 2026: Rp40.180-Rp230 ribu lebih, ujung atas terpotong kartu; rating visual 4,5 bintang dari 272473 penilaian (label penilaian terpotong kartu). Nama toko dan jumlah terjual tidak tampil di kartu.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-sunscreen-uv-shield-all-series-spf-50/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-sunscreen-uv-shield-all-series-spf-50/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-sunscreen-uv-shield-all-series-spf-50.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-sunscreen-uv-shield-all-series-spf-50.jpg",
+      "link": "https://s.shopee.co.id/2VuGIeJc7f",
+      "tautan_afiliat": "https://s.shopee.co.id/2VuGIeJc7f",
+      "harga": "Rp75.411",
+      "price_text": "Rp75.411",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F28218154859?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2VuGIeJc7f"
+    },
+    {
+      "slug": "wardah-lip-cream-matte-4-g-warna-intense-tahan-lama",
+      "nama": "Wardah Lip Cream Matte 4 g Warna Intense Tahan Lama",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2BHPu3KLFP"
+      ],
+      "harga_dari": "Rp67.497",
+      "price_status": "harga terlihat Rp67.497 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Lip Cream Matte 4 g Warna Intense Tahan Lama",
+      "deskripsi": "Lip cream matte Wardah 4 g, warna intense, tahan lama.",
+      "tags": [
+        "wardah lip cream",
+        "lip cream matte",
+        "lipstik wardah"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-lip-cream-matte-4-g-warna-intense-tahan-lama.jpg",
+      "link": "https://s.shopee.co.id/2BHPu3KLFP",
+      "tautan_afiliat": "https://s.shopee.co.id/2BHPu3KLFP",
+      "harga": "Rp67.497",
+      "price_text": "Rp67.497",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F8378258321?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2BHPu3KLFP"
+    },
+    {
+      "slug": "wardah-twc-colorfit-velvet-powder-foundation-11-g",
+      "nama": "Wardah TWC Colorfit Velvet Powder Foundation 11 g",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-twc-colorfit-velvet-powder-foundation-11-g.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-twc-colorfit-velvet-powder-foundation-11-g.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/LplihMJLN"
+      ],
+      "harga_dari": "Rp67.130",
+      "price_status": "harga terlihat Rp67.130 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH TWC Colorfit Velvet Powder Foundation 11 g Two Way Cake",
+      "deskripsi": "Two way cake Wardah Colorfit Velvet Powder Foundation 11 g.",
+      "tags": [
+        "wardah two way cake",
+        "bedak wardah",
+        "colorfit velvet"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-twc-colorfit-velvet-powder-foundation-11-g/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-twc-colorfit-velvet-powder-foundation-11-g/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-twc-colorfit-velvet-powder-foundation-11-g.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-twc-colorfit-velvet-powder-foundation-11-g.jpg",
+      "link": "https://s.shopee.co.id/LplihMJLN",
+      "tautan_afiliat": "https://s.shopee.co.id/LplihMJLN",
+      "harga": "Rp67.130",
+      "price_text": "Rp67.130",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F5680847884?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/LplihMJLN"
+    },
+    {
+      "slug": "wardah-gel-moisturizer-series-30-g",
+      "nama": "Wardah Gel Moisturizer Series 30 g",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-gel-moisturizer-series-30-g.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-gel-moisturizer-series-30-g.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9KkaRGnRlV"
+      ],
+      "harga_dari": "Rp57.820",
+      "price_status": "harga terlihat Rp57.820 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Gel Moisturizer Series 30 g",
+      "deskripsi": "Gel moisturizer Wardah series 30 g, pelembab wajah.",
+      "tags": [
+        "wardah moisturizer",
+        "gel moisturizer",
+        "pelembab wajah"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-gel-moisturizer-series-30-g/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-gel-moisturizer-series-30-g/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-gel-moisturizer-series-30-g.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-gel-moisturizer-series-30-g.jpg",
+      "link": "https://s.shopee.co.id/9KkaRGnRlV",
+      "tautan_afiliat": "https://s.shopee.co.id/9KkaRGnRlV",
+      "harga": "Rp57.820",
+      "price_text": "Rp57.820",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F25664563943?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9KkaRGnRlV"
+    },
+    {
+      "slug": "wardah-brightening-crystal-secret-foaming-cleanser-100-ml",
+      "nama": "Wardah Brightening Crystal Secret Foaming Cleanser 100 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-brightening-crystal-secret-foaming-cleanser-100-ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-brightening-crystal-secret-foaming-cleanser-100-ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2gDgV1z177"
+      ],
+      "harga_dari": "Rp42.630",
+      "price_status": "harga terlihat Rp42.630 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Brightening Crystal Secret NMF Amino AHA PHA Clarifying Foaming Cleanser 100 ml",
+      "deskripsi": "Foaming cleanser Wardah Brightening Crystal Secret NMF Amino AHA PHA Clarifying 100 ml, pembersih wajah.",
+      "tags": [
+        "wardah crystal secret",
+        "foaming cleanser",
+        "pembersih wajah"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-brightening-crystal-secret-foaming-cleanser-100-ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-brightening-crystal-secret-foaming-cleanser-100-ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-brightening-crystal-secret-foaming-cleanser-100-ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-brightening-crystal-secret-foaming-cleanser-100-ml.jpg",
+      "link": "https://s.shopee.co.id/2gDgV1z177",
+      "tautan_afiliat": "https://s.shopee.co.id/2gDgV1z177",
+      "harga": "Rp42.630",
+      "price_text": "Rp42.630",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F1080148384?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2gDgV1z177"
+    },
+    {
+      "slug": "handuk-keramas-karakter-cepat-kering-magic-towel-turban",
+      "nama": "Handuk Keramas Karakter Cepat Kering Magic Towel Turban",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-hijau.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-biru.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-ungu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-wine.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-kuning.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-pink.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-hijau.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-ungu.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-biru.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3VmvswCzI2"
+      ],
+      "harga_dari": "Rp27.281",
+      "price_status": "harga terlihat Rp27.281 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "27HH HANDUK KERAMAS HIGHQUALITY KARAKTER CEPAT KERING FASHION WANITA MAGIC TOWEL HAIRTOWEL HANDUK TURBAN MICROBULU",
+      "deskripsi": "Handuk Keramas Karakter Cepat Kering Magic Towel Turban.",
+      "tags": [
+        "handuk",
+        "keramas",
+        "karakter",
+        "cepat",
+        "kering"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/handuk-keramas-karakter-cepat-kering-magic-towel-turban/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/handuk-keramas-karakter-cepat-kering-magic-towel-turban/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg",
+      "link": "https://s.shopee.co.id/3VmvswCzI2",
+      "tautan_afiliat": "https://s.shopee.co.id/3VmvswCzI2",
+      "harga": "Rp27.281",
+      "price_text": "Rp27.281",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "HANDUK A KUNING",
+          "warna": "HANDUK A KUNING",
+          "gambar": ""
+        },
+        {
+          "nama": "A PINK",
+          "warna": "A PINK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-pink.jpg"
+        },
+        {
+          "nama": "A HIJAU",
+          "warna": "A HIJAU",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-hijau.jpg"
+        },
+        {
+          "nama": "A BIRU",
+          "warna": "A BIRU",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-biru.jpg"
+        },
+        {
+          "nama": "A UNGU",
+          "warna": "A UNGU",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-ungu.jpg"
+        },
+        {
+          "nama": "A WINE",
+          "warna": "A WINE",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-a-wine.jpg"
+        },
+        {
+          "nama": "HQ KUNING",
+          "warna": "HQ KUNING",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-kuning.jpg"
+        },
+        {
+          "nama": "HQ PINK",
+          "warna": "HQ PINK",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-pink.jpg"
+        },
+        {
+          "nama": "HQ HIJAU",
+          "warna": "HQ HIJAU",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-hijau.jpg"
+        },
+        {
+          "nama": "HQ UNGU",
+          "warna": "HQ UNGU",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-ungu.jpg"
+        },
+        {
+          "nama": "HQ BIRU",
+          "warna": "HQ BIRU",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-keramas-karakter-cepat-kering-magic-towel-turban-hq-biru.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F699317697%2F20784092053?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3VmvswCzI2"
+    },
+    {
+      "slug": "maybelline-superstay-matte-ink-liquid-lipstick-5ml",
+      "nama": "Maybelline Superstay Matte Ink Liquid Lipstick 5ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maybelline-superstay-matte-ink-liquid-lipstick-5ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maybelline-superstay-matte-ink-liquid-lipstick-5ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2qXIHHPzC0"
+      ],
+      "harga_dari": "Rp85.000",
+      "price_status": "harga terlihat Rp85.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Maybelline Indonesia Official Store",
+      "nama_halaman_produk": "[SHOPEE BEAUTY AWARDS - BEST LIP MAKEUP] MAYBELLINE Superstay Matte Ink Liquid Lipstick 5ml - Lip Cream Matte Transferproof & Waterproof Tahan 16 Jam, tersedia 50+ Shade - dengan manfaat Warna Matte Intens & Tahan hingga 16 Jam",
+      "deskripsi": "Lip cream matte Maybelline Superstay Matte Ink 5ml, transferproof dan waterproof tahan 16 jam, 52 shade.",
+      "tags": [
+        "maybelline",
+        "superstay matte ink",
+        "lip cream matte"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/maybelline-superstay-matte-ink-liquid-lipstick-5ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/maybelline-superstay-matte-ink-liquid-lipstick-5ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maybelline-superstay-matte-ink-liquid-lipstick-5ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maybelline-superstay-matte-ink-liquid-lipstick-5ml.jpg",
+      "link": "https://s.shopee.co.id/2qXIHHPzC0",
+      "tautan_afiliat": "https://s.shopee.co.id/2qXIHHPzC0",
+      "harga": "Rp85.000",
+      "price_text": "Rp85.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "550 TOAST READ BEAN",
+          "warna": "550 TOAST READ BEAN",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maybelline-superstay-matte-ink-liquid-lipstick-5ml-550-toast-read-bean.jpg"
+        },
+        {
+          "nama": "555 CHESTNUT MOCHI",
+          "warna": "555 CHESTNUT MOCHI"
+        },
+        {
+          "nama": "BADDIE-515 Renegade",
+          "warna": "BADDIE-515 Renegade"
+        },
+        {
+          "nama": "BADDIE-510 Charmer",
+          "warna": "BADDIE-510 Charmer"
+        },
+        {
+          "nama": "335 Hustler",
+          "warna": "335 Hustler"
+        },
+        {
+          "nama": "350 Freethinker",
+          "warna": "350 Freethinker",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maybelline-superstay-matte-ink-liquid-lipstick-5ml-350-freethinker.jpg"
+        },
+        {
+          "nama": "355 Shaker",
+          "warna": "355 Shaker",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/maybelline-superstay-matte-ink-liquid-lipstick-5ml-355-shaker.jpg"
+        },
+        {
+          "nama": "360 Discoverer",
+          "warna": "360 Discoverer"
+        },
+        {
+          "nama": "70 Amazonian",
+          "warna": "70 Amazonian"
+        },
+        {
+          "nama": "75 Fighter",
+          "warna": "75 Fighter"
+        },
+        {
+          "nama": "80 Ruler",
+          "warna": "80 Ruler"
+        },
+        {
+          "nama": "65 Seductress",
+          "warna": "65 Seductress"
+        },
+        {
+          "nama": "25 Heroine",
+          "warna": "25 Heroine"
+        },
+        {
+          "nama": "15 Lover",
+          "warna": "15 Lover"
+        },
+        {
+          "nama": "20 Pioneer",
+          "warna": "20 Pioneer"
+        },
+        {
+          "nama": "50 Voyager",
+          "warna": "50 Voyager"
+        },
+        {
+          "nama": "120 Artist",
+          "warna": "120 Artist"
+        },
+        {
+          "nama": "118 Dancer",
+          "warna": "118 Dancer"
+        },
+        {
+          "nama": "115 Founder",
+          "warna": "115 Founder"
+        },
+        {
+          "nama": "135 Globetrotter",
+          "warna": "135 Globetrotter"
+        },
+        {
+          "nama": "117 Groundbreaker",
+          "warna": "117 Groundbreaker"
+        },
+        {
+          "nama": "125 Inspirer",
+          "warna": "125 Inspirer"
+        },
+        {
+          "nama": "130 Selfstarter",
+          "warna": "130 Selfstarter"
+        },
+        {
+          "nama": "220 Ambitious",
+          "warna": "220 Ambitious"
+        },
+        {
+          "nama": "205 Assertive",
+          "warna": "205 Assertive"
+        },
+        {
+          "nama": "225 Delicate",
+          "warna": "225 Delicate"
+        },
+        {
+          "nama": "245 Seeker",
+          "warna": "245 Seeker"
+        },
+        {
+          "nama": "230 Transformer",
+          "warna": "230 Transformer"
+        },
+        {
+          "nama": "210 Versatile",
+          "warna": "210 Versatile"
+        },
+        {
+          "nama": "150 Savant",
+          "warna": "150 Savant"
+        },
+        {
+          "nama": "170 Initiator",
+          "warna": "170 Initiator"
+        },
+        {
+          "nama": "285 GRITTY",
+          "warna": "285 GRITTY"
+        },
+        {
+          "nama": "305 UNCONVENTIONAL",
+          "warna": "305 UNCONVENTIONAL"
+        },
+        {
+          "nama": "315 EXTRAORDINARY",
+          "warna": "315 EXTRAORDINARY"
+        },
+        {
+          "nama": "175 Ringleader",
+          "warna": "175 Ringleader"
+        },
+        {
+          "nama": "365 BARU ENTHUSIAST",
+          "warna": "365 BARU ENTHUSIAST"
+        },
+        {
+          "nama": "370 BARU OVERSEER",
+          "warna": "370 BARU OVERSEER"
+        },
+        {
+          "nama": "375 BARU PEACEKEEPER",
+          "warna": "375 BARU PEACEKEEPER"
+        },
+        {
+          "nama": "380 BARU ENCHANTER",
+          "warna": "380 BARU ENCHANTER"
+        },
+        {
+          "nama": "385 BARU VALIDATOR",
+          "warna": "385 BARU VALIDATOR"
+        },
+        {
+          "nama": "60 POET",
+          "warna": "60 POET"
+        },
+        {
+          "nama": "160 MOVER",
+          "warna": "160 MOVER"
+        },
+        {
+          "nama": "180 REVOLUTIONARY",
+          "warna": "180 REVOLUTIONARY"
+        },
+        {
+          "nama": "325 SHOT CALLER",
+          "warna": "325 SHOT CALLER"
+        },
+        {
+          "nama": "340 EXHILARATOR",
+          "warna": "340 EXHILARATOR"
+        },
+        {
+          "nama": "500 INSIDER",
+          "warna": "500 INSIDER"
+        },
+        {
+          "nama": "505 ENTERTAINER",
+          "warna": "505 ENTERTAINER"
+        },
+        {
+          "nama": "520 CHAMPION",
+          "warna": "520 CHAMPION"
+        },
+        {
+          "nama": "530 WARRIOR",
+          "warna": "530 WARRIOR"
+        },
+        {
+          "nama": "535 WILDCARD",
+          "warna": "535 WILDCARD"
+        },
+        {
+          "nama": "545 DISRUPTER",
+          "warna": "545 DISRUPTER"
+        },
+        {
+          "nama": "155 PATHFINDER",
+          "warna": "155 PATHFINDER"
+        }
+      ],
+      "ukuran": [
+        "5ml"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F62582411%2F1835009883?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2qXIHHPzC0"
+    },
+    {
+      "slug": "omg-oh-my-glam-mattelast-lip-cream",
+      "nama": "OMG Oh My Glam Mattelast Lip Cream",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7fcY2IuOX9"
+      ],
+      "harga_dari": "Rp19.155",
+      "price_status": "harga terlihat Rp19.155 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "MoonLight Baby Shop",
+      "nama_halaman_produk": "OMG Oh My Glam Mattelast Lip Cream - Warna Intens, Ombre Approved Lebih Melembabkan",
+      "deskripsi": "Lip cream matte OMG Oh My Glam Mattelast warna intens, ombre approved, lebih melembabkan, 30 varian.",
+      "tags": [
+        "omg",
+        "mattelast",
+        "lip cream"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/omg-oh-my-glam-mattelast-lip-cream/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/omg-oh-my-glam-mattelast-lip-cream/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream.jpg",
+      "link": "https://s.shopee.co.id/7fcY2IuOX9",
+      "tautan_afiliat": "https://s.shopee.co.id/7fcY2IuOX9",
+      "harga": "Rp19.155",
+      "price_text": "Rp19.155",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "OMG 01 Dreamy",
+          "warna": "OMG 01 Dreamy"
+        },
+        {
+          "nama": "OMG 04 Sunset",
+          "warna": "OMG 04 Sunset"
+        },
+        {
+          "nama": "OMG 10 Shell",
+          "warna": "OMG 10 Shell"
+        },
+        {
+          "nama": "OMG 11 Bumble",
+          "warna": "OMG 11 Bumble",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-11-bumble.jpg"
+        },
+        {
+          "nama": "OMG 12 Scarlet",
+          "warna": "OMG 12 Scarlet",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-12-scarlet.jpg"
+        },
+        {
+          "nama": "OMG 13 Latte",
+          "warna": "OMG 13 Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-13-latte.jpg"
+        },
+        {
+          "nama": "OMG 14 Cappucino",
+          "warna": "OMG 14 Cappucino",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-14-cappucino.jpg"
+        },
+        {
+          "nama": "OMG 15 Espresso",
+          "warna": "OMG 15 Espresso",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-15-espresso.jpg"
+        },
+        {
+          "nama": "OMG 18 Luxe",
+          "warna": "OMG 18 Luxe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-18-luxe.jpg"
+        },
+        {
+          "nama": "OMG 19 Spiced",
+          "warna": "OMG 19 Spiced",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-19-spiced.jpg"
+        },
+        {
+          "nama": "OMG 20 Blossom",
+          "warna": "OMG 20 Blossom",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-20-blossom.jpg"
+        },
+        {
+          "nama": "OMG 21 Passion",
+          "warna": "OMG 21 Passion",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-21-passion.jpg"
+        },
+        {
+          "nama": "OMG 22 Crushed",
+          "warna": "OMG 22 Crushed",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-22-crushed.jpg"
+        },
+        {
+          "nama": "OMG 23 Rose",
+          "warna": "OMG 23 Rose",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-23-rose.jpg"
+        },
+        {
+          "nama": "OMG 24 Berry",
+          "warna": "OMG 24 Berry",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-24-berry.jpg"
+        },
+        {
+          "nama": "OMG 25 Ruby",
+          "warna": "OMG 25 Ruby",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-25-ruby.jpg"
+        },
+        {
+          "nama": "OMG 26 EXTRA",
+          "warna": "OMG 26 EXTRA",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-26-extra.jpg"
+        },
+        {
+          "nama": "OMG 27 Strike",
+          "warna": "OMG 27 Strike",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-27-strike.jpg"
+        },
+        {
+          "nama": "OMG 28 Cromboloni",
+          "warna": "OMG 28 Cromboloni",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-28-cromboloni.jpg"
+        },
+        {
+          "nama": "OMG 29 Berry Pancake",
+          "warna": "OMG 29 Berry Pancake",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-29-berry-pancake.jpg"
+        },
+        {
+          "nama": "OMG 30 Cookie Bomb",
+          "warna": "OMG 30 Cookie Bomb",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-30-cookie-bomb.jpg"
+        },
+        {
+          "nama": "OMG 31 Iconic",
+          "warna": "OMG 31 Iconic",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-31-iconic.jpg"
+        },
+        {
+          "nama": "OMG 32 Charming",
+          "warna": "OMG 32 Charming",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-32-charming.jpg"
+        },
+        {
+          "nama": "OMG 33 Fearless",
+          "warna": "OMG 33 Fearless",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-33-fearless.jpg"
+        },
+        {
+          "nama": "OMG 34 Sassy",
+          "warna": "OMG 34 Sassy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-34-sassy.jpg"
+        },
+        {
+          "nama": "OMG TINT 01 Crepe",
+          "warna": "OMG TINT 01 Crepe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-01-crepe.jpg"
+        },
+        {
+          "nama": "OMG TINT 02 Sienna",
+          "warna": "OMG TINT 02 Sienna",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-02-sienna.jpg"
+        },
+        {
+          "nama": "OMG TINT 03 Spring",
+          "warna": "OMG TINT 03 Spring",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-03-spring.jpg"
+        },
+        {
+          "nama": "OMG TINT 04 Burgundy",
+          "warna": "OMG TINT 04 Burgundy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-04-burgundy.jpg"
+        },
+        {
+          "nama": "OMG TINT 05 Caramel",
+          "warna": "OMG TINT 05 Caramel",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-oh-my-glam-mattelast-lip-cream-omg-tint-05-caramel.jpg"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F38076091%2F22358999301?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/7fcY2IuOX9"
+    },
+    {
+      "slug": "hohoisyou-bulu-mata-tanpa-lem",
+      "nama": "HOHOISYOU Bulu Mata tanpa Lem",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSnhSzKvn"
+      ],
+      "harga_dari": "Rp29.900 - Rp38.900",
+      "price_status": "harga terlihat Rp29.900 - Rp38.900 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "HOHOISYOU Official Store",
+      "nama_halaman_produk": "HOHOISYOU Bulu Mata tanpa Lem - Model Variatif",
+      "deskripsi": "Bulu mata palsu HOHOISYOU tanpa lem, model variatif 33 gaya, pilihan dengan pinset.",
+      "tags": [
+        "hohoisyou",
+        "bulu mata tanpa lem",
+        "bulu mata palsu"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hohoisyou-bulu-mata-tanpa-lem/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hohoisyou-bulu-mata-tanpa-lem/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem.jpg",
+      "link": "https://s.shopee.co.id/gSnhSzKvn",
+      "tautan_afiliat": "https://s.shopee.co.id/gSnhSzKvn",
+      "harga": "Rp29.900 - Rp38.900",
+      "price_text": "Rp29.900 - Rp38.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PUPPY",
+          "warna": "PUPPY"
+        },
+        {
+          "nama": "Double Flame",
+          "warna": "Double Flame",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-double-flame.jpg"
+        },
+        {
+          "nama": "Sunflower",
+          "warna": "Sunflower",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-sunflower.jpg"
+        },
+        {
+          "nama": "Flaming Tassel",
+          "warna": "Flaming Tassel",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-flaming-tassel.jpg"
+        },
+        {
+          "nama": "Snowflake",
+          "warna": "Snowflake",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-snowflake.jpg"
+        },
+        {
+          "nama": "Fox Eye",
+          "warna": "Fox Eye",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-fox-eye.jpg"
+        },
+        {
+          "nama": "Gaya Mermaid",
+          "warna": "Gaya Mermaid",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-gaya-mermaid.jpg"
+        },
+        {
+          "nama": "3 Steps",
+          "warna": "3 Steps",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-3-steps.jpg"
+        },
+        {
+          "nama": "Model Kelinci Imut",
+          "warna": "Model Kelinci Imut",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-model-kelinci-imut.jpg"
+        },
+        {
+          "nama": "Manga Noir",
+          "warna": "Manga Noir",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-manga-noir.jpg"
+        },
+        {
+          "nama": "Maple",
+          "warna": "Maple",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-maple.jpg"
+        },
+        {
+          "nama": "Fairy",
+          "warna": "Fairy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-fairy.jpg"
+        },
+        {
+          "nama": "Dolly Cat",
+          "warna": "Dolly Cat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-dolly-cat.jpg"
+        },
+        {
+          "nama": "Rusa Mini",
+          "warna": "Rusa Mini",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-rusa-mini.jpg"
+        },
+        {
+          "nama": "Lili",
+          "warna": "Lili",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-lili.jpg"
+        },
+        {
+          "nama": "Kipas Bulu",
+          "warna": "Kipas Bulu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-kipas-bulu.jpg"
+        },
+        {
+          "nama": "medusa",
+          "warna": "medusa",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-medusa.jpg"
+        },
+        {
+          "nama": "PUPPY+Pinset",
+          "warna": "PUPPY+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-puppy-pinset.jpg"
+        },
+        {
+          "nama": "DoubleFlame+Pinset",
+          "warna": "DoubleFlame+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-doubleflame-pinset.jpg"
+        },
+        {
+          "nama": "Sunflower+Pinset",
+          "warna": "Sunflower+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-sunflower-pinset.jpg"
+        },
+        {
+          "nama": "FlamingTassel+Pinset",
+          "warna": "FlamingTassel+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-flamingtassel-pinset.jpg"
+        },
+        {
+          "nama": "Snowflake+Pinset",
+          "warna": "Snowflake+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-snowflake-pinset.jpg"
+        },
+        {
+          "nama": "Fox Eye+Pinset",
+          "warna": "Fox Eye+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-fox-eye-pinset.jpg"
+        },
+        {
+          "nama": "Mermaid+Pinset",
+          "warna": "Mermaid+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-mermaid-pinset.jpg"
+        },
+        {
+          "nama": "3 Steps+Pinset",
+          "warna": "3 Steps+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-3-steps-pinset.jpg"
+        },
+        {
+          "nama": "KelinciImut+Pinset",
+          "warna": "KelinciImut+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-kelinciimut-pinset.jpg"
+        },
+        {
+          "nama": "Manga Noir+Pinset",
+          "warna": "Manga Noir+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-manga-noir-pinset.jpg"
+        },
+        {
+          "nama": "Maple+Pinset",
+          "warna": "Maple+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-maple-pinset.jpg"
+        },
+        {
+          "nama": "Fairy+Pinset",
+          "warna": "Fairy+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-fairy-pinset.jpg"
+        },
+        {
+          "nama": "Dolly Cat+Pinset",
+          "warna": "Dolly Cat+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-dolly-cat-pinset.jpg"
+        },
+        {
+          "nama": "Rusa Mini+pinset",
+          "warna": "Rusa Mini+pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-rusa-mini-pinset.jpg"
+        },
+        {
+          "nama": "Lili+pinset",
+          "warna": "Lili+pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-lili-pinset.jpg"
+        },
+        {
+          "nama": "Kipas Bulu+Pinset",
+          "warna": "Kipas Bulu+Pinset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hohoisyou-bulu-mata-tanpa-lem-kipas-bulu-pinset.jpg"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1691297701%2F48411693406?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/gSnhSzKvn"
+    },
+    {
+      "slug": "omg-mattelast-lip-cream-2-9-g-merah-jingga",
+      "nama": "OMG Mattelast Lip Cream 2.9 g Merah Jingga",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/907vcnJJDR"
+      ],
+      "harga_dari": "Rp29.300 - Rp31.800",
+      "price_status": "harga terlihat Rp29.300 - Rp31.800 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Merah Jingga Official Store",
+      "nama_halaman_produk": "OMG OH MY GLAM Mattelast Lip Cream 2.9 g - Lip Cream Matte | Merah Jingga Official",
+      "deskripsi": "Lip cream matte OMG Oh My Glam Mattelast 2.9 g, 26 varian warna.",
+      "tags": [
+        "omg",
+        "mattelast",
+        "lip cream"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/omg-mattelast-lip-cream-2-9-g-merah-jingga/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/omg-mattelast-lip-cream-2-9-g-merah-jingga/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga.jpg",
+      "link": "https://s.shopee.co.id/907vcnJJDR",
+      "tautan_afiliat": "https://s.shopee.co.id/907vcnJJDR",
+      "harga": "Rp29.300 - Rp31.800",
+      "price_text": "Rp29.300 - Rp31.800",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "01 Dreamy",
+          "warna": "01 Dreamy"
+        },
+        {
+          "nama": "04 Sunset",
+          "warna": "04 Sunset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-04-sunset.jpg"
+        },
+        {
+          "nama": "10 Shell",
+          "warna": "10 Shell",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-10-shell.jpg"
+        },
+        {
+          "nama": "11 Bumble",
+          "warna": "11 Bumble",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-11-bumble.jpg"
+        },
+        {
+          "nama": "12 Scarlet",
+          "warna": "12 Scarlet",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-12-scarlet.jpg"
+        },
+        {
+          "nama": "13. Latte",
+          "warna": "13. Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-13-latte.jpg"
+        },
+        {
+          "nama": "14. Cappucino",
+          "warna": "14. Cappucino",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-14-cappucino.jpg"
+        },
+        {
+          "nama": "15. Espresso",
+          "warna": "15. Espresso",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-15-espresso.jpg"
+        },
+        {
+          "nama": "18. Luxe",
+          "warna": "18. Luxe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-18-luxe.jpg"
+        },
+        {
+          "nama": "19. Spiced",
+          "warna": "19. Spiced",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-19-spiced.jpg"
+        },
+        {
+          "nama": "20 Blossom",
+          "warna": "20 Blossom",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-20-blossom.jpg"
+        },
+        {
+          "nama": "21. Passion",
+          "warna": "21. Passion",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-21-passion.jpg"
+        },
+        {
+          "nama": "22. Crushed",
+          "warna": "22. Crushed",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-22-crushed.jpg"
+        },
+        {
+          "nama": "23. Rose",
+          "warna": "23. Rose",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-23-rose.jpg"
+        },
+        {
+          "nama": "24. Berry",
+          "warna": "24. Berry",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-24-berry.jpg"
+        },
+        {
+          "nama": "25. Ruby",
+          "warna": "25. Ruby",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-25-ruby.jpg"
+        },
+        {
+          "nama": "26. Extra",
+          "warna": "26. Extra",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-26-extra.jpg"
+        },
+        {
+          "nama": "27. Strike",
+          "warna": "27. Strike",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-27-strike.jpg"
+        },
+        {
+          "nama": "03 Flame",
+          "warna": "03 Flame",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-03-flame.jpg"
+        },
+        {
+          "nama": "28 Cromboloni",
+          "warna": "28 Cromboloni",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-28-cromboloni.jpg"
+        },
+        {
+          "nama": "29 Barry pancake",
+          "warna": "29 Barry pancake",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-29-barry-pancake.jpg"
+        },
+        {
+          "nama": "30 Cookie bomb",
+          "warna": "30 Cookie bomb",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-30-cookie-bomb.jpg"
+        },
+        {
+          "nama": "OMG 31 Iconic",
+          "warna": "OMG 31 Iconic",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-omg-31-iconic.jpg"
+        },
+        {
+          "nama": "OMG 32 Charming",
+          "warna": "OMG 32 Charming",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-omg-32-charming.jpg"
+        },
+        {
+          "nama": "OMG 33 Fearless",
+          "warna": "OMG 33 Fearless",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-omg-33-fearless.jpg"
+        },
+        {
+          "nama": "OMG 34 Sassy",
+          "warna": "OMG 34 Sassy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-merah-jingga-omg-34-sassy.jpg"
+        }
+      ],
+      "ukuran": [
+        "2.9 g"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1346168602%2F29911708676?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/907vcnJJDR"
+    },
+    {
+      "slug": "duzi-skin-nutrition-toner-100ml",
+      "nama": "DUZI Skin Nutrition Toner 100ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/20yBHx6NSr"
+      ],
+      "harga_dari": "Rp26.000 - Rp50.000",
+      "price_status": "harga terlihat Rp26.000 - Rp50.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Duzi Official Store",
+      "nama_halaman_produk": "[NEW] DUZI SKIN NUTRITION TONER – Brightening, Hydrating & Skin Barrier Care",
+      "deskripsi": "Toner DUZI Skin Nutrition brightening, hydrating, dan skin barrier care, pilihan set 1 pcs dan 2 pcs.",
+      "tags": [
+        "duzi",
+        "toner",
+        "skin barrier"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/duzi-skin-nutrition-toner-100ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/duzi-skin-nutrition-toner-100ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml.jpg",
+      "link": "https://s.shopee.co.id/20yBHx6NSr",
+      "tautan_afiliat": "https://s.shopee.co.id/20yBHx6NSr",
+      "harga": "Rp26.000 - Rp50.000",
+      "price_text": "Rp26.000 - Rp50.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Set 1 pcs",
+          "warna": "Set 1 pcs",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml-set-1-pcs.jpg"
+        },
+        {
+          "nama": "Set 2 pcs",
+          "warna": "Set 2 pcs",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/duzi-skin-nutrition-toner-100ml-set-2-pcs.jpg"
+        }
+      ],
+      "ukuran": [
+        "100ml"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1135631643%2F47814238094?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/20yBHx6NSr"
+    },
+    {
+      "slug": "omg-mattelast-lip-cream-2-9-g-omg-beauty",
+      "nama": "OMG Mattelast Lip Cream 2.9 g OMG Beauty",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ARLpBleux"
+      ],
+      "harga_dari": "Rp28.616",
+      "price_status": "harga terlihat Rp28.616 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "OMG Beauty Official Shop",
+      "nama_halaman_produk": "OMG OH MY GLAM Mattelast Lip Cream 2.9 g - Lip Cream Matte Dengan Warna Intense, Tahan Lama & Ringan",
+      "deskripsi": "Lip cream matte OMG Oh My Glam Mattelast 2.9 g warna intense, tahan lama dan ringan, 30 varian.",
+      "tags": [
+        "omg",
+        "mattelast",
+        "lip cream"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/omg-mattelast-lip-cream-2-9-g-omg-beauty/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/omg-mattelast-lip-cream-2-9-g-omg-beauty/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty.jpg",
+      "link": "https://s.shopee.co.id/9ARLpBleux",
+      "tautan_afiliat": "https://s.shopee.co.id/9ARLpBleux",
+      "harga": "Rp28.616",
+      "price_text": "Rp28.616",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "01 Dreamy",
+          "warna": "01 Dreamy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-01-dreamy.jpg"
+        },
+        {
+          "nama": "04 Sunset",
+          "warna": "04 Sunset",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-04-sunset.jpg"
+        },
+        {
+          "nama": "10 Shell",
+          "warna": "10 Shell",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-10-shell.jpg"
+        },
+        {
+          "nama": "11 Bumble",
+          "warna": "11 Bumble",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-11-bumble.jpg"
+        },
+        {
+          "nama": "12 Scarlet",
+          "warna": "12 Scarlet",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-12-scarlet.jpg"
+        },
+        {
+          "nama": "13 Latte",
+          "warna": "13 Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-13-latte.jpg"
+        },
+        {
+          "nama": "14 Cappuccino",
+          "warna": "14 Cappuccino",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-14-cappuccino.jpg"
+        },
+        {
+          "nama": "15 Espresso",
+          "warna": "15 Espresso",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-15-espresso.jpg"
+        },
+        {
+          "nama": "18 Luxe",
+          "warna": "18 Luxe",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-18-luxe.jpg"
+        },
+        {
+          "nama": "19 Spiced",
+          "warna": "19 Spiced",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-19-spiced.jpg"
+        },
+        {
+          "nama": "20 Blossom",
+          "warna": "20 Blossom",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-20-blossom.jpg"
+        },
+        {
+          "nama": "21 Passion",
+          "warna": "21 Passion",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-21-passion.jpg"
+        },
+        {
+          "nama": "22 Crushed",
+          "warna": "22 Crushed",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-22-crushed.jpg"
+        },
+        {
+          "nama": "23 Rose",
+          "warna": "23 Rose",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-23-rose.jpg"
+        },
+        {
+          "nama": "24 Berry",
+          "warna": "24 Berry",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-24-berry.jpg"
+        },
+        {
+          "nama": "25 Ruby",
+          "warna": "25 Ruby",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-25-ruby.jpg"
+        },
+        {
+          "nama": "26 Extra",
+          "warna": "26 Extra",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-26-extra.jpg"
+        },
+        {
+          "nama": "27 Strike",
+          "warna": "27 Strike",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-27-strike.jpg"
+        },
+        {
+          "nama": "28 Cromboloni",
+          "warna": "28 Cromboloni",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-28-cromboloni.jpg"
+        },
+        {
+          "nama": "29 BerryPancake",
+          "warna": "29 BerryPancake",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-29-berrypancake.jpg"
+        },
+        {
+          "nama": "30 Cookie Bomb",
+          "warna": "30 Cookie Bomb",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-30-cookie-bomb.jpg"
+        },
+        {
+          "nama": "31 Iconic - NEW!",
+          "warna": "31 Iconic - NEW!",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-31-iconic-new.jpg"
+        },
+        {
+          "nama": "32 Charming - NEW!",
+          "warna": "32 Charming - NEW!",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-32-charming-new.jpg"
+        },
+        {
+          "nama": "33 Fearless - NEW!",
+          "warna": "33 Fearless - NEW!",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-33-fearless-new.jpg"
+        },
+        {
+          "nama": "34 Sassy - NEW!",
+          "warna": "34 Sassy - NEW!",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-34-sassy-new.jpg"
+        },
+        {
+          "nama": "Deep Coffee 14+15",
+          "warna": "Deep Coffee 14+15",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-deep-coffee-14-15.jpg"
+        },
+        {
+          "nama": "Bold Coffee 13+15",
+          "warna": "Bold Coffee 13+15",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-bold-coffee-13-15.jpg"
+        },
+        {
+          "nama": "Iconic OMG 12+13",
+          "warna": "Iconic OMG 12+13",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-iconic-omg-12-13.jpg"
+        },
+        {
+          "nama": "Lip Gloss",
+          "warna": "Lip Gloss",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-lip-gloss.jpg"
+        },
+        {
+          "nama": "[6 Pcs] Lipcream",
+          "warna": "[6 Pcs] Lipcream",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/omg-mattelast-lip-cream-2-9-g-omg-beauty-6-pcs-lipcream.jpg"
+        }
+      ],
+      "ukuran": [
+        "2.9 g"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F401724234%2F24628069402?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9ARLpBleux"
+    },
+    {
+      "slug": "hanasui-next-level-butter-balm",
+      "nama": "Hanasui Next Level Butter Balm",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4LM64KD4bj",
+        "https://s.shopee.co.id/907OE1Q2PJ"
+      ],
+      "harga_dari": "Rp35.000 - Rp132.009",
+      "price_status": "harga terlihat Rp35.000 - Rp132.009 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "[BEST SELLER] Hanasui Next Level Butter Balm - Color Tinted Lip Balm Melembabkan & Mencerahkan Bibir Lightweight & Cover Bibir Gelap Hyper Gloss Lip Care Color Lip Serum Bibir Hitam Jadi Pink Colorfit Lip Treatment Lipgloss Liptint Lip Oil Lip Cream",
+      "deskripsi": "Color tinted lip balm melembabkan & mencerahkan bibir, lightweight, cover bibir gelap, hyper gloss. Shade 01 Butterly Pink, 02 Peach Better, 03 Maple Waffle, 04 Mellow Rose, 05 Rosy Milk, 06 Cherry Pop.",
+      "tags": [
+        "hanasui",
+        "butter balm",
+        "lip balm",
+        "tinted lip balm",
+        "lip tint"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya. Color tinted lip balm melembabkan & mencerahkan bibir, lightweight, cover bibir gelap, hyper gloss. Shade 01 Butterly Pink, 02 Peach Better, 03 Maple Waffle, 04 Mellow Rose, 05 Rosy Milk, 06 Cherry Pop. Toko Shopee Mall (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp30.200.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-next-level-butter-balm/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-next-level-butter-balm/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm.jpg",
+      "link": "https://s.shopee.co.id/4LM64KD4bj",
+      "tautan_afiliat": "https://s.shopee.co.id/4LM64KD4bj",
+      "harga": "Rp35.000 - Rp132.009",
+      "price_text": "Rp35.000 - Rp132.009",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "01 Nerdy",
+          "warna": "01 Nerdy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-01-nerdy.jpg"
+        },
+        {
+          "nama": "02 Witty",
+          "warna": "02 Witty",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-02-witty.jpg"
+        },
+        {
+          "nama": "03 Sassy",
+          "warna": "03 Sassy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-03-sassy.jpg"
+        },
+        {
+          "nama": "04 Whimsy",
+          "warna": "04 Whimsy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-04-whimsy.jpg"
+        },
+        {
+          "nama": "05 Artsy",
+          "warna": "05 Artsy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-05-artsy.jpg"
+        },
+        {
+          "nama": "06 Pretty",
+          "warna": "06 Pretty",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-06-pretty.jpg"
+        },
+        {
+          "nama": "03Sassy +CushionN30",
+          "warna": "03Sassy +CushionN30",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-03sassy-cushionn30.jpg"
+        },
+        {
+          "nama": "06Pretty+ 08GuavaJam",
+          "warna": "06Pretty+ 08GuavaJam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-06pretty-08guavajam.jpg"
+        },
+        {
+          "nama": "02Witty +07 PlumRose",
+          "warna": "02Witty +07 PlumRose",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-next-level-butter-balm-02witty-07-plumrose.jpg"
+        },
+        {
+          "nama": "03Sassy+06PetalBlush",
+          "warna": "03Sassy+06PetalBlush"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F28776875950?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4LM64KD4bj"
+    },
+    {
+      "slug": "scarlett-eau-de-parfum-extrait-30ml",
+      "nama": "Scarlett Eau De Parfum Extrait 30ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AUwjPg6zxs"
+      ],
+      "harga_dari": "Rp64.499",
+      "price_status": "harga terlihat Rp64.499 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Scarlett Whitening Official Shop",
+      "nama_halaman_produk": "[NEW!] SCARLETT Eau De Parfum & Extrait De Parfum 30ml Wangi Tahan Lama - Unisex - Wangi Mewah",
+      "deskripsi": "Parfum Scarlett Eau De Parfum dan Extrait De Parfum 30ml unisex wangi tahan lama, 26 varian.",
+      "tags": [
+        "scarlett",
+        "parfum",
+        "extrait"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/scarlett-eau-de-parfum-extrait-30ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/scarlett-eau-de-parfum-extrait-30ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml.jpg",
+      "link": "https://s.shopee.co.id/AUwjPg6zxs",
+      "tautan_afiliat": "https://s.shopee.co.id/AUwjPg6zxs",
+      "harga": "Rp64.499",
+      "price_text": "Rp64.499",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Lazuli Frost",
+          "warna": "Lazuli Frost",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-lazuli-frost.jpg"
+        },
+        {
+          "nama": "Ruby Rose",
+          "warna": "Ruby Rose"
+        },
+        {
+          "nama": "Safa Ather",
+          "warna": "Safa Ather",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-safa-ather.jpg"
+        },
+        {
+          "nama": "Sahara Mirage",
+          "warna": "Sahara Mirage",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-sahara-mirage.jpg"
+        },
+        {
+          "nama": "Desert Lumina",
+          "warna": "Desert Lumina",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-desert-lumina.jpg"
+        },
+        {
+          "nama": "X-Series Alive",
+          "warna": "X-Series Alive",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-x-series-alive.jpg"
+        },
+        {
+          "nama": "X-Series Pure",
+          "warna": "X-Series Pure",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-x-series-pure.jpg"
+        },
+        {
+          "nama": "X-Series Soul",
+          "warna": "X-Series Soul",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-x-series-soul.jpg"
+        },
+        {
+          "nama": "Velvet Rouge",
+          "warna": "Velvet Rouge",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-velvet-rouge.jpg"
+        },
+        {
+          "nama": "Biru Samudra",
+          "warna": "Biru Samudra",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-biru-samudra.jpg"
+        },
+        {
+          "nama": "Cotton Hug",
+          "warna": "Cotton Hug",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-cotton-hug.jpg"
+        },
+        {
+          "nama": "Pistachio Crush",
+          "warna": "Pistachio Crush",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-pistachio-crush.jpg"
+        },
+        {
+          "nama": "Tea Amor",
+          "warna": "Tea Amor",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-tea-amor.jpg"
+        },
+        {
+          "nama": "Purple Kiss",
+          "warna": "Purple Kiss",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-purple-kiss.jpg"
+        },
+        {
+          "nama": "Jolly",
+          "warna": "Jolly",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-jolly.jpg"
+        },
+        {
+          "nama": "Banana Fusion",
+          "warna": "Banana Fusion",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-banana-fusion.jpg"
+        },
+        {
+          "nama": "Sweetie Love",
+          "warna": "Sweetie Love",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-sweetie-love.jpg"
+        },
+        {
+          "nama": "Caramel Latte",
+          "warna": "Caramel Latte",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-caramel-latte.jpg"
+        },
+        {
+          "nama": "New Extrait Euphoria",
+          "warna": "New Extrait Euphoria",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-new-extrait-euphoria.jpg"
+        },
+        {
+          "nama": "Garden of Whisper",
+          "warna": "Garden of Whisper",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-garden-of-whisper.jpg"
+        },
+        {
+          "nama": "Extrait Sweet Memori",
+          "warna": "Extrait Sweet Memori",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-extrait-sweet-memori.jpg"
+        },
+        {
+          "nama": "Extrait Dreamy",
+          "warna": "Extrait Dreamy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-extrait-dreamy.jpg"
+        },
+        {
+          "nama": "Extrait - Wonderland",
+          "warna": "Extrait - Wonderland",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-extrait-wonderland.jpg"
+        },
+        {
+          "nama": "La Foret Fairy",
+          "warna": "La Foret Fairy",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-la-foret-fairy.jpg"
+        },
+        {
+          "nama": "Passionate",
+          "warna": "Passionate",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-passionate.jpg"
+        },
+        {
+          "nama": "Golden Elixir",
+          "warna": "Golden Elixir",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scarlett-eau-de-parfum-extrait-30ml-golden-elixir.jpg"
+        }
+      ],
+      "ukuran": [
+        "30ml"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F255365082%2F52453484626?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AUwjPg6zxs"
+    },
+    {
+      "slug": "lola-rose-sabun-mandi-body-wash-800ml",
+      "nama": "LOLA ROSE Sabun Mandi Body Wash 800ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1BP3rW1RjX"
+      ],
+      "harga_dari": "Rp136.900",
+      "price_status": "harga terlihat Rp136.900 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Lola Rose Official Store",
+      "nama_halaman_produk": "LOLA ROSE Sabun Mandi Pemutih Badan Permanen Bpom Original 800ml Milk Whitening Brightening Body Wash",
+      "deskripsi": "LOLA ROSE sabun mandi body wash 800ml varian milk.",
+      "tags": [
+        "lola rose",
+        "sabun mandi",
+        "body wash"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/lola-rose-sabun-mandi-body-wash-800ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/lola-rose-sabun-mandi-body-wash-800ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml.jpg",
+      "link": "https://s.shopee.co.id/1BP3rW1RjX",
+      "tautan_afiliat": "https://s.shopee.co.id/1BP3rW1RjX",
+      "harga": "Rp136.900",
+      "price_text": "Rp136.900",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "1 Botol/800ml",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-1-botol-800ml.jpg"
+        },
+        {
+          "nama": "2 PCS- 1600ML Hot!",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-2-pcs-1600ml-hot.jpg"
+        },
+        {
+          "nama": "3 PCS- 2400ML",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-3-pcs-2400ml.jpg"
+        },
+        {
+          "nama": "5PCS-4000ML",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-5pcs-4000ml.jpg"
+        },
+        {
+          "nama": "Sakura Shampoo/500ML",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lola-rose-sabun-mandi-body-wash-800ml-sakura-shampoo-500ml.jpg"
+        }
+      ],
+      "ukuran": [
+        "Ukuran Besar",
+        "800ML"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F833774603%2F25331091627?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1BP3rW1RjX"
+    },
+    {
+      "slug": "shampoo-kemiri-bakar-hair-treatment-250ml",
+      "nama": "Shampoo Kemiri Bakar Hair Treatment 250ML",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shampoo-kemiri-bakar-hair-treatment-250ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shampoo-kemiri-bakar-hair-treatment-250ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ph2BazoDS"
+      ],
+      "harga_dari": "Rp64.184",
+      "price_status": "harga terlihat Rp64.184 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Kemiry Organic Official Store",
+      "nama_halaman_produk": "Shampoo Kemiri Bakar Penumbuh Rambut Rontok Shampo Anak Anti Ketombe Hair Treatment Original Penghilang Uban Asli",
+      "deskripsi": "Shampoo kemiri bakar hair treatment ukuran 250ML.",
+      "tags": [
+        "shampoo kemiri",
+        "kemiri bakar",
+        "hair treatment"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/shampoo-kemiri-bakar-hair-treatment-250ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/shampoo-kemiri-bakar-hair-treatment-250ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shampoo-kemiri-bakar-hair-treatment-250ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shampoo-kemiri-bakar-hair-treatment-250ml.jpg",
+      "link": "https://s.shopee.co.id/9ph2BazoDS",
+      "tautan_afiliat": "https://s.shopee.co.id/9ph2BazoDS",
+      "harga": "Rp64.184",
+      "price_text": "Rp64.184",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "Ukuran Besar",
+        "250ML"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F308595335%2F25923928978?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9ph2BazoDS"
+    },
+    {
+      "slug": "wardah-serum-spray-instant-glowing-first-spray",
+      "nama": "Wardah Serum Spray Instant Glowing First Spray",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-spray-instant-glowing-first-spray.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-spray-instant-glowing-first-spray.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/A00VOWwqHk"
+      ],
+      "harga_dari": "Rp126.420",
+      "price_status": "harga terlihat Rp126.420 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Serum Spray - Instant Glowing First Spray Serum - Spray On Serum - Kulit lebih glowing dan kenyal, Pendukung Make Up Setting spray serum glow bomb pemutih wajah, Radiance Booster, Multifungsi Skincare Pilihan Aaliyah Massaid",
+      "deskripsi": "Serum spray Wardah instant glowing kulit glowing kenyal pendukung make up setting spray.",
+      "tags": [
+        "wardah serum spray"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-serum-spray-instant-glowing-first-spray/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-serum-spray-instant-glowing-first-spray/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-spray-instant-glowing-first-spray.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-spray-instant-glowing-first-spray.jpg",
+      "link": "https://s.shopee.co.id/A00VOWwqHk",
+      "tautan_afiliat": "https://s.shopee.co.id/A00VOWwqHk",
+      "harga": "Rp126.420",
+      "price_text": "Rp126.420",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F26342199389?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/A00VOWwqHk"
+    },
+    {
+      "slug": "wardah-serum-clinical-series-pdrn-retinal-microneedle",
+      "nama": "Wardah Serum Clinical Series PDRN Retinal Microneedle",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-clinical-series-pdrn-retinal-microneedle.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-clinical-series-pdrn-retinal-microneedle.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5frWEarQTw"
+      ],
+      "harga_dari": "Rp165.000 - Rp468.280",
+      "price_status": "harga terlihat Rp165.000 - Rp468.280 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Wardah Official Shop",
+      "nama_halaman_produk": "WARDAH Serum Clinical Series - PDRN, Retinal, & Microneedle Serum Mencerahkan Wajah, Brightening, Hydrating, Anti Aging, Glowing, Melembabkan, Smooth, Serum 30ML Skincare Untuk Semua Jenis Kulit, Repair Skin Barrier & Smooth Texture, Day & Night Skincare",
+      "deskripsi": "Serum clinical Wardah PDRN retinal microneedle mencerahkan hydrating anti aging 30 ml.",
+      "tags": [
+        "wardah serum"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wardah-serum-clinical-series-pdrn-retinal-microneedle/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wardah-serum-clinical-series-pdrn-retinal-microneedle/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-clinical-series-pdrn-retinal-microneedle.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wardah-serum-clinical-series-pdrn-retinal-microneedle.jpg",
+      "link": "https://s.shopee.co.id/5frWEarQTw",
+      "tautan_afiliat": "https://s.shopee.co.id/5frWEarQTw",
+      "harga": "Rp165.000 - Rp468.280",
+      "price_text": "Rp165.000 - Rp468.280",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PDRN",
+          "warna": "PDRN"
+        },
+        {
+          "nama": "Retinal",
+          "warna": "Retinal"
+        },
+        {
+          "nama": "Microneedle",
+          "warna": "Microneedle"
+        }
+      ],
+      "ukuran": [
+        "30 ml"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59763733%2F26286638405?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5frWEarQTw"
+    },
+    {
+      "slug": "kahf-sunscreen-all-series-bright-fresh-acne-calming",
+      "nama": "Kahf Sunscreen All Series Bright Fresh Acne Calming",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-sunscreen-all-series-bright-fresh-acne-calming.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-sunscreen-all-series-bright-fresh-acne-calming.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/20yDrxKlaQ"
+      ],
+      "harga_dari": "Rp44.550",
+      "price_status": "harga terlihat Rp44.550 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Kahf Official Shop",
+      "nama_halaman_produk": "Kahf Sunscreen All Series Bright Fresh & Acne Calming Sunscreen Serum SPF 50 PA++++ 40ml 25ml SPF SPF 35 PA++++ 30ml - Sunscreen Wajah Sunblock Badan Cerah Anti Belang, Bebas Jerawat, Ringan, No White Cast untuk Kulit Kusam & Berjerawat",
+      "deskripsi": "Sunscreen pria Kahf all series bright fresh acne calming SPF 50 PA++++ ringan no white cast.",
+      "tags": [
+        "kahf sunscreen",
+        "perawatan pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/kahf-sunscreen-all-series-bright-fresh-acne-calming/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kahf-sunscreen-all-series-bright-fresh-acne-calming/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-sunscreen-all-series-bright-fresh-acne-calming.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kahf-sunscreen-all-series-bright-fresh-acne-calming.jpg",
+      "link": "https://s.shopee.co.id/20yDrxKlaQ",
+      "tautan_afiliat": "https://s.shopee.co.id/20yDrxKlaQ",
+      "harga": "Rp44.550",
+      "price_text": "Rp44.550",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Bright Fresh",
+          "warna": "Bright Fresh"
+        },
+        {
+          "nama": "Acne Calming",
+          "warna": "Acne Calming"
+        }
+      ],
+      "ukuran": [
+        "25 ml",
+        "30 ml",
+        "40 ml"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F326487418%2F11800476807?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/20yDrxKlaQ"
+    },
+    {
+      "slug": "hanasui-ceramide-probiotics-moisturizer-gel-100ml",
+      "nama": "Hanasui Ceramide Probiotics Moisturizer Gel 100ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-ceramide-probiotics-moisturizer-gel-100ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-ceramide-probiotics-moisturizer-gel-100ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9V4EnnGACF"
+      ],
+      "harga_dari": "Rp49.779 - Rp168.498",
+      "price_status": "harga terlihat Rp49.779 - Rp168.498 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Hanasui Official Shop",
+      "nama_halaman_produk": "[BIG SIZE SAVE 40%] HANASUI Ceramide Probiotics Moisturizer Gel 100ml BIG SIZE - Memperbaiki & Memperkuat Skin Barrier Lembap Terhidrasi Hemat Mencerahkan & Mengurangi Flek Hitam Menenangkan Kulit Kemerahan Benerin Skin Barrier Dalam 14 Hari",
+      "deskripsi": "Moisturizer gel Hanasui ceramide probiotics big size 100 ml perbaiki skin barrier.",
+      "tags": [
+        "hanasui moisturizer"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/hanasui-ceramide-probiotics-moisturizer-gel-100ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hanasui-ceramide-probiotics-moisturizer-gel-100ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-ceramide-probiotics-moisturizer-gel-100ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hanasui-ceramide-probiotics-moisturizer-gel-100ml.jpg",
+      "link": "https://s.shopee.co.id/9V4EnnGACF",
+      "tautan_afiliat": "https://s.shopee.co.id/9V4EnnGACF",
+      "harga": "Rp49.779 - Rp168.498",
+      "price_text": "Rp49.779 - Rp168.498",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "100 ml"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F129681299%2F28234426003?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9V4EnnGACF"
+    },
+    {
+      "slug": "some-by-mi-yuja-niacin-anti-blemish-serum",
+      "nama": "Some By Mi Yuja Niacin Anti Blemish Serum",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/some-by-mi-yuja-niacin-anti-blemish-serum.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/some-by-mi-yuja-niacin-anti-blemish-serum.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8VBhc6Ld1n"
+      ],
+      "harga_dari": "Rp118.437",
+      "price_status": "harga terlihat Rp118.437 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Some By Mi Official Shop",
+      "nama_halaman_produk": "SOME BY MI YUJA NIACIN ANTI BLEMISH SERUM",
+      "deskripsi": "Serum Some By Mi Yuja Niacin anti blemish varian 50 ml 30 ml clearance.",
+      "tags": [
+        "some by mi serum"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/some-by-mi-yuja-niacin-anti-blemish-serum/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/some-by-mi-yuja-niacin-anti-blemish-serum/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/some-by-mi-yuja-niacin-anti-blemish-serum.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/some-by-mi-yuja-niacin-anti-blemish-serum.jpg",
+      "link": "https://s.shopee.co.id/8VBhc6Ld1n",
+      "tautan_afiliat": "https://s.shopee.co.id/8VBhc6Ld1n",
+      "harga": "Rp118.437",
+      "price_text": "Rp118.437",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Yuja Serum 50ML",
+          "warna": "Yuja Serum 50ML"
+        },
+        {
+          "nama": "Yuja Serum 30ML",
+          "warna": "Yuja Serum 30ML"
+        },
+        {
+          "nama": "Clearance 50ML",
+          "warna": "Clearance 50ML"
+        }
+      ],
+      "ukuran": [
+        "30 ml",
+        "50 ml"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F455311481%2F11210228422?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8VBhc6Ld1n"
+    },
+    {
+      "slug": "koke-eau-de-parfume-choco-coffee",
+      "nama": "KOKE Eau De Parfume \"CHOCO COFFEE\"",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/koke-eau-de-parfume-choco-coffee.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/koke-eau-de-parfume-choco-coffee.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSrw6bnXJ"
+      ],
+      "harga_dari": "Rp100.000",
+      "price_status": "harga terlihat Rp100.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Kopi Kreatif",
+      "nama_halaman_produk": "KOKE Eau De Parfume \"CHOCO COFFEE\"",
+      "deskripsi": "KOKE Eau De Parfume \"CHOCO COFFEE\".",
+      "tags": [
+        "koke",
+        "parfume",
+        "choco",
+        "coffee"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/koke-eau-de-parfume-choco-coffee/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/koke-eau-de-parfume-choco-coffee/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/koke-eau-de-parfume-choco-coffee.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/koke-eau-de-parfume-choco-coffee.jpg",
+      "link": "https://s.shopee.co.id/gSrw6bnXJ",
+      "tautan_afiliat": "https://s.shopee.co.id/gSrw6bnXJ",
+      "harga": "Rp100.000",
+      "price_text": "Rp100.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F62815286%2F4537362094?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/gSrw6bnXJ"
+    },
+    {
+      "slug": "islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan",
+      "nama": "ISLAN Fragrance | Vanilla Breeze - 50ml | Parfum Extrait de Parfum Wan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AUwneFC10r"
+      ],
+      "harga_dari": "Rp379.000",
+      "price_status": "harga terlihat Rp379.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "ISLAN Fragrance",
+      "nama_halaman_produk": "ISLAN Fragrance | Vanilla Breeze - 50ml | Parfum Extrait de Parfum Wanita | Parfum Cewek Wangi Tahan Lama | Perfume",
+      "deskripsi": "ISLAN Fragrance | Vanilla Breeze - 50ml | Parfum Extrait de Parfum Wanita | Parfum Cewek Wangi Tahan Lama | Perfume.",
+      "tags": [
+        "islan",
+        "fragrance",
+        "vanilla",
+        "breeze",
+        "50ml"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-vanilla-breeze-50ml-parfum-extrait-de-parfum-wan.jpg",
+      "link": "https://s.shopee.co.id/AUwneFC10r",
+      "tautan_afiliat": "https://s.shopee.co.id/AUwneFC10r",
+      "harga": "Rp379.000",
+      "price_text": "Rp379.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1340875624%2F26512162179?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AUwneFC10r"
+    },
+    {
+      "slug": "onix-perfume-fwb-extrait-de-parfum-50ml-fresh-citrus-soft-floral",
+      "nama": "ONIX Perfume - FWB Extrait de Parfum 50ML | Fresh Citrus, Soft Floral ",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/onix-perfume-fwb-extrait-de-parfum-50ml-fresh-citrus-soft-floral.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/onix-perfume-fwb-extrait-de-parfum-50ml-fresh-citrus-soft-floral.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6L7Egk6zmp"
+      ],
+      "harga_dari": "Rp140.000-Rp432.500",
+      "price_status": "harga terlihat Rp140.000-Rp432.500 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "ONIX Perfume Official Store",
+      "nama_halaman_produk": "ONIX Perfume - FWB Extrait de Parfum 50ML | Fresh Citrus, Soft Floral & Sweet Caramel",
+      "deskripsi": "ONIX Perfume - FWB Extrait de Parfum 50ML | Fresh Citrus, Soft Floral & Sweet Caramel.",
+      "tags": [
+        "onix",
+        "perfume",
+        "extrait",
+        "parfum",
+        "50ml"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/onix-perfume-fwb-extrait-de-parfum-50ml-fresh-citrus-soft-floral/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/onix-perfume-fwb-extrait-de-parfum-50ml-fresh-citrus-soft-floral/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/onix-perfume-fwb-extrait-de-parfum-50ml-fresh-citrus-soft-floral.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/onix-perfume-fwb-extrait-de-parfum-50ml-fresh-citrus-soft-floral.jpg",
+      "link": "https://s.shopee.co.id/6L7Egk6zmp",
+      "tautan_afiliat": "https://s.shopee.co.id/6L7Egk6zmp",
+      "harga": "Rp140.000-Rp432.500",
+      "price_text": "Rp140.000-Rp432.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "50ML Extrait",
+          "warna": "50ML Extrait"
+        },
+        {
+          "nama": "30ML Extrait",
+          "warna": "30ML Extrait"
+        },
+        {
+          "nama": "50ML + 50ML Extrait",
+          "warna": "50ML + 50ML Extrait"
+        },
+        {
+          "nama": "30ML + 30ML Extrait",
+          "warna": "30ML + 30ML Extrait"
+        },
+        {
+          "nama": "50ML + 30ML Extrait",
+          "warna": "50ML + 30ML Extrait"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F190702037%2F4348098389?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6L7Egk6zmp"
+    },
+    {
+      "slug": "ahmed-al-maghribi-rose-noir-extrait-de-parfum-75-ml",
+      "nama": "AHMED AL MAGHRIBI Rose Noir Extrait De Parfum 75 ML",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ahmed-al-maghribi-rose-noir-extrait-de-parfum-75-ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ahmed-al-maghribi-rose-noir-extrait-de-parfum-75-ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1LiYjYqdOu"
+      ],
+      "harga_dari": "Rp660.000",
+      "price_status": "harga terlihat Rp660.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Ahmed Al Maghribi Official Store",
+      "nama_halaman_produk": "AHMED AL MAGHRIBI Rose Noir Extrait De Parfum 75 ML",
+      "deskripsi": "AHMED AL MAGHRIBI Rose Noir Extrait De Parfum 75 ML.",
+      "tags": [
+        "ahmed",
+        "maghribi",
+        "rose",
+        "noir",
+        "extrait"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ahmed-al-maghribi-rose-noir-extrait-de-parfum-75-ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ahmed-al-maghribi-rose-noir-extrait-de-parfum-75-ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ahmed-al-maghribi-rose-noir-extrait-de-parfum-75-ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ahmed-al-maghribi-rose-noir-extrait-de-parfum-75-ml.jpg",
+      "link": "https://s.shopee.co.id/1LiYjYqdOu",
+      "tautan_afiliat": "https://s.shopee.co.id/1LiYjYqdOu",
+      "harga": "Rp660.000",
+      "price_text": "Rp660.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1478600570%2F29577513338?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1LiYjYqdOu"
+    },
+    {
+      "slug": "banderas-perfumes-blue-seduction-edt-100ml-cedar-woody-fragrance-for",
+      "nama": "Banderas Perfumes Blue Seduction EDT 100ml - Cedar Woody Fragrance For",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/banderas-perfumes-blue-seduction-edt-100ml-cedar-woody-fragrance-for.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/banderas-perfumes-blue-seduction-edt-100ml-cedar-woody-fragrance-for.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKdNS6qTCs"
+      ],
+      "harga_dari": "Rp415.350",
+      "price_status": "harga terlihat Rp415.350 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "ANTONIO BANDERAS Official Store",
+      "nama_halaman_produk": "Banderas Perfumes Blue Seduction EDT 100ml - Cedar Woody Fragrance For Men",
+      "deskripsi": "Banderas Perfumes Blue Seduction EDT 100ml - Cedar Woody Fragrance For Men.",
+      "tags": [
+        "banderas",
+        "perfumes",
+        "blue",
+        "seduction",
+        "100ml"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/banderas-perfumes-blue-seduction-edt-100ml-cedar-woody-fragrance-for/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/banderas-perfumes-blue-seduction-edt-100ml-cedar-woody-fragrance-for/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/banderas-perfumes-blue-seduction-edt-100ml-cedar-woody-fragrance-for.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/banderas-perfumes-blue-seduction-edt-100ml-cedar-woody-fragrance-for.jpg",
+      "link": "https://s.shopee.co.id/AKdNS6qTCs",
+      "tautan_afiliat": "https://s.shopee.co.id/AKdNS6qTCs",
+      "harga": "Rp415.350",
+      "price_text": "Rp415.350",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1338824212%2F26109506309?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AKdNS6qTCs"
+    },
+    {
+      "slug": "heaven-scent-sby-goddess-of-heaven-50ml-parfum-wanita",
+      "nama": "Heaven Scent SBY - Goddess of Heaven 50ml Parfum Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-goddess-of-heaven-50ml-parfum-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-goddess-of-heaven-50ml-parfum-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/80FSfqCDVT"
+      ],
+      "harga_dari": "Rp145.000-Rp210.000",
+      "price_status": "harga terlihat Rp145.000-Rp210.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Heaven Scent Official Store",
+      "nama_halaman_produk": "Heaven Scent SBY - Goddess of Heaven 50ml Parfum Wanita",
+      "deskripsi": "Heaven Scent SBY - Goddess of Heaven 50ml Parfum Wanita.",
+      "tags": [
+        "heaven",
+        "scent",
+        "goddess",
+        "heaven",
+        "50ml"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/heaven-scent-sby-goddess-of-heaven-50ml-parfum-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/heaven-scent-sby-goddess-of-heaven-50ml-parfum-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-goddess-of-heaven-50ml-parfum-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-goddess-of-heaven-50ml-parfum-wanita.jpg",
+      "link": "https://s.shopee.co.id/80FSfqCDVT",
+      "tautan_afiliat": "https://s.shopee.co.id/80FSfqCDVT",
+      "harga": "Rp145.000-Rp210.000",
+      "price_text": "Rp145.000-Rp210.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Regular",
+          "warna": "Regular"
+        },
+        {
+          "nama": "Intense",
+          "warna": "Intense"
+        },
+        {
+          "nama": "Very Intense",
+          "warna": "Very Intense"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1011243278%2F21484295738?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/80FSfqCDVT"
+    },
+    {
+      "slug": "heaven-scent-sby-si-fiola-50ml-parfum-wanita",
+      "nama": "Heaven Scent SBY - Si Fiola 50ml Parfum Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-si-fiola-50ml-parfum-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-si-fiola-50ml-parfum-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AUwneS7vtI"
+      ],
+      "harga_dari": "Rp145.000-Rp210.000",
+      "price_status": "harga terlihat Rp145.000-Rp210.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Heaven Scent Official Store",
+      "nama_halaman_produk": "Heaven Scent SBY - Si Fiola 50ml Parfum Wanita",
+      "deskripsi": "Heaven Scent SBY - Si Fiola 50ml Parfum Wanita.",
+      "tags": [
+        "heaven",
+        "scent",
+        "fiola",
+        "50ml",
+        "parfum"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/heaven-scent-sby-si-fiola-50ml-parfum-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/heaven-scent-sby-si-fiola-50ml-parfum-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-si-fiola-50ml-parfum-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-si-fiola-50ml-parfum-wanita.jpg",
+      "link": "https://s.shopee.co.id/AUwneS7vtI",
+      "tautan_afiliat": "https://s.shopee.co.id/AUwneS7vtI",
+      "harga": "Rp145.000-Rp210.000",
+      "price_text": "Rp145.000-Rp210.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Regular",
+          "warna": "Regular"
+        },
+        {
+          "nama": "Intense",
+          "warna": "Intense"
+        },
+        {
+          "nama": "Very Intense",
+          "warna": "Very Intense"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1011243278%2F22055174894?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AUwneS7vtI"
+    },
+    {
+      "slug": "scentplus-black-catalog-505-scent-of-spirit-x-jeremiah-lakhwani-extr",
+      "nama": "SCENTPLUS - Black Catalog 505 Scent Of Spirit X Jeremiah Lakhwani Extr",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scentplus-black-catalog-505-scent-of-spirit-x-jeremiah-lakhwani-extr.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scentplus-black-catalog-505-scent-of-spirit-x-jeremiah-lakhwani-extr.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3BACuz4eFE"
+      ],
+      "harga_dari": "Rp285.000-Rp388.000",
+      "price_status": "harga terlihat Rp285.000-Rp388.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Scentplus Official Store",
+      "nama_halaman_produk": "SCENTPLUS - Black Catalog 505 Scent Of Spirit X Jeremiah Lakhwani Extrait De Parfum",
+      "deskripsi": "SCENTPLUS - Black Catalog 505 Scent Of Spirit X Jeremiah Lakhwani Extrait De Parfum.",
+      "tags": [
+        "scentplus",
+        "black",
+        "catalog",
+        "scent",
+        "spirit"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/scentplus-black-catalog-505-scent-of-spirit-x-jeremiah-lakhwani-extr/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/scentplus-black-catalog-505-scent-of-spirit-x-jeremiah-lakhwani-extr/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scentplus-black-catalog-505-scent-of-spirit-x-jeremiah-lakhwani-extr.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scentplus-black-catalog-505-scent-of-spirit-x-jeremiah-lakhwani-extr.jpg",
+      "link": "https://s.shopee.co.id/3BACuz4eFE",
+      "tautan_afiliat": "https://s.shopee.co.id/3BACuz4eFE",
+      "harga": "Rp285.000-Rp388.000",
+      "price_text": "Rp285.000-Rp388.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "BC X JL 505 50ml",
+          "warna": "BC X JL 505 50ml"
+        },
+        {
+          "nama": "BC X JL 505 100ml",
+          "warna": "BC X JL 505 100ml"
+        },
+        {
+          "nama": "Tidak",
+          "warna": "Tidak"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F710580275%2F26094106118?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3BACuz4eFE"
+    },
+    {
+      "slug": "ahmed-al-maghribi-musk-roses-extrait-de-parfum-75-ml",
+      "nama": "AHMED AL MAGHRIBI Musk & Roses Extrait de Parfum 75 ML",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ahmed-al-maghribi-musk-roses-extrait-de-parfum-75-ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ahmed-al-maghribi-musk-roses-extrait-de-parfum-75-ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2Lb5vTAViI"
+      ],
+      "harga_dari": "Rp600.000",
+      "price_status": "harga terlihat Rp600.000 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Ahmed Al Maghribi Official Store",
+      "nama_halaman_produk": "AHMED AL MAGHRIBI Musk & Roses Extrait de Parfum 75 ML",
+      "deskripsi": "AHMED AL MAGHRIBI Musk & Roses Extrait de Parfum 75 ML.",
+      "tags": [
+        "ahmed",
+        "maghribi",
+        "musk",
+        "roses",
+        "extrait"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/ahmed-al-maghribi-musk-roses-extrait-de-parfum-75-ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/ahmed-al-maghribi-musk-roses-extrait-de-parfum-75-ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ahmed-al-maghribi-musk-roses-extrait-de-parfum-75-ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/ahmed-al-maghribi-musk-roses-extrait-de-parfum-75-ml.jpg",
+      "link": "https://s.shopee.co.id/2Lb5vTAViI",
+      "tautan_afiliat": "https://s.shopee.co.id/2Lb5vTAViI",
+      "harga": "Rp600.000",
+      "price_text": "Rp600.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1478600570%2F28327551714?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2Lb5vTAViI"
+    },
+    {
+      "slug": "alt-perfumery-moroccan-sunset-eau-de-parfum-extrait-unisex-g",
+      "nama": "Alt Perfumery | Moroccan Sunset | Eau De Parfum | Extrait | Unisex | G",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/alt-perfumery-moroccan-sunset-eau-de-parfum-extrait-unisex-g.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/alt-perfumery-moroccan-sunset-eau-de-parfum-extrait-unisex-g.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8poZfRQ7yU"
+      ],
+      "harga_dari": "Rp217.413",
+      "price_status": "harga terlihat Rp217.413 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "ALT Official Store",
+      "nama_halaman_produk": "Alt Perfumery | Moroccan Sunset | Eau De Parfum | Extrait | Unisex | Gourmand | Sweet Vanilla | Man | Woman | Perfume - 50ml | Tahan Lama | Thai tea| Best Seller",
+      "deskripsi": "Alt Perfumery | Moroccan Sunset | Eau De Parfum | Extrait | Unisex | Gourmand | Sweet Vanilla | Man | Woman | Perfume - 50ml | Tahan Lama | Thai tea| Best Seller.",
+      "tags": [
+        "perfumery",
+        "moroccan",
+        "sunset",
+        "parfum",
+        "extrait"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/alt-perfumery-moroccan-sunset-eau-de-parfum-extrait-unisex-g/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/alt-perfumery-moroccan-sunset-eau-de-parfum-extrait-unisex-g/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/alt-perfumery-moroccan-sunset-eau-de-parfum-extrait-unisex-g.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/alt-perfumery-moroccan-sunset-eau-de-parfum-extrait-unisex-g.jpg",
+      "link": "https://s.shopee.co.id/8poZfRQ7yU",
+      "tautan_afiliat": "https://s.shopee.co.id/8poZfRQ7yU",
+      "harga": "Rp217.413",
+      "price_text": "Rp217.413",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Moroccan Sunset 50 ml",
+          "warna": "Moroccan Sunset 50 ml"
+        },
+        {
+          "nama": "+ Travel Size",
+          "warna": "+ Travel Size"
+        },
+        {
+          "nama": "Moroccan + Bohemian",
+          "warna": "Moroccan + Bohemian"
+        },
+        {
+          "nama": "Moroccan + Holywater",
+          "warna": "Moroccan + Holywater"
+        },
+        {
+          "nama": "Moroccan + Revered Oud",
+          "warna": "Moroccan + Revered Oud"
+        },
+        {
+          "nama": "Moroccan + Senoparty",
+          "warna": "Moroccan + Senoparty"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F478240323%2F12639590547?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8poZfRQ7yU"
+    }
+  ]
+}

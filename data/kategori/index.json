@@ -1,0 +1,140 @@
+{
+  "jumlah_produk": 396,
+  "jumlah_kategori": 19,
+  "sumber": "https://katalog-wandi.pages.dev/produk.json",
+  "kategori": [
+    {
+      "kategori": "Aksesoris Fashion",
+      "slug": "aksesoris-fashion",
+      "jumlah_produk": 15,
+      "file": "data/kategori/aksesoris-fashion.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/aksesoris-fashion.json"
+    },
+    {
+      "kategori": "Alat Tulis",
+      "slug": "alat-tulis",
+      "jumlah_produk": 8,
+      "file": "data/kategori/alat-tulis.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/alat-tulis.json"
+    },
+    {
+      "kategori": "Buku",
+      "slug": "buku",
+      "jumlah_produk": 1,
+      "file": "data/kategori/buku.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/buku.json"
+    },
+    {
+      "kategori": "Fashion & Outdoor",
+      "slug": "fashion-outdoor",
+      "jumlah_produk": 3,
+      "file": "data/kategori/fashion-outdoor.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/fashion-outdoor.json"
+    },
+    {
+      "kategori": "Fashion Bayi & Anak",
+      "slug": "fashion-bayi-anak",
+      "jumlah_produk": 4,
+      "file": "data/kategori/fashion-bayi-anak.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/fashion-bayi-anak.json"
+    },
+    {
+      "kategori": "Fashion Muslim",
+      "slug": "fashion-muslim",
+      "jumlah_produk": 97,
+      "file": "data/kategori/fashion-muslim.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/fashion-muslim.json"
+    },
+    {
+      "kategori": "Hobi & Koleksi",
+      "slug": "hobi-koleksi",
+      "jumlah_produk": 3,
+      "file": "data/kategori/hobi-koleksi.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/hobi-koleksi.json"
+    },
+    {
+      "kategori": "Ibu & Bayi",
+      "slug": "ibu-bayi",
+      "jumlah_produk": 25,
+      "file": "data/kategori/ibu-bayi.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/ibu-bayi.json"
+    },
+    {
+      "kategori": "Jam Tangan",
+      "slug": "jam-tangan",
+      "jumlah_produk": 22,
+      "file": "data/kategori/jam-tangan.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/jam-tangan.json"
+    },
+    {
+      "kategori": "Makanan & Minuman",
+      "slug": "makanan-minuman",
+      "jumlah_produk": 11,
+      "file": "data/kategori/makanan-minuman.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/makanan-minuman.json"
+    },
+    {
+      "kategori": "Mobil",
+      "slug": "mobil",
+      "jumlah_produk": 1,
+      "file": "data/kategori/mobil.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/mobil.json"
+    },
+    {
+      "kategori": "Olahraga & Outdoor",
+      "slug": "olahraga-outdoor",
+      "jumlah_produk": 8,
+      "file": "data/kategori/olahraga-outdoor.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/olahraga-outdoor.json"
+    },
+    {
+      "kategori": "Pakaian Pria",
+      "slug": "pakaian-pria",
+      "jumlah_produk": 32,
+      "file": "data/kategori/pakaian-pria.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/pakaian-pria.json"
+    },
+    {
+      "kategori": "Pakaian Wanita",
+      "slug": "pakaian-wanita",
+      "jumlah_produk": 24,
+      "file": "data/kategori/pakaian-wanita.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/pakaian-wanita.json"
+    },
+    {
+      "kategori": "Perawatan & Kecantikan",
+      "slug": "perawatan-kecantikan",
+      "jumlah_produk": 62,
+      "file": "data/kategori/perawatan-kecantikan.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/perawatan-kecantikan.json"
+    },
+    {
+      "kategori": "Perlengkapan Rumah",
+      "slug": "perlengkapan-rumah",
+      "jumlah_produk": 57,
+      "file": "data/kategori/perlengkapan-rumah.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/perlengkapan-rumah.json"
+    },
+    {
+      "kategori": "Sepatu Pria",
+      "slug": "sepatu-pria",
+      "jumlah_produk": 2,
+      "file": "data/kategori/sepatu-pria.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/sepatu-pria.json"
+    },
+    {
+      "kategori": "Sepatu Wanita",
+      "slug": "sepatu-wanita",
+      "jumlah_produk": 8,
+      "file": "data/kategori/sepatu-wanita.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/sepatu-wanita.json"
+    },
+    {
+      "kategori": "Tas Wanita",
+      "slug": "tas-wanita",
+      "jumlah_produk": 13,
+      "file": "data/kategori/tas-wanita.json",
+      "url": "https://katalog-wandi.pages.dev/data/kategori/tas-wanita.json"
+    }
+  ]
+}

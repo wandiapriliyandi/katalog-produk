@@ -1,0 +1,2554 @@
+{
+  "kategori": "Perlengkapan Rumah",
+  "slug_kategori": "perlengkapan-rumah",
+  "jumlah_produk": 57,
+  "sumber": "https://katalog-wandi.pages.dev/produk.json",
+  "catatan_link": "link_pendek = link kiriman Wandi; link_olahan = tanpa tag, tambahkan &sub_id=platform-username-produklengkap-kodetoko-kodeproduk sendiri",
+  "produk": [
+    {
+      "nama": "Tumbler Vacuum Insulated Mug Tahan Panas & Dingin",
+      "slug": "tumbler-vacuum-insulated-mug-tahan-panas-and-dingin",
+      "kategori": "Perlengkapan Rumah",
+      "harga": "Rp41.098",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tumbler.jpg",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tumbler.jpg",
+      "link": "https://s.shopee.co.id/114lmLks2J",
+      "tautan_afiliat": "https://s.shopee.co.id/114lmLks2J",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tumbler-vacuum-insulated-mug-tahan-panas-and-dingin/",
+      "last_checked": "2026-12-15",
+      "sumber": "Shopee",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tumbler.jpg",
+      "mata_uang": "IDR",
+      "harga_angka": 41098,
+      "catatan_kurasi": "Harga kartu produk Threads 15 Des 2026: Rp41.098; rating visual 4,5 bintang dari 7016 penilaian (label penilaian terpotong kartu). Nama toko dan jumlah terjual tidak tampil di kartu.",
+      "price_text": "Rp41.098",
+      "price_status": "harga kartu produk Threads 15 Des 2026 (Rp41.098), bisa berubah",
+      "deskripsi": "Tumbler Vacuum Insulated Mug Tahan Panas & Dingin.",
+      "tags": [
+        "tumbler",
+        "vacuum",
+        "insulated",
+        "mug",
+        "tahan"
+      ],
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Tumbler Stainless 3 Way Option Dengan Handle",
+      "harga_dari": "Rp41.098",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tumbler.jpg"
+      ],
+      "sumber_data": "Data katalog awal, last_checked 2026-12-01; deskripsi/tags dilengkapi 15 Des 2026 dari nama + catatan kurasi yang sudah ada; harga+rating dicek kartu produk Threads 15 Des 2026",
+      "url": "produk/tumbler-vacuum-insulated-mug-tahan-panas-and-dingin/",
+      "tautan": [
+        "https://s.shopee.co.id/114lmLks2J"
+      ],
+      "varian": [],
+      "varian_dicek": "2026-12-26",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F202921351%2F47852223879?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/114lmLks2J"
+    },
+    {
+      "slug": "sambal-dapoer-sumedang-baby-cumi",
+      "nama": "Sambal Dapoer Sumedang Baby Cumi & Varian Lain",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sambal-dapoer-sumedang-baby-cumi.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/AUw2UlWulK"
+      ],
+      "harga_dari": "Rp26.090–Rp27.600",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "dapoersumedang",
+      "nama_halaman_produk": "SAMBAL BABY CUMI/SAMBEL CAKALANG/AYAM SUWIR/PETE/TERI MEDAN/EXTRA HOT/by DAPOER SUMEDANG",
+      "deskripsi": "Sambal siap makan Dapoer Sumedang, 7 varian: baby cumi, ayam suwir, cakalang, teri, pete, extra hot, teri medan.",
+      "tags": [
+        "sambal",
+        "baby cumi",
+        "dapoer sumedang",
+        "lauk"
+      ],
+      "catatan_kurasi": "Sambal siap makan Dapoer Sumedang, 7 varian: baby cumi, ayam suwir, cakalang, teri, pete, extra hot, teri medan. Toko dapoersumedang, 10RB+ terjual. Harga halaman produk 3 Des 2026: Rp26.090–Rp27.600.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/sambal-dapoer-sumedang-baby-cumi/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F987208020%2F24451589765?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AUw2UlWulK"
+    },
+    {
+      "slug": "mancuy-ceker-mercon-tanpa-tulang",
+      "nama": "Mancuy Ceker Mercon Tanpa Tulang Lauk Siap Saji",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mancuy-ceker-mercon-tanpa-tulang.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/2gDBAOMscs"
+      ],
+      "harga_dari": "Rp24.172–Rp39.438",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Mancuy",
+      "nama_halaman_produk": "Mancuy Ceker Mercon Tanpa Tulang - Lauk Siap Saji - Makanan Siap Saji - Lauk Ceker Mercon Tanpa Tulang",
+      "deskripsi": "Ceker mercon tanpa tulang lauk siap saji, varian berat 100 gr dan 200 gr.",
+      "tags": [
+        "ceker mercon",
+        "lauk siap saji",
+        "mancuy"
+      ],
+      "catatan_kurasi": "Ceker mercon tanpa tulang lauk siap saji, varian berat 100 gr dan 200 gr. Toko Mancuy, 9RB+ terjual. Harga halaman produk 3 Des 2026: Rp24.172–Rp39.438.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/mancuy-ceker-mercon-tanpa-tulang/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F229108463%2F27136568803?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2gDBAOMscs"
+    },
+    {
+      "slug": "sambal-cumi-cabe-ijo-makbe",
+      "nama": "Sambal Cumi Cabe Ijo 120g Makbe",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sambal-cumi-cabe-ijo-makbe.jpg",
+      "tautan": [
+        "https://s.shopee.co.id/qlWz39npX"
+      ],
+      "harga_dari": "Rp27.948",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-03",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Sambal Makbe",
+      "nama_halaman_produk": "Sambal Cumi Cabe Ijo 120g Makbe - Sambal Cumi Asin Pedas Homemade Siap Makan - Cumi Cabai Hijau Gurih",
+      "deskripsi": "Sambal cumi cabe ijo homemade siap makan 120g, varian lain: teri kecombrang, ayam daun jeruk. Harga dengan voucher.",
+      "tags": [
+        "sambal",
+        "cumi cabe ijo",
+        "makbe",
+        "lauk"
+      ],
+      "catatan_kurasi": "Sambal cumi cabe ijo homemade siap makan 120g, varian lain: teri kecombrang, ayam daun jeruk. Harga dengan voucher. Toko Sambal Makbe, 483 terjual. Harga halaman produk 3 Des 2026: Rp27.948.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 3 Des 2026; foto + link afiliasi dari Mia/Wandi 3 Des 2026",
+      "url": "produk/sambal-cumi-cabe-ijo-makbe/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1533152278%2F40400570399?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/qlWz39npX"
+    },
+    {
+      "slug": "popok-mamypoko-pants-xl-l-promo",
+      "nama": "Popok MamyPoko Pants X-tra Kering XL & L Promo",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/popok-mamypoko-pants-xl-l-promo.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/popok-mamypoko-pants-xl-l-promo.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/70MJsd87Vr"
+      ],
+      "harga_dari": "mulai Rp41.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "[PROMO] Popok Bayi - Pampers Mamypoko Pants Ukuran XL dan L",
+      "deskripsi": "Popok celana MamyPoko Pants X-tra Kering; varian promo L38 dan XL26 (foto: XL 12-17 kg).",
+      "tags": [
+        "popok bayi",
+        "mamypoko pants"
+      ],
+      "catatan_kurasi": "Popok celana MamyPoko Pants X-tra Kering; varian promo L38 dan XL26 (foto: XL 12-17 kg). Toko Shopee (nama toko tidak tampil saat dicek), 20 terjual. Harga halaman produk 9 Des 2026: mulai Rp41.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/popok-mamypoko-pants-xl-l-promo/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/popok-mamypoko-pants-xl-l-promo/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/popok-mamypoko-pants-xl-l-promo.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/popok-mamypoko-pants-xl-l-promo.jpg",
+      "link": "https://s.shopee.co.id/70MJsd87Vr",
+      "tautan_afiliat": "https://s.shopee.co.id/70MJsd87Vr",
+      "harga": "mulai Rp41.000",
+      "price_text": "mulai Rp41.000",
+      "harga_angka": 41000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F748969266%2F45565819407?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/70MJsd87Vr"
+    },
+    {
+      "slug": "rinso-cair-sachet-1dus-96-sachet",
+      "nama": "Rinso Cair Sachet 1 Dus Isi 96 Sachet Kemasan Rp500",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rinso-cair-sachet-1dus-96-sachet.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rinso-cair-sachet-1dus-96-sachet.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/70MJsavezd"
+      ],
+      "harga_dari": "mulai Rp35.999",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "RINSO CAIR SACHET 1DUS ISI 96 Sachet KEMASAN 500AN BERAT 18 ML",
+      "deskripsi": "Rinso Rose Fresh Liquid sachet kemasan Rp500, 1 karton isi 96 sachet; varian isi 48–96 sachet.",
+      "tags": [
+        "rinso cair",
+        "deterjen sachet"
+      ],
+      "catatan_kurasi": "Rinso Rose Fresh Liquid sachet kemasan Rp500, 1 karton isi 96 sachet; varian isi 48–96 sachet. Toko Shopee (nama toko tidak tampil saat dicek), 1RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp35.999.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/rinso-cair-sachet-1dus-96-sachet/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/rinso-cair-sachet-1dus-96-sachet/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rinso-cair-sachet-1dus-96-sachet.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rinso-cair-sachet-1dus-96-sachet.jpg",
+      "link": "https://s.shopee.co.id/70MJsavezd",
+      "tautan_afiliat": "https://s.shopee.co.id/70MJsavezd",
+      "harga": "mulai Rp35.999",
+      "price_text": "mulai Rp35.999",
+      "harga_angka": 35999,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1648932678%2F43073246388?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/70MJsavezd"
+    },
+    {
+      "slug": "shopello-kotak-bekal-lunch-box-stainless",
+      "nama": "Shopello Kotak Bekal Lunch Box Stainless Motif Beruang",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shopello-kotak-bekal-lunch-box-stainless.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shopello-kotak-bekal-lunch-box-stainless.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9zzvS6BJh4"
+      ],
+      "harga_dari": "mulai Rp38.435",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopello Store",
+      "nama_halaman_produk": "Shopello Kotak Bekal Makanan Lunch Box Tempat Penyimpanan Makanan",
+      "deskripsi": "Set lunch box/kotak bekal stainless motif beruang + tas bekal; ukuran coklat 400–1600 ml.",
+      "tags": [
+        "kotak bekal",
+        "lunch box",
+        "shopello"
+      ],
+      "catatan_kurasi": "Set lunch box/kotak bekal stainless motif beruang + tas bekal; ukuran coklat 400–1600 ml. Toko Shopello Store, 10RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp38.435.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/shopello-kotak-bekal-lunch-box-stainless/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/shopello-kotak-bekal-lunch-box-stainless/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shopello-kotak-bekal-lunch-box-stainless.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shopello-kotak-bekal-lunch-box-stainless.jpg",
+      "link": "https://s.shopee.co.id/9zzvS6BJh4",
+      "tautan_afiliat": "https://s.shopee.co.id/9zzvS6BJh4",
+      "harga": "mulai Rp38.435",
+      "price_text": "mulai Rp38.435",
+      "harga_angka": 38435,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F302318035%2F26557019220?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9zzvS6BJh4"
+    },
+    {
+      "slug": "texania-panci-susu-saucepan-20cm-anti-lengket",
+      "nama": "Texania Panci Susu Saucepan 20 cm Anti Lengket Cream",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/texania-panci-susu-saucepan-20cm-anti-lengket.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/texania-panci-susu-saucepan-20cm-anti-lengket.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5Aufh7N8Px"
+      ],
+      "harga_dari": "Rp66.833",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "TEXANIA Panci Susu Saucepan 20cm Stainless Steel Anti Lengket Warna Cream Tahan Panas Semua Jenis Kompor",
+      "deskripsi": "Panci susu/saucepan stainless steel anti lengket warna cream gagang motif kayu, tahan panas untuk semua jenis kompor; varian 16/18/20 cm, mug, dan panci set. Harga flash sale dengan voucher, COD cek dulu.",
+      "tags": [
+        "panci susu",
+        "saucepan",
+        "texania",
+        "anti lengket"
+      ],
+      "catatan_kurasi": "Panci susu/saucepan stainless steel anti lengket warna cream gagang motif kayu, tahan panas untuk semua jenis kompor; varian 16/18/20 cm, mug, dan panci set. Harga flash sale dengan voucher, COD cek dulu. Toko Shopee (nama toko tidak tampil saat dicek), 10RB+ terjual. Harga halaman produk 9 Des 2026: Rp66.833.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/texania-panci-susu-saucepan-20cm-anti-lengket/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/texania-panci-susu-saucepan-20cm-anti-lengket/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/texania-panci-susu-saucepan-20cm-anti-lengket.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/texania-panci-susu-saucepan-20cm-anti-lengket.jpg",
+      "link": "https://s.shopee.co.id/5Aufh7N8Px",
+      "tautan_afiliat": "https://s.shopee.co.id/5Aufh7N8Px",
+      "harga": "Rp66.833",
+      "price_text": "Rp66.833",
+      "harga_angka": 66833,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1157497760%2F29019906749?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5Aufh7N8Px"
+    },
+    {
+      "slug": "tisu-jolly-200-sheets-paket",
+      "nama": "Tisu Jolly 200 Sheets Paket 5 Pcs",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tisu-jolly-200-sheets-paket.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tisu-jolly-200-sheets-paket.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3g5ruOWdwO"
+      ],
+      "harga_dari": "mulai Rp37.000",
+      "price_status": "harga halaman produk saat dicek, bisa berubah",
+      "last_checked": "2026-12-09",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Tissu Jolly Pop Up, Jolly 250 Sheet, Jolly 200 Sheet",
+      "deskripsi": "Tisu Jolly kemasan merah; varian pop up 10 pcs, 250 sheets 5 pcs, 200 sheets 5 pcs.",
+      "tags": [
+        "tisu jolly",
+        "tisu wajah"
+      ],
+      "catatan_kurasi": "Tisu Jolly kemasan merah; varian pop up 10 pcs, 250 sheets 5 pcs, 200 sheets 5 pcs. Toko Shopee (nama toko tidak tampil saat dicek), 1RB+ terjual. Harga halaman produk 9 Des 2026: mulai Rp37.000.",
+      "sumber_data": "Halaman produk Shopee, dicek Muse 9 Des 2026; foto + link afiliasi dari Mia 9 Des 2026",
+      "url": "produk/tisu-jolly-200-sheets-paket/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tisu-jolly-200-sheets-paket/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tisu-jolly-200-sheets-paket.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tisu-jolly-200-sheets-paket.jpg",
+      "link": "https://s.shopee.co.id/3g5ruOWdwO",
+      "tautan_afiliat": "https://s.shopee.co.id/3g5ruOWdwO",
+      "harga": "mulai Rp37.000",
+      "price_text": "mulai Rp37.000",
+      "harga_angka": 37000,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1548276429%2F45050074620?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3g5ruOWdwO"
+    },
+    {
+      "slug": "magic-twist-mop-alat-pel-peras-otomatis",
+      "nama": "Magic Twist Mop Alat Pel Peras Otomatis",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis-2.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis-3.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis-4.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AUwETm44Hj"
+      ],
+      "harga_dari": "Rp34.900",
+      "price_status": "harga kartu produk Threads 15 Des 2026 (Rp34.900), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "deskripsi": "Alat pel peras otomatis hand free twist: gagang stainless dengan sambungan plastik putih, kepala pel microfiber wool abu-abu dengan 2 pita hijau neon, peras otomatis memuntir 360°, daya serap kuat, tidak perlu memeras dengan tangan.",
+      "tags": [
+        "magic twist mop",
+        "alat pel",
+        "pel peras otomatis",
+        "twist mop",
+        "microfiber"
+      ],
+      "catatan_kurasi": "Alat pel peras otomatis hand free twist: gagang stainless dengan sambungan plastik putih, kepala pel microfiber wool abu-abu dengan 2 pita hijau neon, peras otomatis memuntir 360°, daya serap kuat, tidak perlu memeras dengan tangan. Link afiliasi + foto dari Wandi 10 Des 2026. Harga kartu produk Threads 15 Des 2026: Rp34.900; rating visual 4 bintang dari 7093 penilaian (label penilaian terpotong kartu). Nama toko dan jumlah terjual tidak tampil di kartu.",
+      "sumber_data": "Foto + link afiliasi dari Wandi 10 Des 2026; halaman Shopee tidak bisa diverifikasi otomatis (memblokir bot); harga+rating dicek kartu produk Threads 15 Des 2026",
+      "url": "produk/magic-twist-mop-alat-pel-peras-otomatis/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/magic-twist-mop-alat-pel-peras-otomatis/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/magic-twist-mop-alat-pel-peras-otomatis.jpg",
+      "link": "https://s.shopee.co.id/AUwETm44Hj",
+      "tautan_afiliat": "https://s.shopee.co.id/AUwETm44Hj",
+      "harga": "Rp34.900",
+      "price_text": "Rp34.900",
+      "harga_angka": 34900,
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "nama_halaman_produk": "Alat Pel Lantai Putar Otomatis Daya Serap Tinggi Stainless Miczson",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F709682351%2F55303602572?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AUwETm44Hj"
+    },
+    {
+      "slug": "panci-portable-listrik-multifunctional-teflon-450watt",
+      "nama": "Panci Portable Listrik Multifunctional Lapisan Teflon 450 Watt",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/40isepwxZ4"
+      ],
+      "harga_dari": "mulai Rp58.000",
+      "price_status": "harga kartu produk Threads 15 Des 2026 (Rp58.000-Rp61.000), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di kartu)",
+      "nama_halaman_produk": "rumahajaib1 - Panci Portable listrik Multifunctional Electric Frying Panci Listrik Lapisan Teflon Panci Listrik 450watt Panci (judul kartu terpotong)",
+      "deskripsi": "Panci portable listrik multifunctional lapisan Teflon 450 watt; rating visual 4,5 bintang dari 13537 penilaian di kartu produk.",
+      "tags": [
+        "panci listrik",
+        "panci portable",
+        "electric frying pan"
+      ],
+      "catatan_kurasi": "Harga kartu produk Threads 15 Des 2026 sesuai price_status, rating visual 4,5 bintang dari 13537 penilaian (label penilaian terpotong kartu). Nama toko dan jumlah terjual tidak tampil di kartu. Foto produk belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Kartu produk Threads dicek Muse 15 Des 2026; link afiliasi dari Wandi, dimasukkan ke katalog 15 Des 2026 atas perintah Wandi; foto belum ada",
+      "url": "produk/panci-portable-listrik-multifunctional-teflon-450watt/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F964846530%2F21185643399?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/40isepwxZ4"
+    },
+    {
+      "slug": "rak-troli-dapur-4-susun-beroda",
+      "nama": "Rak Troli Dapur 4 Susun Serbaguna Beroda Rak Penyimpanan Portable Organize Kamar Mandi",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/2qWvHREeHP"
+      ],
+      "harga_dari": "mulai Rp13.900",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp13.900-Rp33.900), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Rak Troli Dapur 4 Susun Serbaguna Beroda Rak Penyimpanan Portable Organize Kamar Mandi",
+      "deskripsi": "Rak Troli Dapur 4 Susun Serbaguna Beroda Rak Penyimpanan Portable Organize Kamar Mandi. Rating 4.9 dari 23,6RB penilaian, terjual 10RB+.",
+      "tags": [
+        "rak troli",
+        "rak dapur",
+        "rak penyimpanan"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp13.900-Rp33.900, rating 4.9 dari 23,6RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/rak-troli-dapur-4-susun-beroda/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1930223863%2F55667756643?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2qWvHREeHP"
+    },
+    {
+      "slug": "kain-lap-microfiber-30x30",
+      "nama": "Kain Lap Microfiber Multifungsi 30x30 cm Kain Lap Motor Mobil Dapur Rumah Cleaning",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/1gKxtIwcQ0"
+      ],
+      "harga_dari": "mulai Rp12.000",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp12.000), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Kain Lap Microfiber Multifungsi 30x30 cm Kain Lap Motor Mobil Dapur Rumah Cleaning",
+      "deskripsi": "Kain Lap Microfiber Multifungsi 30x30 cm Kain Lap Motor Mobil Dapur Rumah Cleaning. Rating 4.5 dari 329 penilaian, terjual 1RB+.",
+      "tags": [
+        "kain lap",
+        "microfiber",
+        "lap dapur"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp12.000, rating 4.5 dari 329 penilaian, terjual 1RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/kain-lap-microfiber-30x30/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F233954868%2F40021394652?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1gKxtIwcQ0"
+    },
+    {
+      "slug": "botol-tumbler-900ml-stainless",
+      "nama": "Botol Tumbler 900ml Stainless Steel Tahan Panas Dingin",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/4Vf9GWY5kf"
+      ],
+      "harga_dari": "mulai Rp63.990",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp63.990-Rp69.999), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Botol Tumbler 900ml Stainless Steel Tahan Panas Dingin",
+      "deskripsi": "Botol Tumbler 900ml Stainless Steel Tahan Panas Dingin. Rating 4.8 dari 8,3RB penilaian, terjual 10RB+.",
+      "tags": [
+        "tumbler",
+        "botol minum",
+        "stainless"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp63.990-Rp69.999, rating 4.8 dari 8,3RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/botol-tumbler-900ml-stainless/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F607593297%2F41561442154?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4Vf9GWY5kf"
+    },
+    {
+      "slug": "alat-press-bawang-putih-bulat",
+      "nama": "Alat Press Bawang Putih Bulat Garlic Presser - Penghancur Bawang Parutan Bawang",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/6q342tiIIO"
+      ],
+      "harga_dari": "mulai Rp11.288",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp11.288), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Alat Press Bawang Putih Bulat Garlic Presser - Penghancur Bawang Parutan Bawang",
+      "deskripsi": "Alat Press Bawang Putih Bulat Garlic Presser - Penghancur Bawang Parutan Bawang. Rating 4.7 dari 18,7RB penilaian, terjual 10RB+.",
+      "tags": [
+        "press bawang",
+        "garlic press",
+        "alat dapur"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp11.288, rating 4.7 dari 18,7RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/alat-press-bawang-putih-bulat/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F680351822%2F24409000978?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6q342tiIIO"
+    },
+    {
+      "slug": "rak-wastafel-plastik-tempat-sabun",
+      "nama": "Rak wastafel plastik rak dapur serbaguna tempat sabun portable dengan holder kain",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/qlqtsjtyD"
+      ],
+      "harga_dari": "mulai Rp10.900",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp10.900), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Rak wastafel plastik rak dapur serbaguna tempat sabun portable dengan holder kain",
+      "deskripsi": "Rak wastafel plastik rak dapur serbaguna tempat sabun portable dengan holder kain. Rating 4.9 dari 6,2RB penilaian, terjual 10RB+.",
+      "tags": [
+        "rak wastafel",
+        "tempat sabun",
+        "rak dapur"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp10.900, rating 4.9 dari 6,2RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/rak-wastafel-plastik-tempat-sabun/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1928136770%2F54767411700?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/qlqtsjtyD"
+    },
+    {
+      "slug": "karpet-bulu-rasfur-150x100",
+      "nama": "Karpet Bulu Rasfur Tebal 5mm 150x100 Daswol",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/7AfuRWy9Rb"
+      ],
+      "harga_dari": "mulai Rp36.923",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp36.923), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Karpet Bulu Rasfur Tebal 5mm 150x100 Daswol",
+      "deskripsi": "Karpet Bulu Rasfur Tebal 5mm 150x100 Daswol. Rating 4.6 dari 8,2RB penilaian, terjual 10RB+.",
+      "tags": [
+        "karpet bulu",
+        "rasfur",
+        "karpet"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp36.923, rating 4.6 dari 8,2RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/karpet-bulu-rasfur-150x100/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F233202071%2F41169073294?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/7AfuRWy9Rb"
+    },
+    {
+      "slug": "indo-packaging-aluminium-foil-tray-bx4381",
+      "nama": "INDO PACKAGING Alumunium Foil Tray BX 4381 Ekonomis Cup Tutup Pisah",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/3qPSTQbw37"
+      ],
+      "harga_dari": "mulai Rp620",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp620-Rp1.054), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "INDO PACKAGING Alumunium Foil Tray BX 4381 Ekonomis Cup Tutup Pisah",
+      "deskripsi": "INDO PACKAGING Alumunium Foil Tray BX 4381 Ekonomis Cup Tutup Pisah. Rating 4.8 dari 2,8RB penilaian, terjual 10RB+.",
+      "tags": [
+        "aluminium foil tray",
+        "wadah foil",
+        "packaging"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp620-Rp1.054, rating 4.8 dari 2,8RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/indo-packaging-aluminium-foil-tray-bx4381/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1208563029%2F29063309462?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3qPSTQbw37"
+    },
+    {
+      "slug": "gorden-kolong-dapur-katun-embos",
+      "nama": "Gorden Kolong Dapur Tinggi 50-90 Lebar 120cm Bahan Katun Polos Embos Tebal 100gsm",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/8po8Qf4Q9w"
+      ],
+      "harga_dari": "mulai Rp17.999",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp17.999-Rp23.999), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Gorden Kolong Dapur Tinggi 50-90 Lebar 120cm Bahan Katun Polos Embos Tebal 100gsm",
+      "deskripsi": "Gorden Kolong Dapur Tinggi 50-90 Lebar 120cm Bahan Katun Polos Embos Tebal 100gsm. Rating 4.9 dari 1,2RB penilaian, terjual 8RB+.",
+      "tags": [
+        "gorden kolong",
+        "gorden dapur"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp17.999-Rp23.999, rating 4.9 dari 1,2RB penilaian, terjual 8RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/gorden-kolong-dapur-katun-embos/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1796254688%2F55111735182?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8po8Qf4Q9w"
+    },
+    {
+      "slug": "remdin-rak-sepatu-susun",
+      "nama": "Remdin Rak Sepatu X Rak Sepatu Susun Rak Sendal Serbaguna Plastik",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/3g62HCHzMb"
+      ],
+      "harga_dari": "mulai Rp11.700",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp11.700), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Remdin Rak Sepatu X Rak Sepatu Susun Rak Sendal Serbaguna Plastik",
+      "deskripsi": "Remdin Rak Sepatu X Rak Sepatu Susun Rak Sendal Serbaguna Plastik. Rating 4.7 dari 3,4RB penilaian, terjual 10RB+.",
+      "tags": [
+        "rak sepatu",
+        "rak sendal"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp11.700, rating 4.7 dari 3,4RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/remdin-rak-sepatu-susun/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1681385711%2F46603277158?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3g62HCHzMb"
+    },
+    {
+      "slug": "sonic-cleaner-pembersih-green-tea",
+      "nama": "Sonic Cleaner Pembersih Serbaguna Green Tea Cairan Pembersih Kulkas Kompor Peralatan Dapur Rumah Tangga",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/4LLj4RfNP2"
+      ],
+      "harga_dari": "mulai Rp9.900",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp9.900), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Sonic Cleaner Pembersih Serbaguna Green Tea Cairan Pembersih Kulkas Kompor Peralatan Dapur Rumah Tangga",
+      "deskripsi": "Sonic Cleaner Pembersih Serbaguna Green Tea Cairan Pembersih Kulkas Kompor Peralatan Dapur Rumah Tangga. Rating 4.7 dari 346 penilaian, terjual 909.",
+      "tags": [
+        "cairan pembersih",
+        "sonic cleaner",
+        "pembersih dapur"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp9.900, rating 4.7 dari 346 penilaian, terjual 909, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/sonic-cleaner-pembersih-green-tea/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F540771148%2F50656543780?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4LLj4RfNP2"
+    },
+    {
+      "slug": "paket-6-mangkok-bowl-microwave",
+      "nama": "Paket Isi 6 Mangkok Bowl Microwave Tahan Panas Anti Pecah",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/40isfqXZzZ"
+      ],
+      "harga_dari": "mulai Rp8.999",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp8.999-Rp15.999), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Paket Isi 6 Mangkok Bowl Microwave Tahan Panas Anti Pecah",
+      "deskripsi": "Paket Isi 6 Mangkok Bowl Microwave Tahan Panas Anti Pecah. Rating 4.8 dari 6RB penilaian, terjual 10RB+.",
+      "tags": [
+        "mangkok",
+        "bowl microwave"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp8.999-Rp15.999, rating 4.8 dari 6RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/paket-6-mangkok-bowl-microwave/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F289149284%2F44071313266?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/40isfqXZzZ"
+    },
+    {
+      "slug": "set-12-pcs-melamin-tebal",
+      "nama": "Set Isi 12 PCS Melamin Tebal 4 Piring Makan 4 Mangkuk Bakso 4 Gelas Minum Melamin Terlaris SNI",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/4qHzfOYGVx"
+      ],
+      "harga_dari": "mulai Rp29.000",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp29.000), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Set Isi 12 PCS Melamin Tebal 4 Piring Makan 4 Mangkuk Bakso 4 Gelas Minum Melamin Terlaris SNI",
+      "deskripsi": "Set Isi 12 PCS Melamin Tebal 4 Piring Makan 4 Mangkuk Bakso 4 Gelas Minum Melamin Terlaris SNI. Rating 4.7 dari 533 penilaian, terjual 1RB+.",
+      "tags": [
+        "set melamin",
+        "piring melamin",
+        "mangkuk melamin"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp29.000, rating 4.7 dari 533 penilaian, terjual 1RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/set-12-pcs-melamin-tebal/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F221610562%2F55851118761?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4qHzfOYGVx"
+    },
+    {
+      "slug": "rinso-cair-botolan-500an-isi-96",
+      "nama": "Rinso Cair 500an Isi 96 Pcs Sachet 20gr Rentengan",
+      "gambar": "",
+      "galeri": [],
+      "tautan": [
+        "https://s.shopee.co.id/6VQDeCzkDJ"
+      ],
+      "harga_dari": "mulai Rp10.400",
+      "price_status": "harga halaman produk Shopee 15 Des 2026 (Rp10.400-Rp51.500), bisa berubah",
+      "last_checked": "2026-12-15",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di tampilan awal)",
+      "nama_halaman_produk": "Rinso Cair 500an isi 96 Pcs | Rinso Liquid Detergen Cair Saset 20 gr (1/6/8 renteng)",
+      "deskripsi": "Rinso Cair 500an Isi 96 Pcs Sachet 20gr Rentengan. Rating 4.5 dari 2RB penilaian, terjual 7RB+. Listing beda dari Rinso Cair Sachet 1 Dus 18ml: yang ini sachet 20gr rentengan (1/6/8 renteng), yang lama sachet 18ml dus (cek ulang 15 Des 2026, keduanya cair sachet, bukan botolan).",
+      "tags": [
+        "rinso cair",
+        "deterjen cair",
+        "rinso sachet",
+        "rentengan"
+      ],
+      "catatan_kurasi": "Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp10.400-Rp51.500, rating 4.5 dari 2RB penilaian, terjual 7RB+, varian warna Fresh Pink/Essence Ungu/Gold emas/Acak + ukuran 1/6/8 renteng, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Bukan duplikat Rinso sachet 18ml dus: ini sachet 20gr rentengan, listing beda (cek ulang 15 Des 2026). Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Halaman produk Shopee dibuka di chat utama 15 Des 2026; link afiliasi dari Wandi; foto belum ada",
+      "url": "produk/rinso-cair-botolan-500an-isi-96/",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59812625%2F42274890655?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6VQDeCzkDJ"
+    },
+    {
+      "slug": "mini-rice-cooker-multifungsi-us-stores",
+      "nama": "Mini Rice Cooker Multifungsi U.S. Stores",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mini-rice-cooker-multifungsi-us-stores.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mini-rice-cooker-multifungsi-us-stores.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/80F8CXrEu5"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-19",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "U.S. Stores (terlihat di gambar)",
+      "nama_halaman_produk": "Mini Rice Cooker Multifungsi U.S. Stores",
+      "deskripsi": "Mini rice cooker multifungsi untuk masak, kukus, dan hangatkan, desain ringkas hemat tempat, 1 set lengkap dengan panci dalam, wadah kukus stainless, gelas takar, dan centong seperti terlihat di gambar.",
+      "tags": [
+        "rice cooker",
+        "mini rice cooker",
+        "penanak nasi",
+        "rice cooker multifungsi",
+        "u.s. stores",
+        "peralatan dapur"
+      ],
+      "catatan_kurasi": "Data dari gambar dan link yang dikirim Wandi 19 Des 2026. Gambar menampilkan tulisan Mini Rice Cooker Multifungsi, Masak - Kukus - Hangatkan, 1 Set Lengkap, desain ringkas, hemat tempat mudah disimpan. Harga, rating, kapasitas, dan watt tidak terlihat, jadi tidak dikarang; cek tautan Shopee untuk detail terbaru.",
+      "sumber_data": "Gambar dan link afiliasi dari Wandi 19 Des 2026; harga belum terverifikasi",
+      "url": "produk/mini-rice-cooker-multifungsi-us-stores/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mini-rice-cooker-multifungsi-us-stores/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mini-rice-cooker-multifungsi-us-stores.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mini-rice-cooker-multifungsi-us-stores.jpg",
+      "link": "https://s.shopee.co.id/80F8CXrEu5",
+      "tautan_afiliat": "https://s.shopee.co.id/80F8CXrEu5",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F898305360%2F23704622514?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/80F8CXrEu5"
+    },
+    {
+      "slug": "panci-bbq-grill-30cm-m-1053",
+      "nama": "Panci BBQ Grill 30cm M-1053 Alat Pemanggang Barbeque Portable",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053-2.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053-3.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053-4.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AAJcmoLI1E"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-19",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di gambar)",
+      "nama_halaman_produk": "Panci BBQ Grill 30cm M-1053/M-1053A Grill Pan Multifungsi Alat Pemanggang Barbeque",
+      "deskripsi": "Panci BBQ grill 30cm M-1053/M-1053A alat pemanggang barbeque portable multifungsi dengan jaring panggangan, wadah arang, dan pegangan anti panas seperti terlihat di gambar. Praktis untuk memanggang sate dan barbeque di rumah.",
+      "tags": [
+        "panci bbq grill",
+        "alat pemanggang barbeque",
+        "grill pan",
+        "pemanggang portable",
+        "bbq grill 30cm",
+        "peralatan dapur"
+      ],
+      "catatan_kurasi": "Data dari 4 gambar dan link yang dikirim Wandi 19 Des 2026; halaman Shopee tidak terbaca teksnya saat dicek, jadi nama persis halaman produk, harga, dan rating tidak dikarang. Tulisan di gambar: Grill Pan Multifungsi Alat Pemanggang Barbeque, Panci BBQ Grill 30cm M-1053/M-1053A, memanggang portable dan mudah, desain pegangan anti panas. Cek tautan Shopee untuk detail terbaru.",
+      "sumber_data": "Gambar dan link afiliasi dari Wandi 19 Des 2026; harga belum terverifikasi",
+      "url": "produk/panci-bbq-grill-30cm-m-1053/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/panci-bbq-grill-30cm-m-1053/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-bbq-grill-30cm-m-1053.jpg",
+      "link": "https://s.shopee.co.id/AAJcmoLI1E",
+      "tautan_afiliat": "https://s.shopee.co.id/AAJcmoLI1E",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F615830502%2F40173507433?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AAJcmoLI1E"
+    },
+    {
+      "slug": "toples-penyimpanan-makanan-kedap-udara-snap",
+      "nama": "Toples Kotak Penyimpanan Makanan Transparan Kedap Udara Pengunci Snap",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/toples-penyimpanan-makanan-kedap-udara-snap.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/toples-penyimpanan-makanan-kedap-udara-snap.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/toples-penyimpanan-makanan-kedap-udara-snap-2.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/toples-penyimpanan-makanan-kedap-udara-snap-3.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/toples-penyimpanan-makanan-kedap-udara-snap-4.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/toples-penyimpanan-makanan-kedap-udara-snap-5.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/toples-penyimpanan-makanan-kedap-udara-snap-6.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6L6uE0tG9B"
+      ],
+      "harga_dari": "Cek harga & promo di Shopee",
+      "price_status": "belum terverifikasi - cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-19",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil di gambar)",
+      "nama_halaman_produk": "Toples Kotak Penyimpanan Makanan Transparan Kedap Udara Pengunci Snap",
+      "deskripsi": "Toples/kotak penyimpanan makanan transparan kedap udara dengan pengunci ganda model snap (double lock), anti tumpah, mudah dibuka-ditutup, dan bisa ditumpuk (stackable) seperti terlihat di gambar. Isi mudah dilihat tanpa membuka tutupnya, cocok untuk menyimpan bahan makanan kering agar lebih awet. Contoh ukuran di gambar: 460 ml, 10,5 x 6,5 cm.",
+      "tags": [
+        "toples penyimpanan makanan",
+        "kotak penyimpanan kedap udara",
+        "food storage transparan",
+        "pengunci snap",
+        "stackable",
+        "peralatan dapur"
+      ],
+      "catatan_kurasi": "Data dari 6 gambar dan link yang dikirim Wandi 19 Des 2026; halaman Shopee tidak terbaca teksnya saat dicek, jadi nama persis halaman produk, harga, dan rating tidak dikarang. Tulisan di gambar: simpan makanan lebih awet, kedap udara, bisa ditumpuk, transparan mudah dilihat, pengunci ganda model snap anti tumpah, 460 ml, 10,5 cm x 6,5 cm. Cek tautan Shopee untuk detail terbaru.",
+      "sumber_data": "Gambar dan link afiliasi dari Wandi 19 Des 2026; harga belum terverifikasi",
+      "url": "produk/toples-penyimpanan-makanan-kedap-udara-snap/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/toples-penyimpanan-makanan-kedap-udara-snap/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/toples-penyimpanan-makanan-kedap-udara-snap.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/toples-penyimpanan-makanan-kedap-udara-snap.jpg",
+      "link": "https://s.shopee.co.id/6L6uE0tG9B",
+      "tautan_afiliat": "https://s.shopee.co.id/6L6uE0tG9B",
+      "harga": "Cek harga & promo di Shopee",
+      "price_text": "Cek harga & promo di Shopee",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F401066927%2F43651496518?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6L6uE0tG9B"
+    },
+    {
+      "slug": "panci-presto-aluminium-premium-3l-4l-7l-11l",
+      "nama": "Panci Presto Aluminium Premium 3L 4L 7L 11L Pressure Cooker",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-presto-aluminium-premium-3l-4l-7l-11l.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-presto-aluminium-premium-3l-4l-7l-11l.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2BHPtFUdhY"
+      ],
+      "harga_dari": "Rp188.100",
+      "price_status": "harga terlihat Rp188.100 di halaman produk Shopee 22 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Hippo Shop",
+      "nama_halaman_produk": "[Garansi permanen] Panci Presto Aluminium 3L 4L 7L 11L Premium Pressure Cooker Anti Lengket Aman Cepat Masak untuk Kompor Gas",
+      "deskripsi": "Panci presto aluminium premium pressure cooker anti lengket, pilihan 3L 4L 7L 11L, aman dan cepat masak untuk kompor gas, garansi permanen.",
+      "tags": [
+        "panci presto",
+        "pressure cooker",
+        "panci aluminium",
+        "perangkat dapur"
+      ],
+      "catatan_kurasi": "Dari link Wandi 22 Des 2026.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/panci-presto-aluminium-premium-3l-4l-7l-11l/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/panci-presto-aluminium-premium-3l-4l-7l-11l/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-presto-aluminium-premium-3l-4l-7l-11l.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-presto-aluminium-premium-3l-4l-7l-11l.jpg",
+      "link": "https://s.shopee.co.id/2BHPtFUdhY",
+      "tautan_afiliat": "https://s.shopee.co.id/2BHPtFUdhY",
+      "harga": "Rp188.100",
+      "price_text": "Rp188.100",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1558735154%2F50915923734?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2BHPtFUdhY"
+    },
+    {
+      "slug": "panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable",
+      "nama": "Panci Listrik Watt Rendah Serbaguna 2.2L Kompor Elektrik Portable",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5frIFGRd8i"
+      ],
+      "harga_dari": "Rp295.450",
+      "price_status": "harga terlihat Rp295.450 di halaman produk Shopee 2026-12-22 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-22",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "KokohFit-Gubuk",
+      "nama_halaman_produk": "COD Panci Listrik Watt Rendah Serbaguna 2.2L / Kompor Elektrik Portable / Travel Electric Cooker / Kompor Listrik Multifungsi",
+      "deskripsi": "Panci listrik watt rendah serbaguna 2.2L, kompor elektrik portable travel electric cooker multifungsi.",
+      "tags": [
+        "panci listrik",
+        "kompor elektrik portable",
+        "electric cooker"
+      ],
+      "varian": [
+        {
+          "nama": "Hijau Tua",
+          "warna": "Hijau Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable-hijau-tua.jpg",
+          "harga": "Rp295.450"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable-putih.jpg",
+          "harga": "Rp295.450"
+        },
+        {
+          "nama": "Hijau muda",
+          "warna": "Hijau muda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable-hijau-muda.jpg",
+          "harga": "Rp295.450"
+        },
+        {
+          "nama": "hitam",
+          "warna": "hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable-hitam.jpg",
+          "harga": "Rp295.450"
+        }
+      ],
+      "ukuran": [
+        "2.2L"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-22.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/panci-listrik-watt-rendah-serbaguna-2-2l-kompor-elektrik-portable.jpg",
+      "link": "https://s.shopee.co.id/5frIFGRd8i",
+      "tautan_afiliat": "https://s.shopee.co.id/5frIFGRd8i",
+      "harga": "Rp295.450",
+      "price_text": "Rp295.450",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1383564982%2F26421397342?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5frIFGRd8i"
+    },
+    {
+      "slug": "technoplast-lovelo-punch-bowl-set-mangkuk-es-buah",
+      "nama": "Technoplast Lovelo Punch Bowl Set Mangkuk Es Buah",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-bowl-hijau-only-m.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-purple.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-white-crystal.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-red.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-hijau.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/80FLERoRZ8"
+      ],
+      "harga_dari": "Rp48.583",
+      "price_status": "harga terlihat Rp48.583 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Technoplast Lovelo Punch Bowl Set | Mangkuk Es Buah | Tempat Es Buah | Mangkok Besar Sop Buah BPA Free - Food Grade",
+      "deskripsi": "Technoplast Lovelo Punch Bowl Set Mangkuk Es Buah.",
+      "tags": [
+        "technoplast",
+        "lovelo",
+        "punch",
+        "bowl",
+        "set"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg",
+      "link": "https://s.shopee.co.id/80FLERoRZ8",
+      "tautan_afiliat": "https://s.shopee.co.id/80FLERoRZ8",
+      "harga": "Rp48.583",
+      "price_text": "Rp48.583",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "L Cokelat",
+          "warna": "L Cokelat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-cokelat.jpg"
+        },
+        {
+          "nama": "Bowl Hijau Only M",
+          "warna": "Bowl Hijau Only M",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-bowl-hijau-only-m.jpg"
+        },
+        {
+          "nama": "L Purple",
+          "warna": "L Purple",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-purple.jpg"
+        },
+        {
+          "nama": "L White Crystal",
+          "warna": "L White Crystal",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-white-crystal.jpg"
+        },
+        {
+          "nama": "L RED",
+          "warna": "L RED",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-red.jpg"
+        },
+        {
+          "nama": "L Hijau",
+          "warna": "L Hijau",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/technoplast-lovelo-punch-bowl-set-mangkuk-es-buah-l-hijau.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F59558660%2F27777382879?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/80FLERoRZ8"
+    },
+    {
+      "slug": "aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu",
+      "nama": "Aescrafy Cermin Frame Bulat Dinding Kamar Ruang Tamu",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-kayu-muda.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-kayu-tua.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/115atfgyc8"
+      ],
+      "harga_dari": "Rp156.950",
+      "price_status": "harga terlihat Rp156.950 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Aescrafy Cermin Frame Bulat – Cermin Dinding Untuk Kamar & Ruang Tamu",
+      "deskripsi": "Aescrafy Cermin Frame Bulat Dinding Kamar Ruang Tamu.",
+      "tags": [
+        "aescrafy",
+        "cermin",
+        "frame",
+        "bulat",
+        "dinding"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg",
+      "link": "https://s.shopee.co.id/115atfgyc8",
+      "tautan_afiliat": "https://s.shopee.co.id/115atfgyc8",
+      "harga": "Rp156.950",
+      "price_text": "Rp156.950",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-hitam.jpg"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-putih.jpg"
+        },
+        {
+          "nama": "Kayu Muda",
+          "warna": "Kayu Muda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-kayu-muda.jpg"
+        },
+        {
+          "nama": "Kayu Tua",
+          "warna": "Kayu Tua",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/aescrafy-cermin-frame-bulat-dinding-kamar-ruang-tamu-kayu-tua.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F857136196%2F25765272260?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/115atfgyc8"
+    },
+    {
+      "slug": "bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda",
+      "nama": "Bak Mandi Terazzo Putih Lovenia Jumbo dengan Roda",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-jumbo-max-60-putih.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8045-gayung-putih.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5frQSPHWnR"
+      ],
+      "harga_dari": "Rp156.750",
+      "price_status": "harga terlihat Rp156.750 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "BAK MANDI ESTETIK TERAZZO PUTIH LOVENIA JUMBO BAK AIR PLASTIK TEBAL DENGAN RODA GRATIS GAYUNG",
+      "deskripsi": "Bak Mandi Terazzo Putih Lovenia Jumbo dengan Roda.",
+      "tags": [
+        "bak",
+        "mandi",
+        "terazzo",
+        "putih",
+        "lovenia"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar belum ada URL-nya.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg",
+      "link": "https://s.shopee.co.id/5frQSPHWnR",
+      "tautan_afiliat": "https://s.shopee.co.id/5frQSPHWnR",
+      "harga": "Rp156.750",
+      "price_text": "Rp156.750",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PC 8050 GAYUNG PUTIH",
+          "warna": "PC 8050 GAYUNG PUTIH",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8050-gayung-putih.jpg"
+        },
+        {
+          "nama": "JUMBO MAX 60 PUTIH",
+          "warna": "JUMBO MAX 60 PUTIH",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-jumbo-max-60-putih.jpg"
+        },
+        {
+          "nama": "PC 8045 GAYUNG PUTIH",
+          "warna": "PC 8045 GAYUNG PUTIH",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bak-mandi-terazzo-putih-lovenia-jumbo-dengan-roda-pc-8045-gayung-putih.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F44240287%2F49850210599?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5frQSPHWnR"
+    },
+    {
+      "slug": "piring-rotan-plastik-12-pcs-1-lusin-bpa-free",
+      "nama": "Piring Rotan Plastik 12 Pcs 1 Lusin BPA Free",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/piring-rotan-plastik-12-pcs-1-lusin-bpa-free.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/piring-rotan-plastik-12-pcs-1-lusin-bpa-free.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKdG12l5KO",
+        "https://s.shopee.co.id/3LTBsWzIQA"
+      ],
+      "harga_dari": "Rp15.798",
+      "price_status": "harga terlihat Rp15.798 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "PIRING ROTAN PLASTIK 12 PCS (1 LUSIN) BPA FREE",
+      "deskripsi": "Piring Rotan Plastik 12 PCS (1 Lusin) BPA Free. Rating 4.9 dari 2,3RB penilaian, terjual 10RB+.",
+      "tags": [
+        "piring",
+        "rotan",
+        "plastik",
+        "pcs",
+        "lusin",
+        "piring rotan",
+        "piring plastik"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp15.898, rating 4.9 dari 2,3RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/piring-rotan-plastik-12-pcs-1-lusin-bpa-free/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/piring-rotan-plastik-12-pcs-1-lusin-bpa-free/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/piring-rotan-plastik-12-pcs-1-lusin-bpa-free.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/piring-rotan-plastik-12-pcs-1-lusin-bpa-free.jpg",
+      "link": "https://s.shopee.co.id/AKdG12l5KO",
+      "tautan_afiliat": "https://s.shopee.co.id/AKdG12l5KO",
+      "harga": "Rp15.798",
+      "price_text": "Rp15.798",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1611987626%2F26390105807?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AKdG12l5KO"
+    },
+    {
+      "slug": "kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum",
+      "nama": "Kotak Bekal Stainless 2 Tingkat 304 Lunch Box Vacuum",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/Lpu6iY6tj",
+        "https://s.shopee.co.id/2Laegp4TeG"
+      ],
+      "harga_dari": "Rp41.800-Rp113.500",
+      "price_status": "harga terlihat Rp41.800-Rp113.500 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Kotak Bekal Stainless 2 Tingkat Stainless Steel 304 / Lunch Box Vacuum Sup Dengan Sendok Stainless",
+      "deskripsi": "Kotak bekal stainless 2 tingkat bahan stainless steel 304, lunch box vacuum untuk sup, dilengkapi sendok stainless. Rating 4.8 dari 1,4RB penilaian, terjual 5RB+.",
+      "tags": [
+        "kotak",
+        "bekal",
+        "stainless",
+        "tingkat",
+        "304",
+        "kotak bekal",
+        "lunch box",
+        "stainless 304"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Data dari tampilan awal halaman produk Shopee 15 Des 2026: harga Rp39.600-Rp107.800, rating 4.8 dari 1,4RB penilaian, terjual 5RB+, pre-order tidak terlihat. Nama toko tidak tampil dan tidak dikarang. Foto produk belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kotak-bekal-stainless-2-tingkat-304-lunch-box-vacuum.jpg",
+      "link": "https://s.shopee.co.id/Lpu6iY6tj",
+      "tautan_afiliat": "https://s.shopee.co.id/Lpu6iY6tj",
+      "harga": "Rp41.800-Rp113.500",
+      "price_text": "Rp41.800-Rp113.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F631131742%2F24785452180?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/Lpu6iY6tj"
+    },
+    {
+      "slug": "kursi-dan-meja-lasco-kerang-shell-kayu-minimalis",
+      "nama": "Kursi dan Meja Lasco Kerang Shell Kayu Minimalis",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kursi-dan-meja-lasco-kerang-shell-kayu-minimalis.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kursi-dan-meja-lasco-kerang-shell-kayu-minimalis.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9V491aLlr8"
+      ],
+      "harga_dari": "Rp280.000-Rp680.000",
+      "price_status": "harga terlihat Rp280.000-Rp680.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "KURSI DAN MEJA LASCO / MEJA KURSI KERANG / KURSI SHELL / MEJA TAMU / MEJA TERAS KAYU MINIMALIS MODERN",
+      "deskripsi": "Kursi dan Meja Lasco Kerang Shell Kayu Minimalis.",
+      "tags": [
+        "kursi",
+        "dan",
+        "meja",
+        "lasco",
+        "kerang"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/kursi-dan-meja-lasco-kerang-shell-kayu-minimalis/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kursi-dan-meja-lasco-kerang-shell-kayu-minimalis/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kursi-dan-meja-lasco-kerang-shell-kayu-minimalis.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kursi-dan-meja-lasco-kerang-shell-kayu-minimalis.jpg",
+      "link": "https://s.shopee.co.id/9V491aLlr8",
+      "tautan_afiliat": "https://s.shopee.co.id/9V491aLlr8",
+      "harga": "Rp280.000-Rp680.000",
+      "price_text": "Rp280.000-Rp680.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1587813615%2F26243663390?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9V491aLlr8"
+    },
+    {
+      "slug": "lazzen-rak-piring-wastafel-stainless-steel-hitam",
+      "nama": "Lazzen Rak Piring Wastafel Stainless Steel Hitam",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-stainless-steel-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-stainless-steel-hitam.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSkVNxGVJ",
+        "https://s.shopee.co.id/4LLpp8DmDq"
+      ],
+      "harga_dari": "Rp194.999",
+      "price_status": "harga terlihat Rp194.999 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "LAZZEN - Rak Piring Wastafel Stainless Steel Hitam Cuci Piring Rak Piring Dapur Penyimpanan Dapur Stainless Steel Dish Rack Muat Mangkuk Dan Piring",
+      "deskripsi": "Rak piring wastafel 2 tingkat warna hitam dengan keranjang kawat di atas wastafel dapur, tempat piring dan gelas, holder alat makan, gantungan peralatan dapur, keranjang kecil untuk spons/botol, serta holder talenan atau tutup panci di sisi kiri.",
+      "tags": [
+        "lazzen",
+        "rak",
+        "piring",
+        "wastafel",
+        "stainless",
+        "rak piring",
+        "rak wastafel",
+        "rak dapur",
+        "peniris piring"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Data dari gambar dan link yang dikirim Wandi 19 Des 2026. Gambar menampilkan rak 2 tingkat di atas wastafel dengan tulisan Lazzen, Pengiriman 24 jam, dan support COD. Harga, rating, ukuran, dan nama toko tidak terlihat, jadi tidak dikarang; cek tautan Shopee untuk detail terbaru.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/lazzen-rak-piring-wastafel-stainless-steel-hitam/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/lazzen-rak-piring-wastafel-stainless-steel-hitam/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-stainless-steel-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lazzen-rak-piring-wastafel-stainless-steel-hitam.jpg",
+      "link": "https://s.shopee.co.id/gSkVNxGVJ",
+      "tautan_afiliat": "https://s.shopee.co.id/gSkVNxGVJ",
+      "harga": "Rp194.999",
+      "price_text": "Rp194.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1449489467%2F29582124038?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/gSkVNxGVJ"
+    },
+    {
+      "slug": "dgc-jemuran-lipat-dinding-stainless-steel",
+      "nama": "DGC Jemuran Lipat Dinding Stainless Steel",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-4bar-120cm.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-4bar-200cm.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-5bar-180cm.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-5bar-200cm.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-x-2-160cm.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1LiRIcyit2"
+      ],
+      "harga_dari": "Rp110.000",
+      "price_status": "harga terlihat Rp110.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "DGC Jemuran Lipat Dinding Jemuran Dinding Jemuran Baju Stainless Steel Jemuran Baju Pakaian Dinding",
+      "deskripsi": "DGC Jemuran Lipat Dinding Stainless Steel.",
+      "tags": [
+        "dgc",
+        "jemuran",
+        "lipat",
+        "dinding",
+        "stainless"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/dgc-jemuran-lipat-dinding-stainless-steel/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dgc-jemuran-lipat-dinding-stainless-steel/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg",
+      "link": "https://s.shopee.co.id/1LiRIcyit2",
+      "tautan_afiliat": "https://s.shopee.co.id/1LiRIcyit2",
+      "harga": "Rp110.000",
+      "price_text": "Rp110.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "3BAR-100CM",
+          "warna": "3BAR-100CM",
+          "gambar": ""
+        },
+        {
+          "nama": "3BAR-200CM",
+          "warna": "3BAR-200CM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-3bar-200cm.jpg"
+        },
+        {
+          "nama": "4BAR-120CM",
+          "warna": "4BAR-120CM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-4bar-120cm.jpg"
+        },
+        {
+          "nama": "4BAR-200CM",
+          "warna": "4BAR-200CM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-4bar-200cm.jpg"
+        },
+        {
+          "nama": "5BAR-180CM",
+          "warna": "5BAR-180CM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-5bar-180cm.jpg"
+        },
+        {
+          "nama": "5BAR-200CM",
+          "warna": "5BAR-200CM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-5bar-200cm.jpg"
+        },
+        {
+          "nama": "X：2--160CM",
+          "warna": "X：2--160CM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dgc-jemuran-lipat-dinding-stainless-steel-x-2-160cm.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1291029960%2F26710786062?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1LiRIcyit2"
+    },
+    {
+      "slug": "rak-gas-tatakan-gas-dapur-minimalis-serbaguna",
+      "nama": "Rak Gas Tatakan Gas Dapur Minimalis Serbaguna",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-gas-tatakan-gas-dapur-minimalis-serbaguna-hitam.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-gas-tatakan-gas-dapur-minimalis-serbaguna-hitam.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2LayUVtMPd"
+      ],
+      "harga_dari": "Rp26.999",
+      "price_status": "harga terlihat Rp26.999 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Rak gas tatakan gas dapur minimalis serbaguna",
+      "deskripsi": "Rak Gas Tatakan Gas Dapur Minimalis Serbaguna.",
+      "tags": [
+        "rak",
+        "gas",
+        "tatakan",
+        "gas",
+        "dapur"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/rak-gas-tatakan-gas-dapur-minimalis-serbaguna/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/rak-gas-tatakan-gas-dapur-minimalis-serbaguna/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-gas-tatakan-gas-dapur-minimalis-serbaguna-hitam.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-gas-tatakan-gas-dapur-minimalis-serbaguna-hitam.jpg",
+      "link": "https://s.shopee.co.id/2LayUVtMPd",
+      "tautan_afiliat": "https://s.shopee.co.id/2LayUVtMPd",
+      "harga": "Rp26.999",
+      "price_text": "Rp26.999",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-gas-tatakan-gas-dapur-minimalis-serbaguna-hitam.jpg"
+        },
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-gas-tatakan-gas-dapur-minimalis-serbaguna-hitam.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1892757379%2F53465592672?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2LayUVtMPd"
+    },
+    {
+      "slug": "lunalife-timbangan-dapur-digital-dksr01-10kg",
+      "nama": "Lunalife Timbangan Dapur Digital DKSR01 10kg",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lunalife-timbangan-dapur-digital-dksr01-10kg-utama.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lunalife-timbangan-dapur-digital-dksr01-10kg-utama.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8poSETkzA9"
+      ],
+      "harga_dari": "Rp35.857",
+      "price_status": "harga terlihat Rp35.857 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "LUNALIFE Timbangan Dapur Digital DKSR01 10kg/1g Akurasi Kitchen Scale Kue/Kopi/Bumbu Lengkap dengan Wadah",
+      "deskripsi": "Lunalife Timbangan Dapur Digital DKSR01 10kg.",
+      "tags": [
+        "lunalife",
+        "timbangan",
+        "dapur",
+        "digital",
+        "dksr01"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/lunalife-timbangan-dapur-digital-dksr01-10kg/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/lunalife-timbangan-dapur-digital-dksr01-10kg/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lunalife-timbangan-dapur-digital-dksr01-10kg-utama.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/lunalife-timbangan-dapur-digital-dksr01-10kg-utama.jpg",
+      "link": "https://s.shopee.co.id/8poSETkzA9",
+      "tautan_afiliat": "https://s.shopee.co.id/8poSETkzA9",
+      "harga": "Rp35.857",
+      "price_text": "Rp35.857",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F235366596%2F49208310790?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8poSETkzA9"
+    },
+    {
+      "slug": "sabun-cuci-piring-1-liter-2",
+      "nama": "Sabun Cuci Piring 1 Liter",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabun-cuci-piring-1-liter-2-utama.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabun-cuci-piring-1-liter-2-utama.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9V491j9bvm",
+        "https://s.shopee.co.id/9pgfcSsthk"
+      ],
+      "harga_dari": "Rp11.000",
+      "price_status": "harga terlihat Rp11.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "sabun cucu piring 1liter",
+      "deskripsi": "Sabun Cuci Piring 1 Liter. Rating 4.3 dari 6,5RB penilaian, terjual 10RB+.",
+      "tags": [
+        "sabun",
+        "cuci",
+        "piring",
+        "liter",
+        "sabun cuci piring",
+        "deterjen cair"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026. Data tampilan awal halaman produk Shopee 15 Des 2026: harga Rp11.000, rating 4.3 dari 6,5RB penilaian, terjual 10RB+, pre-order tidak terlihat. Nama toko tidak tampil, tidak dikarang. Foto belum ada, menunggu foto dari Wandi.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/sabun-cuci-piring-1-liter-2/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/sabun-cuci-piring-1-liter-2/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabun-cuci-piring-1-liter-2-utama.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/sabun-cuci-piring-1-liter-2-utama.jpg",
+      "link": "https://s.shopee.co.id/9V491j9bvm",
+      "tautan_afiliat": "https://s.shopee.co.id/9V491j9bvm",
+      "harga": "Rp11.000",
+      "price_text": "Rp11.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1651671075%2F41823692777?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9V491j9bvm"
+    },
+    {
+      "slug": "hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor",
+      "nama": "HL Rak Gantung Kamar Mandi Serbaguna Tanpa Bor",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor-hitam-violet-type-1.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor-hitam-violet-type-1.jpg",
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor-putih-violet-type-2.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1qehtis6Kb"
+      ],
+      "harga_dari": "Rp49.990-Rp59.990",
+      "price_status": "harga terlihat Rp49.990-Rp59.990 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "HL Rak Gantung Kamar Mandi Serbaguna Tanpa Bor Rak Kamar Mandi Estetik Hemat Ruang",
+      "deskripsi": "HL Rak Gantung Kamar Mandi Serbaguna Tanpa Bor.",
+      "tags": [
+        "rak",
+        "gantung",
+        "kamar",
+        "mandi",
+        "serbaguna"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor-hitam-violet-type-1.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor-hitam-violet-type-1.jpg",
+      "link": "https://s.shopee.co.id/1qehtis6Kb",
+      "tautan_afiliat": "https://s.shopee.co.id/1qehtis6Kb",
+      "harga": "Rp49.990-Rp59.990",
+      "price_text": "Rp49.990-Rp59.990",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam Violet Type 1",
+          "warna": "Hitam Violet Type 1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor-hitam-violet-type-1.jpg"
+        },
+        {
+          "nama": "Hitam Violet Type 2",
+          "warna": "Hitam Violet Type 2",
+          "gambar": ""
+        },
+        {
+          "nama": "Putih Violet Type 2",
+          "warna": "Putih Violet Type 2",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/hl-rak-gantung-kamar-mandi-serbaguna-tanpa-bor-putih-violet-type-2.jpg"
+        },
+        {
+          "nama": "Putih Violet Type 1",
+          "warna": "Putih Violet Type 1",
+          "gambar": ""
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F837412960%2F50017403101?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1qehtis6Kb"
+    },
+    {
+      "slug": "rak-minuman-dan-tisu-minimalis-elegan",
+      "nama": "Rak Minuman dan Tisu Minimalis Elegan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/2qXF5e8CkF"
+      ],
+      "harga_dari": "Rp49.399",
+      "price_status": "harga terlihat Rp49.399 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "Rak Minuman dan Tisu Minimalis - Desain Elegan, Kapasitas Besar, Pilihan Warna",
+      "deskripsi": "Rak Minuman dan Tisu Minimalis Elegan.",
+      "tags": [
+        "rak",
+        "minuman",
+        "dan",
+        "tisu",
+        "minimalis"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/rak-minuman-dan-tisu-minimalis-elegan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/rak-minuman-dan-tisu-minimalis-elegan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg",
+      "link": "https://s.shopee.co.id/2qXF5e8CkF",
+      "tautan_afiliat": "https://s.shopee.co.id/2qXF5e8CkF",
+      "harga": "Rp49.399",
+      "price_text": "Rp49.399",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": ""
+        },
+        {
+          "nama": "gold",
+          "warna": "gold",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/rak-minuman-dan-tisu-minimalis-elegan-gold.jpg"
+        }
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1747154617%2F50409277055?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/2qXF5e8CkF"
+    },
+    {
+      "slug": "zhyo-setrika-uap-genggam-2-in-1-portabel-70ml",
+      "nama": "ZHYO Setrika Uap Genggam 2-in-1 Portabel 70ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zhyo-setrika-uap-genggam-2-in-1-portabel-70ml-utama.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zhyo-setrika-uap-genggam-2-in-1-portabel-70ml-utama.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6VQXSw21qR"
+      ],
+      "harga_dari": "Rp217.000",
+      "price_status": "harga terlihat Rp217.000 di halaman produk Shopee 28 Des 2026 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-28",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Shopee (nama toko tidak tampil saat dicek)",
+      "nama_halaman_produk": "ZHYO Setrika Uap Genggam 2-in-1 Portabel | Panas Cepat 10 Detik | Uap Tekanan Tinggi | Lipat & Kompak | 70ml Kapasitas | Anti Kusut & Sterilisasi 99.99%",
+      "deskripsi": "ZHYO Setrika Uap Genggam 2-in-1 Portabel 70ml.",
+      "tags": [
+        "zhyo",
+        "setrika",
+        "uap",
+        "genggam",
+        "portabel"
+      ],
+      "catatan_kurasi": "Dari antrean link Wandi 27 Des 2026, dibuka di PC 28 Des 2026. Gambar varian diambil ulang dari PC 28 Des 2026.",
+      "sumber_data": "Link antrean Wandi, dicek di PC 28 Des 2026",
+      "url": "produk/zhyo-setrika-uap-genggam-2-in-1-portabel-70ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/zhyo-setrika-uap-genggam-2-in-1-portabel-70ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zhyo-setrika-uap-genggam-2-in-1-portabel-70ml-utama.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/zhyo-setrika-uap-genggam-2-in-1-portabel-70ml-utama.jpg",
+      "link": "https://s.shopee.co.id/6VQXSw21qR",
+      "tautan_afiliat": "https://s.shopee.co.id/6VQXSw21qR",
+      "harga": "Rp217.000",
+      "price_text": "Rp217.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1261526038%2F48650739923?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6VQXSw21qR"
+    },
+    {
+      "slug": "cetakan-jelly-mie-noodle-jelly-mold",
+      "nama": "Cetakan Jelly Mie Noodle Jelly Mold",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetakan-jelly-mie-noodle-jelly-mold.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetakan-jelly-mie-noodle-jelly-mold.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8poVQYrJqg"
+      ],
+      "harga_dari": "Rp11.285",
+      "price_status": "harga terlihat Rp11.285 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Kawaii Official Store",
+      "nama_halaman_produk": "Cetakan Jelly Mie Noodle Jelly Mold Cetakan Pembuat Jelly Mie Agar Bentuk Mie Tokoroten Alat Pemotong Puding Mie Jelly",
+      "deskripsi": "Cetakan jelly bentuk mie tokoroten untuk agar dan puding mie, pilihan warna biru, pink, hijau, ungu, dan random.",
+      "tags": [
+        "cetakan jelly",
+        "jelly mie",
+        "tokoroten"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/cetakan-jelly-mie-noodle-jelly-mold/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/cetakan-jelly-mie-noodle-jelly-mold/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetakan-jelly-mie-noodle-jelly-mold.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/cetakan-jelly-mie-noodle-jelly-mold.jpg",
+      "link": "https://s.shopee.co.id/8poVQYrJqg",
+      "tautan_afiliat": "https://s.shopee.co.id/8poVQYrJqg",
+      "harga": "Rp11.285",
+      "price_text": "Rp11.285",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Color: Biru",
+          "warna": "Color: Biru"
+        },
+        {
+          "nama": "Color: Pink",
+          "warna": "Color: Pink"
+        },
+        {
+          "nama": "Color: Hijau",
+          "warna": "Color: Hijau"
+        },
+        {
+          "nama": "Color: Ungu",
+          "warna": "Color: Ungu"
+        },
+        {
+          "nama": "Color: Warna Random",
+          "warna": "Color: Warna Random"
+        },
+        {
+          "nama": "Cetakan: MIE Jelly",
+          "warna": "Cetakan: MIE Jelly"
+        }
+      ],
+      "ukuran": [
+        "15x4x2.5cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1277204351%2F26753854383?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8poVQYrJqg"
+    },
+    {
+      "slug": "shenar-pengiris-sayur-buah-multi-shreder",
+      "nama": "SHENAR Pengiris Sayur Buah Multi Shreder",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKdJDUCMpm"
+      ],
+      "harga_dari": "Rp123.480",
+      "price_status": "harga terlihat Rp123.480 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Matougui Official Shop",
+      "nama_halaman_produk": "Matougui-22- SHENAR PENGIRIS SAYUR DAN BUAH/PENGGILING Dan Bumbu (Multi Shreder)",
+      "deskripsi": "Pengiris sayur dan buah SHENAR multi shreder sekaligus penggiling bumbu, 9 varian.",
+      "tags": [
+        "shenar",
+        "pengiris sayur",
+        "multi shreder"
+      ],
+      "catatan_kurasi": "PRIORITAS dari Wandi 29 Des 2026. Produk prioritas didahulukan share tiap harinya.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/shenar-pengiris-sayur-buah-multi-shreder/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/shenar-pengiris-sayur-buah-multi-shreder/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder.jpg",
+      "link": "https://s.shopee.co.id/AKdJDUCMpm",
+      "tautan_afiliat": "https://s.shopee.co.id/AKdJDUCMpm",
+      "harga": "Rp123.480",
+      "price_text": "Rp123.480",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "CFYP-20-MR",
+          "warna": "CFYP-20-MR",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder-cfyp-20-mr.jpg"
+        },
+        {
+          "nama": "CFYP-20-BRM",
+          "warna": "CFYP-20-BRM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder-cfyp-20-brm.jpg"
+        },
+        {
+          "nama": "CFYP-20-HJ",
+          "warna": "CFYP-20-HJ",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder-cfyp-20-hj.jpg"
+        },
+        {
+          "nama": "16-In-1",
+          "warna": "16-In-1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder-16-in-1.jpg"
+        },
+        {
+          "nama": "22-In-1",
+          "warna": "22-In-1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder-22-in-1.jpg"
+        },
+        {
+          "nama": "CFYP-14",
+          "warna": "CFYP-14",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder-cfyp-14.jpg"
+        },
+        {
+          "nama": "CFYP-1-1-IX",
+          "warna": "CFYP-1-1-IX",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder-cfyp-1-1-ix.jpg"
+        },
+        {
+          "nama": "CFYP-1-6-HJ-1",
+          "warna": "CFYP-1-6-HJ-1",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder-cfyp-1-6-hj-1.jpg"
+        },
+        {
+          "nama": "CFYP-1-6-HJ",
+          "warna": "CFYP-1-6-HJ",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/shenar-pengiris-sayur-buah-multi-shreder-cfyp-1-6-hj.jpg"
+        }
+      ],
+      "ukuran": [
+        "27.5x26x13.2cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F383692293%2F23689082444?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AKdJDUCMpm"
+    },
+    {
+      "slug": "reed-diffuser-aromaterapi-premium-50-ml",
+      "nama": "Reed Diffuser Aromaterapi Premium 50 ml",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/BWWg6KFtJ"
+      ],
+      "harga_dari": "Rp27.698",
+      "price_status": "harga terlihat Rp27.698 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Aromawangivyn Official Store",
+      "nama_halaman_produk": "Reed Diffuser Aromaterapi Premium 50 ml | Pewangi Ruangan Relaxing & Wangi Tahan Lama by Aromawangivyn",
+      "deskripsi": "Reed diffuser aromaterapi premium 50 ml pewangi ruangan Aromawangivyn.",
+      "tags": [
+        "reed diffuser",
+        "aromaterapi",
+        "pewangi ruangan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/reed-diffuser-aromaterapi-premium-50-ml/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/reed-diffuser-aromaterapi-premium-50-ml/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml.jpg",
+      "link": "https://s.shopee.co.id/BWWg6KFtJ",
+      "tautan_afiliat": "https://s.shopee.co.id/BWWg6KFtJ",
+      "harga": "Rp27.698",
+      "price_text": "Rp27.698",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Lemongrass",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-lemongrass.jpg"
+        },
+        {
+          "nama": "Ocean Fresh",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-ocean-fresh.jpg"
+        },
+        {
+          "nama": "Lavender",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-lavender.jpg"
+        },
+        {
+          "nama": "Jasmine Luxury",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-jasmine-luxury.jpg"
+        },
+        {
+          "nama": "Sakura",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-sakura.jpg"
+        },
+        {
+          "nama": "Green apple",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-green-apple.jpg"
+        },
+        {
+          "nama": "Romantic",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-romantic.jpg"
+        },
+        {
+          "nama": "Baccarat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-baccarat.jpg"
+        },
+        {
+          "nama": "Black Coffee",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/reed-diffuser-aromaterapi-premium-50-ml-black-coffee.jpg"
+        }
+      ],
+      "ukuran": [
+        "50ml"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1480677921%2F48509055645?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/BWWg6KFtJ"
+    },
+    {
+      "slug": "kipas-angin-berdiri-3-speed-180-derajat",
+      "nama": "Kipas Angin Berdiri 3 Speed 180 Derajat",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kipas-angin-berdiri-3-speed-180-derajat.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kipas-angin-berdiri-3-speed-180-derajat.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1LiU3cErXX"
+      ],
+      "harga_dari": "Rp148.935",
+      "price_status": "harga terlihat Rp148.935 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Sinar officeal store",
+      "nama_halaman_produk": "KIPAS ANGIN 3 SPEED/KIPAS ANGIN BERDIRI/KIPAS BERDIRI LANTAI 180 DERAJAT/KIPAS ANGIN TIDAK BERISIK ANGIN SEJUK",
+      "deskripsi": "Kipas angin berdiri 3 speed 180 derajat untuk lantai.",
+      "tags": [
+        "kipas angin",
+        "kipas berdiri",
+        "stand fan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/kipas-angin-berdiri-3-speed-180-derajat/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kipas-angin-berdiri-3-speed-180-derajat/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kipas-angin-berdiri-3-speed-180-derajat.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kipas-angin-berdiri-3-speed-180-derajat.jpg",
+      "link": "https://s.shopee.co.id/1LiU3cErXX",
+      "tautan_afiliat": "https://s.shopee.co.id/1LiU3cErXX",
+      "harga": "Rp148.935",
+      "price_text": "Rp148.935",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "panjang 83",
+        "lebar 29",
+        "tinggi 83",
+        "32x25x34"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F884786594%2F26277714297?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1LiU3cErXX"
+    },
+    {
+      "slug": "vacuum-cleaner-wireless-portable-mini-2in1",
+      "nama": "Vacuum Cleaner Wireless Portable Mini 2in1",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/1gLKSMS69y"
+      ],
+      "harga_dari": "Rp92.150",
+      "price_status": "harga terlihat Rp92.150 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "HERBALSHOP_STORE_ID",
+      "nama_halaman_produk": "ALAT VACUM CLEANER / PENYEDOT DEBU WIRELESS PORTABLE MINI - VAKUUM PENGHISAP DEBU MOBIL MEJA, RUMAH DAPAT DICAS 2IN1 VAKUM CLEANER SERBAGUNA NEW PRODUCT",
+      "deskripsi": "Penyedot debu wireless portable mini 2in1 yang dapat dicas untuk mobil, meja, dan rumah.",
+      "tags": [
+        "vacuum cleaner",
+        "penyedot debu",
+        "wireless portable"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/vacuum-cleaner-wireless-portable-mini-2in1/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/vacuum-cleaner-wireless-portable-mini-2in1/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1.jpg",
+      "link": "https://s.shopee.co.id/1gLKSMS69y",
+      "tautan_afiliat": "https://s.shopee.co.id/1gLKSMS69y",
+      "harga": "Rp92.150",
+      "price_text": "Rp92.150",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PENYEDOT DEBU",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/vacuum-cleaner-wireless-portable-mini-2in1-penyedot-debu.jpg"
+        },
+        {
+          "nama": "VACUM WIRELES [ORI]"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F697047387%2F27251067186?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/1gLKSMS69y"
+    },
+    {
+      "slug": "philips-rice-cooker-1-8-liter-hd3003",
+      "nama": "Philips Rice Cooker 1.8 Liter HD3003",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philips-rice-cooker-1-8-liter-hd3003.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philips-rice-cooker-1-8-liter-hd3003.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/LpwryI11q"
+      ],
+      "harga_dari": "Rp459.000 - Rp489.000",
+      "price_status": "harga terlihat Rp459.000 - Rp489.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Sajun Official Store",
+      "nama_halaman_produk": "Philips Rice Cooker 1.8 Liter 3 In 1 Garansi Resmi HD3003",
+      "deskripsi": "Philips rice cooker 1.8 liter 3 in 1 HD3003 garansi resmi.",
+      "tags": [
+        "philips",
+        "rice cooker",
+        "penanak nasi"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/philips-rice-cooker-1-8-liter-hd3003/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/philips-rice-cooker-1-8-liter-hd3003/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philips-rice-cooker-1-8-liter-hd3003.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/philips-rice-cooker-1-8-liter-hd3003.jpg",
+      "link": "https://s.shopee.co.id/LpwryI11q",
+      "tautan_afiliat": "https://s.shopee.co.id/LpwryI11q",
+      "harga": "Rp459.000 - Rp489.000",
+      "price_text": "Rp459.000 - Rp489.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Packing Biasa"
+        },
+        {
+          "nama": "Packing Kayu"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink"
+        },
+        {
+          "nama": "Biru",
+          "warna": "Biru"
+        },
+        {
+          "nama": "Grey",
+          "warna": "Grey"
+        },
+        {
+          "nama": "Putih Pattern",
+          "warna": "Putih Pattern"
+        },
+        {
+          "nama": "Inner Pot",
+          "warna": "Inner Pot"
+        }
+      ],
+      "ukuran": [
+        "1.8 Liter"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F85961994%2F24486283103?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/LpwryI11q"
+    },
+    {
+      "slug": "handuk-mandi-dewasa-katun-70x140",
+      "nama": "Handuk Mandi Dewasa Katun 70x140",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AKdImRHw8A"
+      ],
+      "harga_dari": "Rp21.500",
+      "price_status": "harga terlihat Rp21.500 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Flancar jaya",
+      "nama_halaman_produk": "Handuk Mandi Dewasa Premium Bahan Katun Lembut Ukuran Besar 70x140 Motif Elegan Pria Wanita",
+      "deskripsi": "Handuk mandi dewasa bahan katun ukuran besar 70x140 motif elegan.",
+      "tags": [
+        "handuk mandi",
+        "handuk katun",
+        "handuk dewasa"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/handuk-mandi-dewasa-katun-70x140/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/handuk-mandi-dewasa-katun-70x140/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140.jpg",
+      "link": "https://s.shopee.co.id/AKdImRHw8A",
+      "tautan_afiliat": "https://s.shopee.co.id/AKdImRHw8A",
+      "harga": "Rp21.500",
+      "price_text": "Rp21.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Coklat",
+          "warna": "Coklat",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-coklat.jpg"
+        },
+        {
+          "nama": "Moca",
+          "warna": "Moca",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-moca.jpg"
+        },
+        {
+          "nama": "Hijau",
+          "warna": "Hijau",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-hijau.jpg"
+        },
+        {
+          "nama": "Ungu",
+          "warna": "Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-ungu.jpg"
+        },
+        {
+          "nama": "Biru",
+          "warna": "Biru",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-biru.jpg"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-pink.jpg"
+        },
+        {
+          "nama": "Hijau70x140cm",
+          "warna": "Hijau70x140cm",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-hijau70x140cm.jpg"
+        },
+        {
+          "nama": "Abu Muda",
+          "warna": "Abu Muda",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-abu-muda.jpg"
+        },
+        {
+          "nama": "Marun70x140cm",
+          "warna": "Marun70x140cm",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-marun70x140cm.jpg"
+        },
+        {
+          "nama": "Hijau 70x140cm",
+          "warna": "Hijau 70x140cm",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-hijau-70x140cm.jpg"
+        },
+        {
+          "nama": "Biru 70x140",
+          "warna": "Biru 70x140",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-biru-70x140.jpg"
+        },
+        {
+          "nama": "Handuk Kecil 35x75cm",
+          "warna": "Handuk Kecil 35x75cm",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/handuk-mandi-dewasa-katun-70x140-handuk-kecil-35x75cm.jpg"
+        }
+      ],
+      "ukuran": [
+        "80cm x 150cm",
+        "70x140"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F536501624%2F20449891670?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AKdImRHw8A"
+    },
+    {
+      "slug": "yeexi-kipas-angin-berdiri-16-inch",
+      "nama": "YEEXi Kipas Angin Berdiri 16 Inch",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yeexi-kipas-angin-berdiri-16-inch.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yeexi-kipas-angin-berdiri-16-inch.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6AnjpGtmJ3"
+      ],
+      "harga_dari": "Rp80.079",
+      "price_status": "harga terlihat Rp80.079 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "YEEXI.",
+      "nama_halaman_produk": "YEEXi Kipas 16 inch Kipas Angin Berdiri Advance Stand Fan Volume udara yang besar",
+      "deskripsi": "YEEXi kipas angin berdiri 16 inch model stand fan.",
+      "tags": [
+        "yeexi",
+        "kipas angin berdiri",
+        "stand fan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/yeexi-kipas-angin-berdiri-16-inch/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/yeexi-kipas-angin-berdiri-16-inch/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yeexi-kipas-angin-berdiri-16-inch.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yeexi-kipas-angin-berdiri-16-inch.jpg",
+      "link": "https://s.shopee.co.id/6AnjpGtmJ3",
+      "tautan_afiliat": "https://s.shopee.co.id/6AnjpGtmJ3",
+      "harga": "Rp80.079",
+      "price_text": "Rp80.079",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "16 inch",
+        "12''",
+        "6''",
+        "tinggi dapat ditarik 15cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1431931402%2F42000807285?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6AnjpGtmJ3"
+    },
+    {
+      "slug": "yumi-kipas-angin-berdiri-3-tingkat-kecepatan",
+      "nama": "YUMI Kipas Angin Berdiri 3 Tingkat Kecepatan",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/8VBebaTJUw"
+      ],
+      "harga_dari": "Rp200.000",
+      "price_status": "harga terlihat Rp200.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "YumiHomeAppliances",
+      "nama_halaman_produk": "[YUMI] Kipas Angin Berdiri / Kipas Angin Fan Elektrik Rotation Stand Fan Premium 3 Tingkat Kecepatan",
+      "deskripsi": "YUMI kipas angin berdiri elektrik rotation stand fan 3 tingkat kecepatan.",
+      "tags": [
+        "yumi",
+        "kipas angin berdiri",
+        "stand fan"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/yumi-kipas-angin-berdiri-3-tingkat-kecepatan/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/yumi-kipas-angin-berdiri-3-tingkat-kecepatan/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan.jpg",
+      "link": "https://s.shopee.co.id/8VBebaTJUw",
+      "tautan_afiliat": "https://s.shopee.co.id/8VBebaTJUw",
+      "harga": "Rp200.000",
+      "price_text": "Rp200.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Putih",
+          "warna": "Putih",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan-putih.jpg"
+        },
+        {
+          "nama": "Hitam",
+          "warna": "Hitam",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/yumi-kipas-angin-berdiri-3-tingkat-kecepatan-hitam.jpg"
+        }
+      ],
+      "ukuran": [
+        "89cmx29cmx26,5cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1386406475%2F29115882641?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/8VBebaTJUw"
+    },
+    {
+      "slug": "wall-fan-shishu-remote-16-inch",
+      "nama": "WALL FAN SHISHU Remote 16 Inch",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wall-fan-shishu-remote-16-inch.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wall-fan-shishu-remote-16-inch.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ARLOpUygO"
+      ],
+      "harga_dari": "Rp215.000 - Rp245.000",
+      "price_status": "harga terlihat Rp215.000 - Rp245.000 di halaman produk Shopee 2026-12-30 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-30",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Rumahbelanja_online",
+      "nama_halaman_produk": "WALL FAN SHISHU REMOTE 16 INCH KIPAS ANGIN DINDING REMOT TERBARU",
+      "deskripsi": "SHISHU wall fan kipas angin dinding remote 16 inch.",
+      "tags": [
+        "shishu",
+        "wall fan",
+        "kipas dinding remote"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-30.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/wall-fan-shishu-remote-16-inch/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/wall-fan-shishu-remote-16-inch/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wall-fan-shishu-remote-16-inch.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/wall-fan-shishu-remote-16-inch.jpg",
+      "link": "https://s.shopee.co.id/9ARLOpUygO",
+      "tautan_afiliat": "https://s.shopee.co.id/9ARLOpUygO",
+      "harga": "Rp215.000 - Rp245.000",
+      "price_text": "Rp215.000 - Rp245.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "TANPA BUBBLE"
+        },
+        {
+          "nama": "BUBBLE"
+        },
+        {
+          "nama": "BUBBLE 5 LAPIS"
+        }
+      ],
+      "ukuran": [
+        "16 INCH"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F854227886%2F42159359264?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9ARLOpUygO"
+    },
+    {
+      "slug": "tifale-granite-casserole-pot-non-stick-die-cast",
+      "nama": "Tifale Granite Casserole Pot Non Stick Die Cast",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9AROOcAfkC"
+      ],
+      "harga_dari": "Rp235.000 - Rp580.000",
+      "price_status": "harga terlihat Rp235.000 - Rp580.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Tifale Official Store",
+      "nama_halaman_produk": "Tifale Granite Die Cast Aluminium Non Stick Casserole Pot Bowl Deep Fry Pan Cookware Tool (20cm/24cm/28cm)",
+      "deskripsi": "Panci casserole granite die cast aluminium anti lengket Tifale ukuran 20 24 28 32 cm, 6 warna.",
+      "tags": [
+        "panci granite",
+        "tifale"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/tifale-granite-casserole-pot-non-stick-die-cast/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/tifale-granite-casserole-pot-non-stick-die-cast/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast.jpg",
+      "link": "https://s.shopee.co.id/9AROOcAfkC",
+      "tautan_afiliat": "https://s.shopee.co.id/9AROOcAfkC",
+      "harga": "Rp235.000 - Rp580.000",
+      "price_text": "Rp235.000 - Rp580.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Abu-Abu",
+          "warna": "Abu-Abu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-abu-abu.jpg"
+        },
+        {
+          "nama": "Orange",
+          "warna": "Orange",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-orange.jpg"
+        },
+        {
+          "nama": "Merah",
+          "warna": "Merah",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-merah.jpg"
+        },
+        {
+          "nama": "Pink",
+          "warna": "Pink",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-pink.jpg"
+        },
+        {
+          "nama": "Ungu",
+          "warna": "Ungu",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-ungu.jpg"
+        },
+        {
+          "nama": "RANDOM",
+          "warna": "RANDOM",
+          "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/tifale-granite-casserole-pot-non-stick-die-cast-random.jpg"
+        }
+      ],
+      "ukuran": [
+        "20cm",
+        "24cm",
+        "28cm",
+        "32cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F753427958%2F22390113975?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9AROOcAfkC"
+    },
+    {
+      "slug": "kasur-busa-erland-in-box-luxury-anti-kempes",
+      "nama": "Kasur Busa Erland in Box Luxury Anti Kempes",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kasur-busa-erland-in-box-luxury-anti-kempes.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kasur-busa-erland-in-box-luxury-anti-kempes.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ph5BrgzqN"
+      ],
+      "harga_dari": "Rp424.300 - Rp1.946.000",
+      "price_status": "harga terlihat Rp424.300 - Rp1.946.000 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Felisha Furniture",
+      "nama_halaman_produk": "Kasur Busa The Erland in Box Luxury Edition Anti Kempes Garansi 15 Tahun Empuk Premium",
+      "deskripsi": "Kasur busa Erland in box luxury edition anti kempes garansi 15 tahun empuk premium.",
+      "tags": [
+        "kasur busa"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/kasur-busa-erland-in-box-luxury-anti-kempes/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/kasur-busa-erland-in-box-luxury-anti-kempes/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kasur-busa-erland-in-box-luxury-anti-kempes.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/kasur-busa-erland-in-box-luxury-anti-kempes.jpg",
+      "link": "https://s.shopee.co.id/9ph5BrgzqN",
+      "tautan_afiliat": "https://s.shopee.co.id/9ph5BrgzqN",
+      "harga": "Rp424.300 - Rp1.946.000",
+      "price_text": "Rp424.300 - Rp1.946.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Tebal 10 cm",
+          "warna": "Tebal 10 cm"
+        },
+        {
+          "nama": "Tebal 15 cm",
+          "warna": "Tebal 15 cm"
+        },
+        {
+          "nama": "Tebal 20 cm",
+          "warna": "Tebal 20 cm"
+        },
+        {
+          "nama": "Tebal 25 cm",
+          "warna": "Tebal 25 cm"
+        }
+      ],
+      "ukuran": [
+        "Kids",
+        "Single",
+        "Super Single",
+        "Double",
+        "Queen",
+        "King",
+        "Super King"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F263810440%2F20674381634?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9ph5BrgzqN"
+    },
+    {
+      "slug": "talenan-kayu-premium-swietenia-korea-square",
+      "nama": "Talenan Kayu Premium Swietenia Korea Square",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/talenan-kayu-premium-swietenia-korea-square.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/talenan-kayu-premium-swietenia-korea-square.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AAJvaUweDf"
+      ],
+      "harga_dari": "Rp9.471",
+      "price_status": "harga terlihat Rp9.471 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "sanmakayupremium",
+      "nama_halaman_produk": "Talenan Kayu Premium Swietenia Korea Kitchen Tools Square Aesthetic Bahan Food Grade Dekorasi Studio",
+      "deskripsi": "Talenan kayu premium swietenia Korea square aesthetic bahan food grade.",
+      "tags": [
+        "talenan kayu"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/talenan-kayu-premium-swietenia-korea-square/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/talenan-kayu-premium-swietenia-korea-square/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/talenan-kayu-premium-swietenia-korea-square.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/talenan-kayu-premium-swietenia-korea-square.jpg",
+      "link": "https://s.shopee.co.id/AAJvaUweDf",
+      "tautan_afiliat": "https://s.shopee.co.id/AAJvaUweDf",
+      "harga": "Rp9.471",
+      "price_text": "Rp9.471",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Talenan 20x20",
+          "warna": "Talenan 20x20"
+        },
+        {
+          "nama": "Talenan 15x25",
+          "warna": "Talenan 15x25"
+        },
+        {
+          "nama": "Talenan 20x30",
+          "warna": "Talenan 20x30"
+        }
+      ],
+      "ukuran": [
+        "20x20 cm",
+        "15x25 cm",
+        "20x30 cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F190897011%2F13190019181?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AAJvaUweDf"
+    },
+    {
+      "slug": "bundle-special-stella-air-freshener-electric-device-set-refill-laven",
+      "nama": "Bundle Special Stella Air Freshener Electric Device Set + Refill Laven",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bundle-special-stella-air-freshener-electric-device-set-refill-laven.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bundle-special-stella-air-freshener-electric-device-set-refill-laven.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5qAy0EQ9S9"
+      ],
+      "harga_dari": "Rp72.500",
+      "price_status": "harga terlihat Rp72.500 di halaman produk Shopee 2027-01-01 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-01",
+      "kategori": "Perlengkapan Rumah",
+      "toko": "Godrej Indonesia Official Shop",
+      "nama_halaman_produk": "Bundle Special Stella Air Freshener Electric Device Set + Refill Lavender + Refill Jasmine",
+      "deskripsi": "Bundle Special Stella Air Freshener Electric Device Set + Refill Lavender + Refill Jasmine.",
+      "tags": [
+        "bundle",
+        "special",
+        "stella",
+        "freshener",
+        "electric"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-01.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/bundle-special-stella-air-freshener-electric-device-set-refill-laven/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/bundle-special-stella-air-freshener-electric-device-set-refill-laven/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bundle-special-stella-air-freshener-electric-device-set-refill-laven.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/bundle-special-stella-air-freshener-electric-device-set-refill-laven.jpg",
+      "link": "https://s.shopee.co.id/5qAy0EQ9S9",
+      "tautan_afiliat": "https://s.shopee.co.id/5qAy0EQ9S9",
+      "harga": "Rp72.500",
+      "price_text": "Rp72.500",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F73266191%2F27951838902?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5qAy0EQ9S9"
+    }
+  ]
+}

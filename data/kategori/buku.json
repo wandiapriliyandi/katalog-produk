@@ -1,0 +1,49 @@
+{
+  "kategori": "Buku",
+  "slug_kategori": "buku",
+  "jumlah_produk": 1,
+  "sumber": "https://katalog-wandi.pages.dev/produk.json",
+  "catatan_link": "link_pendek = link kiriman Wandi; link_olahan = tanpa tag, tambahkan &sub_id=platform-username-produklengkap-kodetoko-kodeproduk sendiri",
+  "produk": [
+    {
+      "slug": "dahsyatnya-doa-ibu-kumpulan-doa-lengkap",
+      "nama": "Dahsyatnya Doa Ibu Kumpulan Doa Lengkap",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dahsyatnya-doa-ibu-kumpulan-doa-lengkap.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dahsyatnya-doa-ibu-kumpulan-doa-lengkap.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/gSq14Mn7Q"
+      ],
+      "harga_dari": "Rp21.344",
+      "price_status": "harga terlihat Rp21.344 di halaman produk Shopee 2026-12-31 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2026-12-31",
+      "kategori": "Buku",
+      "toko": "Aisyah Raisya Bookstore",
+      "nama_halaman_produk": "Dahsyatnya Doa Ibu Kumpulan Doa Ibu Istri Lengkap Untuk Sukses Anak dan Suami",
+      "deskripsi": "Buku kumpulan doa ibu dan istri lengkap untuk sukses anak dan suami.",
+      "tags": [
+        "buku doa",
+        "parenting"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2026-12-31.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/dahsyatnya-doa-ibu-kumpulan-doa-lengkap/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dahsyatnya-doa-ibu-kumpulan-doa-lengkap/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dahsyatnya-doa-ibu-kumpulan-doa-lengkap.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dahsyatnya-doa-ibu-kumpulan-doa-lengkap.jpg",
+      "link": "https://s.shopee.co.id/gSq14Mn7Q",
+      "tautan_afiliat": "https://s.shopee.co.id/gSq14Mn7Q",
+      "harga": "Rp21.344",
+      "price_text": "Rp21.344",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": [
+        "14 x 10 cm"
+      ],
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F614476571%2F52814752704?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/gSq14Mn7Q"
+    }
+  ]
+}
