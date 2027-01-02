@@ -1,5 +1,5 @@
 {
-  "jumlah_produk": 396,
+  "jumlah_produk": 423,
   "jumlah_kategori": 19,
   "sumber": "https://katalog-wandi.pages.dev/produk.json",
   "kategori": [
@@ -90,7 +90,7 @@
     {
       "kategori": "Pakaian Pria",
       "slug": "pakaian-pria",
-      "jumlah_produk": 32,
+      "jumlah_produk": 45,
       "file": "data/kategori/pakaian-pria.json",
       "url": "https://katalog-wandi.pages.dev/data/kategori/pakaian-pria.json"
     },
@@ -104,7 +104,7 @@
     {
       "kategori": "Perawatan & Kecantikan",
       "slug": "perawatan-kecantikan",
-      "jumlah_produk": 62,
+      "jumlah_produk": 76,
       "file": "data/kategori/perawatan-kecantikan.json",
       "url": "https://katalog-wandi.pages.dev/data/kategori/perawatan-kecantikan.json"
     },

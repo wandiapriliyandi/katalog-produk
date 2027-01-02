@@ -1,7 +1,7 @@
 {
   "kategori": "Perawatan & Kecantikan",
   "slug_kategori": "perawatan-kecantikan",
-  "jumlah_produk": 62,
+  "jumlah_produk": 76,
   "sumber": "https://katalog-wandi.pages.dev/produk.json",
   "catatan_link": "link_pendek = link kiriman Wandi; link_olahan = tanpa tag, tambahkan &sub_id=platform-username-produklengkap-kodetoko-kodeproduk sendiri",
   "produk": [
@@ -3641,6 +3641,717 @@
       "ukuran": null,
       "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F478240323%2F12639590547?&affiliate_id=11323811112",
       "link_pendek": "https://s.shopee.co.id/8poZfRQ7yU"
+    },
+    {
+      "slug": "mars-on-earth-cloud-dancer-hair-and-body-mist-fragrance",
+      "nama": "MARS ON EARTH CLOUD DANCER HAIR AND BODY MIST FRAGRANCE",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-cloud-dancer-hair-and-body-mist-fragrance.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-cloud-dancer-hair-and-body-mist-fragrance.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/AAJxFWdHOw"
+      ],
+      "harga_dari": "Rp159.000",
+      "price_status": "harga terlihat Rp159.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "MARS ON EARTH Official Store",
+      "nama_halaman_produk": "MARS ON EARTH CLOUD DANCER HAIR AND BODY MIST FRAGRANCE",
+      "deskripsi": "MARS ON EARTH CLOUD DANCER HAIR AND BODY MIST FRAGRANCE.",
+      "tags": [
+        "mars",
+        "earth",
+        "cloud",
+        "dancer",
+        "hair"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/mars-on-earth-cloud-dancer-hair-and-body-mist-fragrance/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mars-on-earth-cloud-dancer-hair-and-body-mist-fragrance/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-cloud-dancer-hair-and-body-mist-fragrance.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-cloud-dancer-hair-and-body-mist-fragrance.jpg",
+      "link": "https://s.shopee.co.id/AAJxFWdHOw",
+      "tautan_afiliat": "https://s.shopee.co.id/AAJxFWdHOw",
+      "harga": "Rp159.000",
+      "price_text": "Rp159.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1093271751%2F50009718506?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/AAJxFWdHOw"
+    },
+    {
+      "slug": "mars-on-earth-temple-of-tea-hair-and-body-mist-fragrance",
+      "nama": "MARS ON EARTH TEMPLE OF TEA HAIR AND BODY MIST FRAGRANCE",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-temple-of-tea-hair-and-body-mist-fragrance.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-temple-of-tea-hair-and-body-mist-fragrance.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6fk556KIkx"
+      ],
+      "harga_dari": "Rp159.000",
+      "price_status": "harga terlihat Rp159.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "MARS ON EARTH Official Store",
+      "nama_halaman_produk": "MARS ON EARTH TEMPLE OF TEA HAIR AND BODY MIST FRAGRANCE",
+      "deskripsi": "MARS ON EARTH TEMPLE OF TEA HAIR AND BODY MIST FRAGRANCE.",
+      "tags": [
+        "mars",
+        "earth",
+        "temple",
+        "hair",
+        "body"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/mars-on-earth-temple-of-tea-hair-and-body-mist-fragrance/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mars-on-earth-temple-of-tea-hair-and-body-mist-fragrance/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-temple-of-tea-hair-and-body-mist-fragrance.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-temple-of-tea-hair-and-body-mist-fragrance.jpg",
+      "link": "https://s.shopee.co.id/6fk556KIkx",
+      "tautan_afiliat": "https://s.shopee.co.id/6fk556KIkx",
+      "harga": "Rp159.000",
+      "price_text": "Rp159.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": null,
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1093271751%2F46759747801?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6fk556KIkx"
+    },
+    {
+      "slug": "eau-de-parfume-koke-black-coffee",
+      "nama": "Eau De Parfume - KOKE \"BLACK COFFEE\"",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/eau-de-parfume-koke-black-coffee.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/eau-de-parfume-koke-black-coffee.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/115iKiFUcC"
+      ],
+      "harga_dari": "Rp100.000",
+      "price_status": "harga terlihat Rp100.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Kopi Kreatif Official Shop",
+      "nama_halaman_produk": "Eau De Parfume - KOKE \"BLACK COFFEE\"",
+      "deskripsi": "Eau De Parfume - KOKE \"BLACK COFFEE\".",
+      "tags": [
+        "parfume",
+        "koke",
+        "black",
+        "coffee"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/eau-de-parfume-koke-black-coffee/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/eau-de-parfume-koke-black-coffee/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/eau-de-parfume-koke-black-coffee.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/eau-de-parfume-koke-black-coffee.jpg",
+      "link": "https://s.shopee.co.id/115iKiFUcC",
+      "tautan_afiliat": "https://s.shopee.co.id/115iKiFUcC",
+      "harga": "Rp100.000",
+      "price_text": "Rp100.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "35ML/Travel Size",
+          "warna": "35ML/Travel Size"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F62815286%2F1025342254?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/115iKiFUcC"
+    },
+    {
+      "slug": "mars-on-earth-fragrance-zenith",
+      "nama": "MARS ON EARTH Fragrance / Zenith",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-fragrance-zenith.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-fragrance-zenith.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/3Vn3JLLjg4"
+      ],
+      "harga_dari": "Rp129.000 - Rp249.000",
+      "price_status": "harga terlihat Rp129.000 - Rp249.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "MARS ON EARTH Official Store",
+      "nama_halaman_produk": "MARS ON EARTH Fragrance / Zenith",
+      "deskripsi": "MARS ON EARTH Fragrance / Zenith.",
+      "tags": [
+        "mars",
+        "earth",
+        "fragrance",
+        "zenith"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/mars-on-earth-fragrance-zenith/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/mars-on-earth-fragrance-zenith/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-fragrance-zenith.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/mars-on-earth-fragrance-zenith.jpg",
+      "link": "https://s.shopee.co.id/3Vn3JLLjg4",
+      "tautan_afiliat": "https://s.shopee.co.id/3Vn3JLLjg4",
+      "harga": "Rp129.000 - Rp249.000",
+      "price_text": "Rp129.000 - Rp249.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "50ml",
+          "warna": "50ml"
+        },
+        {
+          "nama": "15ml",
+          "warna": "15ml"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1093271751%2F23785316348?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/3Vn3JLLjg4"
+    },
+    {
+      "slug": "dephero-parfum-minyak-wangi-pria-tahan-lama-ninggalin-jejak-memikat-ha",
+      "nama": "Dephero Parfum Minyak Wangi Pria Tahan Lama Ninggalin Jejak Memikat Ha",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dephero-parfum-minyak-wangi-pria-tahan-lama-ninggalin-jejak-memikat-ha.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dephero-parfum-minyak-wangi-pria-tahan-lama-ninggalin-jejak-memikat-ha.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/7VJC4i7PTb"
+      ],
+      "harga_dari": "Rp144.000",
+      "price_status": "harga terlihat Rp144.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "BuTet Official Store",
+      "nama_halaman_produk": "Dephero Parfum Minyak Wangi Pria Tahan Lama Ninggalin Jejak Memikat Hati Wanita Eau de Parfum Original 50ml BPOM",
+      "deskripsi": "Dephero Parfum Minyak Wangi Pria Tahan Lama Ninggalin Jejak Memikat Hati Wanita Eau de Parfum Original 50ml BPOM.",
+      "tags": [
+        "dephero",
+        "parfum",
+        "minyak",
+        "wangi",
+        "pria"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/dephero-parfum-minyak-wangi-pria-tahan-lama-ninggalin-jejak-memikat-ha/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dephero-parfum-minyak-wangi-pria-tahan-lama-ninggalin-jejak-memikat-ha/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dephero-parfum-minyak-wangi-pria-tahan-lama-ninggalin-jejak-memikat-ha.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dephero-parfum-minyak-wangi-pria-tahan-lama-ninggalin-jejak-memikat-ha.jpg",
+      "link": "https://s.shopee.co.id/7VJC4i7PTb",
+      "tautan_afiliat": "https://s.shopee.co.id/7VJC4i7PTb",
+      "harga": "Rp144.000",
+      "price_text": "Rp144.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "1 BOTOL",
+          "warna": "1 BOTOL"
+        },
+        {
+          "nama": "MURAH 2 BOTOL",
+          "warna": "MURAH 2 BOTOL"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1450809775%2F53309338886?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/7VJC4i7PTb"
+    },
+    {
+      "slug": "islan-fragrance-discovery-set",
+      "nama": "Islan Fragrance - Discovery Set",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-discovery-set.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-discovery-set.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5qAy5evgTn"
+      ],
+      "harga_dari": "Rp195.000",
+      "price_status": "harga terlihat Rp195.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "ISLAN Official Store",
+      "nama_halaman_produk": "Islan Fragrance - Discovery Set",
+      "deskripsi": "Islan Fragrance - Discovery Set.",
+      "tags": [
+        "islan",
+        "fragrance",
+        "discovery"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/islan-fragrance-discovery-set/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/islan-fragrance-discovery-set/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-discovery-set.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-discovery-set.jpg",
+      "link": "https://s.shopee.co.id/5qAy5evgTn",
+      "tautan_afiliat": "https://s.shopee.co.id/5qAy5evgTn",
+      "harga": "Rp195.000",
+      "price_text": "Rp195.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "5ML",
+          "warna": "5ML"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1340875624%2F27912159809?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5qAy5evgTn"
+    },
+    {
+      "slug": "islan-fragrance-memory-lane-50ml-parfum-extrait-de-parfum-wanita",
+      "nama": "ISLAN Fragrance | Memory Lane - 50ml | Parfum Extrait de Parfum Wanita",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-memory-lane-50ml-parfum-extrait-de-parfum-wanita.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-memory-lane-50ml-parfum-extrait-de-parfum-wanita.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5AvHIS0yn0"
+      ],
+      "harga_dari": "Rp379.000",
+      "price_status": "harga terlihat Rp379.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "ISLAN Official Store",
+      "nama_halaman_produk": "ISLAN Fragrance | Memory Lane - 50ml | Parfum Extrait de Parfum Wanita | Parfum Cewek Wangi Tahan Lama | Perfume",
+      "deskripsi": "ISLAN Fragrance | Memory Lane - 50ml | Parfum Extrait de Parfum Wanita | Parfum Cewek Wangi Tahan Lama | Perfume.",
+      "tags": [
+        "islan",
+        "fragrance",
+        "memory",
+        "lane",
+        "50ml"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/islan-fragrance-memory-lane-50ml-parfum-extrait-de-parfum-wanita/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/islan-fragrance-memory-lane-50ml-parfum-extrait-de-parfum-wanita/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-memory-lane-50ml-parfum-extrait-de-parfum-wanita.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/islan-fragrance-memory-lane-50ml-parfum-extrait-de-parfum-wanita.jpg",
+      "link": "https://s.shopee.co.id/5AvHIS0yn0",
+      "tautan_afiliat": "https://s.shopee.co.id/5AvHIS0yn0",
+      "harga": "Rp379.000",
+      "price_text": "Rp379.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "50ml",
+          "warna": "50ml"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1340875624%2F26962165011?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5AvHIS0yn0"
+    },
+    {
+      "slug": "dephero-parfum-pria-terlaris-minyak-wangi-tahan-lama-aroma-elegant-d",
+      "nama": "Dephero - Parfum Pria Terlaris Minyak Wangi Tahan Lama Aroma Elegant D",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dephero-parfum-pria-terlaris-minyak-wangi-tahan-lama-aroma-elegant-d.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dephero-parfum-pria-terlaris-minyak-wangi-tahan-lama-aroma-elegant-d.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6L7Egcrk8a"
+      ],
+      "harga_dari": "Rp144.000",
+      "price_status": "harga terlihat Rp144.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "WHITECORE Official Store",
+      "nama_halaman_produk": "Dephero - Parfum Pria Terlaris Minyak Wangi Tahan Lama Aroma Elegant Disukai Wanita 100% ORIGINAL",
+      "deskripsi": "Dephero - Parfum Pria Terlaris Minyak Wangi Tahan Lama Aroma Elegant Disukai Wanita 100% ORIGINAL.",
+      "tags": [
+        "dephero",
+        "parfum",
+        "pria",
+        "terlaris",
+        "minyak"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/dephero-parfum-pria-terlaris-minyak-wangi-tahan-lama-aroma-elegant-d/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/dephero-parfum-pria-terlaris-minyak-wangi-tahan-lama-aroma-elegant-d/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dephero-parfum-pria-terlaris-minyak-wangi-tahan-lama-aroma-elegant-d.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/dephero-parfum-pria-terlaris-minyak-wangi-tahan-lama-aroma-elegant-d.jpg",
+      "link": "https://s.shopee.co.id/6L7Egcrk8a",
+      "tautan_afiliat": "https://s.shopee.co.id/6L7Egcrk8a",
+      "harga": "Rp144.000",
+      "price_text": "Rp144.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Travel Size 50ml",
+          "warna": "Travel Size 50ml"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1627070986%2F54323337547?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6L7Egcrk8a"
+    },
+    {
+      "slug": "parfum-wanita-edp-perfume-parfume-summerscent-parfum-ja-quil",
+      "nama": "Parfum Wanita / EDP / Perfume / Parfume / Summerscent Parfum - Ja Quil",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/parfum-wanita-edp-perfume-parfume-summerscent-parfum-ja-quil.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/parfum-wanita-edp-perfume-parfume-summerscent-parfum-ja-quil.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/4B2k6em2oc"
+      ],
+      "harga_dari": "Rp120.000",
+      "price_status": "harga terlihat Rp120.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Summerscent Indonesia Official Shop",
+      "nama_halaman_produk": "Parfum Wanita / EDP / Perfume / Parfume / Summerscent Parfum - Ja Quiline 50 ML",
+      "deskripsi": "Parfum Wanita / EDP / Perfume / Parfume / Summerscent Parfum - Ja Quiline 50 ML.",
+      "tags": [
+        "parfum",
+        "wanita",
+        "perfume",
+        "parfume",
+        "summerscent"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/parfum-wanita-edp-perfume-parfume-summerscent-parfum-ja-quil/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/parfum-wanita-edp-perfume-parfume-summerscent-parfum-ja-quil/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/parfum-wanita-edp-perfume-parfume-summerscent-parfum-ja-quil.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/parfum-wanita-edp-perfume-parfume-summerscent-parfum-ja-quil.jpg",
+      "link": "https://s.shopee.co.id/4B2k6em2oc",
+      "tautan_afiliat": "https://s.shopee.co.id/4B2k6em2oc",
+      "harga": "Rp120.000",
+      "price_text": "Rp120.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "50ml",
+          "warna": "50ml"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F201203378%2F11667773008?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/4B2k6em2oc"
+    },
+    {
+      "slug": "parfum-summerscent-35-ml-50-ml-edp",
+      "nama": "Parfum Summerscent 35 ML & 50 ML EDP",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/parfum-summerscent-35-ml-50-ml-edp.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/parfum-summerscent-35-ml-50-ml-edp.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/9ARQ3qtXt7"
+      ],
+      "harga_dari": "Rp55.000",
+      "price_status": "harga terlihat Rp55.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Summerscent Indonesia Official Shop",
+      "nama_halaman_produk": "Parfum Summerscent 35 ML & 50 ML EDP",
+      "deskripsi": "Parfum Summerscent 35 ML & 50 ML EDP.",
+      "tags": [
+        "parfum",
+        "summerscent"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/parfum-summerscent-35-ml-50-ml-edp/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/parfum-summerscent-35-ml-50-ml-edp/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/parfum-summerscent-35-ml-50-ml-edp.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/parfum-summerscent-35-ml-50-ml-edp.jpg",
+      "link": "https://s.shopee.co.id/9ARQ3qtXt7",
+      "tautan_afiliat": "https://s.shopee.co.id/9ARQ3qtXt7",
+      "harga": "Rp55.000",
+      "price_text": "Rp55.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Celyn 50ml EDP",
+          "warna": "Celyn 50ml EDP"
+        },
+        {
+          "nama": "Ophelie 50ml EDP",
+          "warna": "Ophelie 50ml EDP"
+        },
+        {
+          "nama": "Zoe 50ml EDP",
+          "warna": "Zoe 50ml EDP"
+        },
+        {
+          "nama": "Ja Quiline 50ml EDP",
+          "warna": "Ja Quiline 50ml EDP"
+        },
+        {
+          "nama": "Serenade 35ml EDT",
+          "warna": "Serenade 35ml EDT"
+        },
+        {
+          "nama": "Crystal 35ml EDT",
+          "warna": "Crystal 35ml EDT"
+        },
+        {
+          "nama": "Jasmine Joy 35ml EDP",
+          "warna": "Jasmine Joy 35ml EDP"
+        },
+        {
+          "nama": "Rose Riot 35ml EDP",
+          "warna": "Rose Riot 35ml EDP"
+        },
+        {
+          "nama": "VioletVibes 35ml EDP",
+          "warna": "VioletVibes 35ml EDP"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F201203378%2F23555444475?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/9ARQ3qtXt7"
+    },
+    {
+      "slug": "arhan-paket-bundling-parfum-rindu-tanah-suci-series-30-ml-4-varian-edp",
+      "nama": "ARHAN Paket Bundling Parfum Rindu Tanah Suci Series 30 ml 4 Varian EDP",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/arhan-paket-bundling-parfum-rindu-tanah-suci-series-30-ml-4-varian-edp.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/arhan-paket-bundling-parfum-rindu-tanah-suci-series-30-ml-4-varian-edp.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5AvHIYP5k3"
+      ],
+      "harga_dari": "Rp145.000",
+      "price_status": "harga terlihat Rp145.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Arhan Official Store",
+      "nama_halaman_produk": "ARHAN Paket Bundling Parfum Rindu Tanah Suci Series 30 ml 4 Varian EDP Kasturi, Kiswah, Raudhah, Hajar Aswad",
+      "deskripsi": "ARHAN Paket Bundling Parfum Rindu Tanah Suci Series 30 ml 4 Varian EDP Kasturi, Kiswah, Raudhah, Hajar Aswad.",
+      "tags": [
+        "arhan",
+        "paket",
+        "bundling",
+        "parfum",
+        "rindu"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/arhan-paket-bundling-parfum-rindu-tanah-suci-series-30-ml-4-varian-edp/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/arhan-paket-bundling-parfum-rindu-tanah-suci-series-30-ml-4-varian-edp/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/arhan-paket-bundling-parfum-rindu-tanah-suci-series-30-ml-4-varian-edp.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/arhan-paket-bundling-parfum-rindu-tanah-suci-series-30-ml-4-varian-edp.jpg",
+      "link": "https://s.shopee.co.id/5AvHIYP5k3",
+      "tautan_afiliat": "https://s.shopee.co.id/5AvHIYP5k3",
+      "harga": "Rp145.000",
+      "price_text": "Rp145.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Kasturi",
+          "warna": "Kasturi"
+        },
+        {
+          "nama": "Kiswah",
+          "warna": "Kiswah"
+        },
+        {
+          "nama": "Raudhah",
+          "warna": "Raudhah"
+        },
+        {
+          "nama": "Hajar Aswad",
+          "warna": "Hajar Aswad"
+        },
+        {
+          "nama": "30ml",
+          "warna": "30ml"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1028094330%2F22856444521?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5AvHIYP5k3"
+    },
+    {
+      "slug": "best-seller-crusita-scandal-blooming-series-extrait-de-parfum",
+      "nama": "[BEST SELLER] Crusita - Scandal | Blooming Series Extrait De Parfum",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/best-seller-crusita-scandal-blooming-series-extrait-de-parfum.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/best-seller-crusita-scandal-blooming-series-extrait-de-parfum.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/6AnoUOvaAR"
+      ],
+      "harga_dari": "Rp212.644",
+      "price_status": "harga terlihat Rp212.644 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "CRUSITA Official Store",
+      "nama_halaman_produk": "[BEST SELLER] Crusita - Scandal | Blooming Series Extrait De Parfum",
+      "deskripsi": "[BEST SELLER] Crusita - Scandal | Blooming Series Extrait De Parfum.",
+      "tags": [
+        "best",
+        "seller",
+        "crusita",
+        "scandal",
+        "blooming"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/best-seller-crusita-scandal-blooming-series-extrait-de-parfum/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/best-seller-crusita-scandal-blooming-series-extrait-de-parfum/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/best-seller-crusita-scandal-blooming-series-extrait-de-parfum.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/best-seller-crusita-scandal-blooming-series-extrait-de-parfum.jpg",
+      "link": "https://s.shopee.co.id/6AnoUOvaAR",
+      "tautan_afiliat": "https://s.shopee.co.id/6AnoUOvaAR",
+      "harga": "Rp212.644",
+      "price_text": "Rp212.644",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "50ML",
+          "warna": "50ML"
+        },
+        {
+          "nama": "100ML",
+          "warna": "100ML"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F336773594%2F14736610603?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/6AnoUOvaAR"
+    },
+    {
+      "slug": "scentplus-dominant-wild-pro-player-dominant-extrait-de-parfum-pa",
+      "nama": "Scentplus - Dominant Wild & Pro Player Dominant Extrait de Parfum | Pa",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scentplus-dominant-wild-pro-player-dominant-extrait-de-parfum-pa.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scentplus-dominant-wild-pro-player-dominant-extrait-de-parfum-pa.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/115iKufa5A"
+      ],
+      "harga_dari": "Rp229.000 - Rp351.000",
+      "price_status": "harga terlihat Rp229.000 - Rp351.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Scentplus Official Store",
+      "nama_halaman_produk": "Scentplus - Dominant Wild & Pro Player Dominant Extrait de Parfum | Parfum Premium Tahan Lama",
+      "deskripsi": "Scentplus - Dominant Wild & Pro Player Dominant Extrait de Parfum | Parfum Premium Tahan Lama.",
+      "tags": [
+        "scentplus",
+        "dominant",
+        "wild",
+        "player",
+        "dominant"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/scentplus-dominant-wild-pro-player-dominant-extrait-de-parfum-pa/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/scentplus-dominant-wild-pro-player-dominant-extrait-de-parfum-pa/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scentplus-dominant-wild-pro-player-dominant-extrait-de-parfum-pa.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/scentplus-dominant-wild-pro-player-dominant-extrait-de-parfum-pa.jpg",
+      "link": "https://s.shopee.co.id/115iKufa5A",
+      "tautan_afiliat": "https://s.shopee.co.id/115iKufa5A",
+      "harga": "Rp229.000 - Rp351.000",
+      "price_text": "Rp229.000 - Rp351.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "PP Dominant 100ml",
+          "warna": "PP Dominant 100ml"
+        },
+        {
+          "nama": "PP Dominant 50ml",
+          "warna": "PP Dominant 50ml"
+        },
+        {
+          "nama": "Dominant Wild 50ml",
+          "warna": "Dominant Wild 50ml"
+        },
+        {
+          "nama": "Dominant Wild 100ml",
+          "warna": "Dominant Wild 100ml"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F710580275%2F24007478614?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/115iKufa5A"
+    },
+    {
+      "slug": "heaven-scent-sby-god-of-heaven-50ml-parfum-pria",
+      "nama": "Heaven Scent SBY - God of Heaven 50ml Parfum Pria",
+      "gambar": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-god-of-heaven-50ml-parfum-pria.jpg",
+      "galeri": [
+        "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-god-of-heaven-50ml-parfum-pria.jpg"
+      ],
+      "tautan": [
+        "https://s.shopee.co.id/5VY7hCJN4d"
+      ],
+      "harga_dari": "Rp145.000 - Rp210.000",
+      "price_status": "harga terlihat Rp145.000 - Rp210.000 di halaman produk Shopee 2027-01-02 — cek tautan untuk harga & promo terbaru",
+      "last_checked": "2027-01-02",
+      "kategori": "Perawatan & Kecantikan",
+      "toko": "Heaven Scent Official Store",
+      "nama_halaman_produk": "Heaven Scent SBY - God of Heaven 50ml Parfum Pria",
+      "deskripsi": "Heaven Scent SBY - God of Heaven 50ml Parfum Pria.",
+      "tags": [
+        "heaven",
+        "scent",
+        "heaven",
+        "50ml",
+        "parfum"
+      ],
+      "catatan_kurasi": "Dari link Wandi 2027-01-02.",
+      "sumber_data": "Link Wandi",
+      "url": "produk/heaven-scent-sby-god-of-heaven-50ml-parfum-pria/",
+      "halaman": "https://katalog-wandi.pages.dev/produk/heaven-scent-sby-god-of-heaven-50ml-parfum-pria/",
+      "gambar_url": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-god-of-heaven-50ml-parfum-pria.jpg",
+      "image": "https://raw.githubusercontent.com/wandiapriliyandi/katalog-produk/main/img/heaven-scent-sby-god-of-heaven-50ml-parfum-pria.jpg",
+      "link": "https://s.shopee.co.id/5VY7hCJN4d",
+      "tautan_afiliat": "https://s.shopee.co.id/5VY7hCJN4d",
+      "harga": "Rp145.000 - Rp210.000",
+      "price_text": "Rp145.000 - Rp210.000",
+      "sumber": "Shopee",
+      "mata_uang": "IDR",
+      "varian": [
+        {
+          "nama": "Regular",
+          "warna": "Regular"
+        },
+        {
+          "nama": "Intense",
+          "warna": "Intense"
+        },
+        {
+          "nama": "Very Intense",
+          "warna": "Very Intense"
+        },
+        {
+          "nama": "50ml",
+          "warna": "50ml"
+        }
+      ],
+      "ukuran": null,
+      "link_olahan": "https://s.shopee.co.id/an_redir?origin_link=https%3A%2F%2Fshopee.co.id%2Fproduct%2F1011243278%2F18480765395?&affiliate_id=11323811112",
+      "link_pendek": "https://s.shopee.co.id/5VY7hCJN4d"
     }
   ]
 }
